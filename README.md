@@ -12,6 +12,8 @@ This is the home of the [koudacheff](https://github.com/koudacheff) GitHub organ
 
 - [Theo Armour's genealogy](https://theo-armour.github.io/genealogy) — the main site: biographies, documents and the master family tree, including the [Kudashev](https://github.com/theo-armour/genealogy/tree/main/Kudashev) family folder.
 - [GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/) — browse the family tree interactively.
+- [WordPress Posts](WordPress-Posts/README.md) — copies of the posts and scanned documents from koudachev.wordpress.com, the family web site of 2007–2010.
+- [Journal](0-koudacheff-journal.md) — dated notes on what has changed in this repo.
 
 ## About the name
 
