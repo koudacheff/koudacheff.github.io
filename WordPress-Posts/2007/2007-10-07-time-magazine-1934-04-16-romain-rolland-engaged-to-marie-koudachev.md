@@ -3,7 +3,7 @@
 *Post published 2007-10-07 by Theo on [https://koudachev.wordpress.com](https://koudachev.wordpress.com/2007/10/07/time-magazine-1934-04-16-romain-rolland-engaged-to-marie-koudachev/).*
 *Categories: Uncategorized.*
 
-[![rolland-koudachev](images/rolland-koudachev.jpg "rolland-koudachev")](http://www.europe-revue.info/portfolios/portfoliorolland.htm)
+[![rolland-koudachev](../2009/images/rolland-koudachev.jpg "rolland-koudachev")](http://www.europe-revue.info/portfolios/portfoliorolland.htm)
 
 ###### photo from <http://www.europe-revue.info/portfolios/portfoliorolland.htm>
 

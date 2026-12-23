@@ -3,7 +3,7 @@
 *Post published 2007-10-07 by Theo on [https://koudachev.wordpress.com](https://koudachev.wordpress.com/2007/10/07/nikolai-alexandrovich-berdyaev/).*
 *Categories: Uncategorized.*
 
-[[![nikolaiberdyaev](images/nikolaiberdyaev.jpg "nikolaiberdyaev")](http://en.wikipedia.org/wiki/Image:Nikolaiberdyaev.jpg)](http://en.wikipedia.org/wiki/Image:Nikolaiberdyaev.jpg "http://en.wikipedia.org/wiki/Image:Nikolaiberdyaev.jpg")
+[[![nikolaiberdyaev](../2009/images/nikolaiberdyaev.jpg "nikolaiberdyaev")](http://en.wikipedia.org/wiki/Image:Nikolaiberdyaev.jpg)](http://en.wikipedia.org/wiki/Image:Nikolaiberdyaev.jpg "http://en.wikipedia.org/wiki/Image:Nikolaiberdyaev.jpg")
 
 Image from Wikipedia
 

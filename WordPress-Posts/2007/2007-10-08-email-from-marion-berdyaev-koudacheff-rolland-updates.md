@@ -3,7 +3,7 @@
 *Post published 2007-10-08 by Theo on [https://koudachev.wordpress.com](https://koudachev.wordpress.com/2007/10/08/email-from-marion-berdyaev-koudacheff-rolland-updates/).*
 *Categories: News.*
 
-[![tn_count_potocki_1780-1781](images/tn_count_potocki_1780-1781.jpg "tn_count_potocki_1780-1781")](http://www.wmofa.com/artists/David,_Jacques-Louis/image/Count_Potocki_1780-1781.jpg.html&img=&tt= "http://www.wmofa.com/artists/David,_Jacques-Louis&img=")
+[![tn_count_potocki_1780-1781](../2009/images/tn_count_potocki_1780-1781.jpg "tn_count_potocki_1780-1781")](http://www.wmofa.com/artists/David,_Jacques-Louis/image/Count_Potocki_1780-1781.jpg.html&img=&tt= "http://www.wmofa.com/artists/David,_Jacques-Louis&img=")
 
 *Portrait of Count Potacki in 1781 by David, click on it for link to source.*
 

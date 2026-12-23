@@ -3,7 +3,7 @@
 *Post published 2007-10-07 by Theo on [https://koudachev.wordpress.com](https://koudachev.wordpress.com/2007/10/07/to-wed-russian-princess/).*
 *Categories: Uncategorized.*
 
-[![Norman Armour to Wed Russian Princess](images/t-wed-russian-princess.jpg "t-wed-russian-princess")](images/t-wed-russian-princess.jpg)
+[![Norman Armour to Wed Russian Princess](../2009/images/t-wed-russian-princess.jpg "t-wed-russian-princess")](../2009/images/t-wed-russian-princess.jpg)
 
 Norman Armour to Wed Russian Princess
 
