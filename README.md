@@ -1,5 +1,9 @@
 # Koudacheff
 
+![Coat of arms of the Princes Kudashev](images/kudashev-coat-of-arms-1904.jpg)
+
+*Coat of arms of the Princes Kudashev, from the* Общий гербовник *(General Armorial), part 17, 1904. Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kudashev_17-6.jpg) and [gerbovnik.ru](https://gerbovnik.ru/arms/2757).*
+
 Family history of the Kudashev family — Князья Кудашевы — written *Koudacheff* in the French spelling the family used after leaving Russia.
 
 This is the home of the [koudacheff](https://github.com/koudacheff) GitHub organization.
