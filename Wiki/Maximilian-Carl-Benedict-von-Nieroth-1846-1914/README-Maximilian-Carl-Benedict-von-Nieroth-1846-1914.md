@@ -17,7 +17,7 @@
 | **Education** | Imperial Alexander Lyceum (1868, silver medal) |
 | **Offices** | Member of the Council of the Minister of the Interior (1898–1913)<br>Member of the State Council (8 October 1913 – 24 May 1914) |
 | **Court rank** | *Jägermeister* (1898) |
-| **Spouse** | Anastasia Fyodorovna Trepova (1849–1940) |
+| **Spouse** | [Anastasia Fyodorovna Trepova](https://koudacheff.github.io/#Wiki/Anastasia-Fyodorovna-Trepova-1849-1940/README-Anastasia-Fyodorovna-Trepova-1849-1940.md) (1849–1940) |
 | **Children** | [Fyodor](https://koudacheff.github.io/#Wiki/Fyodor-Maximilianovich-von-Nieroth-1871-1952/README-Fyodor-Maximilianovich-von-Nieroth-1871-1952.md) (1871–1952)<br>[Vera](https://koudacheff.github.io/#Wiki/Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920/README-Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920.md) (1874–1920) |
 | **Father** | Count Evstafy Evstafyevich Nirod (Gustaf Reinhold Johan von Nieroth), general of cavalry |
 | **Mother** | Paulina Fyodorovna Shtenger (Pauline Dorothea Elisabeth von Stenger) |
@@ -57,10 +57,10 @@ Order of St. Stanislaus, 2nd class (1870) and 1st class (1887); Order of St. Ann
 
 ## Family
 
-He married **Anastasia Fyodorovna Trepova** (1849–1940). They had two children:[1]
+He married **[Anastasia Fyodorovna Trepova](https://koudacheff.github.io/#Wiki/Anastasia-Fyodorovna-Trepova-1849-1940/README-Anastasia-Fyodorovna-Trepova-1849-1940.md)** (1849–1940). They had two children:[1]
 
 * **[Count Fyodor Maximilianovich](https://koudacheff.github.io/#Wiki/Fyodor-Maximilianovich-von-Nieroth-1871-1952/README-Fyodor-Maximilianovich-von-Nieroth-1871-1952.md)** (1871–1952), major general of the Imperial Suite.
-* **[Countess Vera Maximilianovna](https://koudacheff.github.io/#Wiki/Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920/README-Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920.md)** (1874–1920), who married Prince Sergei Vladimirovich Kudashev and died in Paris.
+* **[Countess Vera Maximilianovna](https://koudacheff.github.io/#Wiki/Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920/README-Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920.md)** (1874–1920), who married [Prince Sergei Vladimirovich Kudashev](https://koudacheff.github.io/#Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/README-Sergei-Vladimirovich-Kudashev-1863-1933.md) and died in Paris.
 
 ## Discrepancies and unverified claims
 

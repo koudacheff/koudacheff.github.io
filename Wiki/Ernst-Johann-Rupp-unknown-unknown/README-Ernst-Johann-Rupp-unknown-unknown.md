@@ -15,7 +15,7 @@
 ## Genealogy
 
 * Marriage: [Elsa Dina Sophie Heidemann](https://koudacheff.github.io/#Wiki/Elsa-Dina-Sophie-Heidemann-unknown-unknown/README-Elsa-Dina-Sophie-Heidemann-unknown-unknown.md)
-* Children with Elsa Dina Sophie Heidemann: [Maria Gisela Rupp](https://koudacheff.github.io/#Wiki/Maria-Gisela-Rupp-1925/README-Maria-Gisela-Rupp-1925.md)
+* Children with [Elsa Dina Sophie Heidemann](https://koudacheff.github.io/#Wiki/Elsa-Dina-Sophie-Heidemann-unknown-unknown/README-Elsa-Dina-Sophie-Heidemann-unknown-unknown.md): [Maria Gisela Rupp](https://koudacheff.github.io/#Wiki/Maria-Gisela-Rupp-1925/README-Maria-Gisela-Rupp-1925.md)
 * Occupation: General
 
 ## Names and Spellings

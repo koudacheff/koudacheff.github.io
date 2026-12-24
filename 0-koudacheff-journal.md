@@ -2,6 +2,8 @@
 
 ## 2026-12-23
 
+* **Family links in the biographies** — on 74 pages, family members named in the summary tables and the text now link to their own pages: parents, spouses, children and siblings, at the first mention. No wording changed. People with no page yet stay plain text. Checked: every wiki link on every page resolves
+
 * **Wiki** — 162 person pages moved here from the Wiki of Theo Armour's genealogy repo, into [Wiki/](Wiki/README.md): everyone named Kudashev, Trepov, von Nieroth or Horvat, the people in Ferrand's chapter, and the Pistohlkors, Karnovich and Paley relations. The old pages are now placeholders that link here.
 * **Documents** — the `Kudashev/documents` folder moved here as [documents/](documents/README.md), with Ferrand's chapter, Tomazov's PDF and its English guide.
 * **Links** — links between moved pages now stay on this site; links to the Armour side, the Kudashev overview and the GEDCOM viewer still go to the genealogy site. Checked: every relative link in the moved pages resolves.

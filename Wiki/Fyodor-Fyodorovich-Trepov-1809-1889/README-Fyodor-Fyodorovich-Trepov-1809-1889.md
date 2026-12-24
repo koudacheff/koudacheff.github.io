@@ -71,7 +71,7 @@ Trepov died in Kiev on 23 November (5 December) 1889 and was buried at the Vydub
 ## Discrepancies and unverified claims
 
 * **Birth year.** 1812 (Russian Wikipedia), 1809 (his service record, and the profile page in this folder) or 1803.[1]
-* **Parentage.** The Shtenger story is given by Russian Wikipedia; it has not been checked against its sources.[1] The mother of his son-in-law Count Maximilian von Nieroth was also a Shtenger (von Stenger). Whether the two were related has not been established.
+* **Parentage.** The Shtenger story is given by Russian Wikipedia; it has not been checked against its sources.[1] The mother of his son-in-law [Count Maximilian von Nieroth](https://koudacheff.github.io/#Wiki/Maximilian-Carl-Benedict-von-Nieroth-1846-1914/README-Maximilian-Carl-Benedict-von-Nieroth-1846-1914.md) was also a Shtenger (von Stenger). Whether the two were related has not been established.
 * **His rank.** General of cavalry in the article text; general of artillery in its information box.[1]
 * **Sofia's husband.** The sources call the husbands of both Anastasia and Sofia "Count M. E. Nirod". They were two different men: Maximilian Evstafyevich and Mikhail Evstafyevich.[2]
 

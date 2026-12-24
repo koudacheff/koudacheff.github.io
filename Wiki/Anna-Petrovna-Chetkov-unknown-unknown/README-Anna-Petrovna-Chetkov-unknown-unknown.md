@@ -14,7 +14,7 @@
 ## Genealogy
 
 * Marriage: [Elisseï Vassiliévitch Kotchanovsky](https://koudacheff.github.io/#Wiki/Elissei-Vassilievitch-Kotchanovsky-unknown-unknown/README-Elissei-Vassilievitch-Kotchanovsky-unknown-unknown.md)
-* Children with Elisseï Vassiliévitch Kotchanovsky: [Anna Elisséievna Kotchanovsky](https://koudacheff.github.io/#Wiki/Anna-Elisseievna-Kotchanovsky-1877-unknown/README-Anna-Elisseievna-Kotchanovsky-1877-unknown.md)
+* Children with [Elisseï Vassiliévitch Kotchanovsky](https://koudacheff.github.io/#Wiki/Elissei-Vassilievitch-Kotchanovsky-unknown-unknown/README-Elissei-Vassilievitch-Kotchanovsky-unknown-unknown.md): [Anna Elisséievna Kotchanovsky](https://koudacheff.github.io/#Wiki/Anna-Elisseievna-Kotchanovsky-1877-unknown/README-Anna-Elisseievna-Kotchanovsky-1877-unknown.md)
 
 ## Names and Spellings
 

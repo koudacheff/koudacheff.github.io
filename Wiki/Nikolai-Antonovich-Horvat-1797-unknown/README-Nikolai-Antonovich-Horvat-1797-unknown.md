@@ -20,7 +20,7 @@ No portrait of him is held in this folder.
 * Birth: 26 May 1797 (Geni). The family-tree template on the Russian Wikipedia article about his great-grandson Nikolai Alexandrovich Kudashev gives 1797, without a source
 * Death: not recorded
 * Parents: Anton Samuilovich Horvat and Yekaterina Ivanovna, married at Mironovka, Yekaterinoslav Governorate, on 24 February 1796 (Geni)
-* Marriage: 28 April 1821, Revovka, Yekaterinoslav Governorate, to Lubov Alexandrovna Pishchevich (Geni)
+* Marriage: 28 April 1821, Revovka, Yekaterinoslav Governorate, to [Lubov Alexandrovna Pishchevich](https://koudacheff.github.io/#Wiki/Lubov-Alexandrovna-Pishchevich-Horvat-1800-1849/README-Lubov-Alexandrovna-Pishchevich-Horvat-1800-1849.md) (Geni)
 * Children: Geni lists them, with Olga (listed above)
 
 ## Names and Spellings
@@ -33,7 +33,7 @@ No portrait of him is held in this folder.
 
 Almost nothing is known of him. Geni gives his birth and baptism on 26 May 1797. His parents were Anton Samuilovich Horvat, who died about 1809, and Yekaterina Ivanovna, who had married at Mironovka in Yekaterinoslav Governorate in February 1796.[2]
 
-On 28 April 1821, at Revovka in the same governorate, he married Lubov Alexandrovna Pishchevich. Geni lists children born between 1826 and 1840. At least two, Leonid and Viktor, were born in Odessa. His wife died in Odessa in 1849.[2] Olga, the youngest child recorded, was born in 1840 and married Prince Vladimir Sergeyevich Kudashev.[1]
+On 28 April 1821, at Revovka in the same governorate, he married [Lubov Alexandrovna Pishchevich](https://koudacheff.github.io/#Wiki/Lubov-Alexandrovna-Pishchevich-Horvat-1800-1849/README-Lubov-Alexandrovna-Pishchevich-Horvat-1800-1849.md). Geni lists children born between 1826 and 1840. At least two, Leonid and Viktor, were born in Odessa. His wife died in Odessa in 1849.[2] Olga, the youngest child recorded, was born in 1840 and married [Prince Vladimir Sergeyevich Kudashev](https://koudacheff.github.io/#Wiki/Vladimir-Sergeyevich-Kudashev-1833-1871/README-Vladimir-Sergeyevich-Kudashev-1833-1871.md).[1]
 
 The Horvat name is shared with the Serbian family of General Ivan Horvat, founder of New Serbia in what became Yelisavetgrad Uyezd. His daughter's page records that no link between that family and this one has been established.[1]
 

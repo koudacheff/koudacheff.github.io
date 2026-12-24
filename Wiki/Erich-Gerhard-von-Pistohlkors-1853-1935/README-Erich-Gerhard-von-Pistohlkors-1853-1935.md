@@ -4,7 +4,7 @@
 
 No portrait of him is held in this folder.
 
-**Erich Gerhard von Pistohlkors** (Russian: Эрик Августович фон Пистолькорс; 25 November 1853 – 8 November 1935) was a Russian officer from a Baltic-German noble family. He served as an aide-de-camp of Grand Duke Vladimir Alexandrovich and reached the rank of major general.[1][2][3] In 1884 he married Olga Valerianovna Karnovich, who left him for Grand Duke Paul Alexandrovich and became [Princess Paley](https://koudacheff.github.io/#Wiki/Olga-Valerianovna-Paley-1865-1929/README-Olga-Valerianovna-Paley-1865-1929.md). Their daughter [Olga Erikovna](https://koudacheff.github.io/#Wiki/Olga-Ericovna-von-Pistohlkors-1888-1963/README-Olga-Ericovna-von-Pistohlkors-1888-1963.md) became the second wife of Prince [Sergei Vladimirovich Kudashev](https://koudacheff.github.io/#Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/README-Sergei-Vladimirovich-Kudashev-1863-1933.md), so he was a great-grandfather of [Sergio Pelà](https://koudacheff.github.io/#Wiki/Sergio-Pela-1957/README-Sergio-Pela-1957.md).[1][2]
+**Erich Gerhard von Pistohlkors** (Russian: Эрик Августович фон Пистолькорс; 25 November 1853 – 8 November 1935) was a Russian officer from a Baltic-German noble family. He served as an aide-de-camp of Grand Duke Vladimir Alexandrovich and reached the rank of major general.[1][2][3] In 1884 he married [Olga Valerianovna Karnovich](https://koudacheff.github.io/#Wiki/Olga-Valerianovna-Paley-1865-1929/README-Olga-Valerianovna-Paley-1865-1929.md), who left him for Grand Duke Paul Alexandrovich and became [Princess Paley](https://koudacheff.github.io/#Wiki/Olga-Valerianovna-Paley-1865-1929/README-Olga-Valerianovna-Paley-1865-1929.md). Their daughter [Olga Erikovna](https://koudacheff.github.io/#Wiki/Olga-Ericovna-von-Pistohlkors-1888-1963/README-Olga-Ericovna-von-Pistohlkors-1888-1963.md) became the second wife of Prince [Sergei Vladimirovich Kudashev](https://koudacheff.github.io/#Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/README-Sergei-Vladimirovich-Kudashev-1863-1933.md), so he was a great-grandfather of [Sergio Pelà](https://koudacheff.github.io/#Wiki/Sergio-Pela-1957/README-Sergio-Pela-1957.md).[1][2]
 
 | **Erich Gerhard von Pistohlkors** | |
 | :--- | :--- |
@@ -20,7 +20,7 @@ No portrait of him is held in this folder.
 * Geni: <https://www.geni.com/family-tree/index/6000000011060757551>
 * Birth: 25 November 1853 ~ Frankfurt am Main, Prussia (Geni)
 * Death: 8 November 1935 ~ Riga, Latvia (Geni)
-* Parents: August Friedrich Woldemar von Pistohlkors and Emilie Natalie von Harder (Geni)
+* Parents: [August Friedrich Woldemar von Pistohlkors](https://koudacheff.github.io/#Wiki/August-Friedrich-Woldemar-von-Pistohlkors-1822-1886/README-August-Friedrich-Woldemar-von-Pistohlkors-1822-1886.md) and [Emilie Natalie von Harder](https://koudacheff.github.io/#Wiki/Emilie-Natalie-von-Harder-von-Pistohlkors-1829-1894/README-Emilie-Natalie-von-Harder-von-Pistohlkors-1829-1894.md) (Geni)
 * First marriage: 30 May 1884, St. Petersburg, to Olga Valerianovna Karnovich; divorced. Geni gives the divorce as 12 August 1902
 * Second marriage: Maria Golowinski, born 29 March 1877 at Simbirsk. Geni gives the marriage as 21 August 1922 at St. Petersburg
 * Children: listed above. Geni also lists a Wladimir, born 28 December 1896, under the first marriage (see Open questions)

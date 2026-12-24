@@ -22,7 +22,7 @@
 * Death: 26 January 1945, Vallauris, Alpes-Maritimes, France
 * Parents: [Nicolas Pavlovitch Kudashev](https://koudacheff.github.io/#Wiki/Nicolas-Pavlovitch-Kudashev-1831-1919/README-Nicolas-Pavlovitch-Kudashev-1831-1919.md) and [Jane Dautokov](https://koudacheff.github.io/#Wiki/Jane-Dautokov-1848-1915/README-Jane-Dautokov-1848-1915.md)
 * Marriage: [Anna Elisséievna Kotchanovsky](https://koudacheff.github.io/#Wiki/Anna-Elisseievna-Kotchanovsky-1877-unknown/README-Anna-Elisseievna-Kotchanovsky-1877-unknown.md) (1877–?); divorced
-* Children with Anna Elisséievna Kotchanovsky: [Wladimir Wladimirovitch Kudashev](https://koudacheff.github.io/#Wiki/Wladimir-Wladimirovitch-Kudashev-1905-1979/README-Wladimir-Wladimirovitch-Kudashev-1905-1979.md)
+* Children with [Anna Elisséievna Kotchanovsky](https://koudacheff.github.io/#Wiki/Anna-Elisseievna-Kotchanovsky-1877-unknown/README-Anna-Elisseievna-Kotchanovsky-1877-unknown.md): [Wladimir Wladimirovitch Kudashev](https://koudacheff.github.io/#Wiki/Wladimir-Wladimirovitch-Kudashev-1905-1979/README-Wladimir-Wladimirovitch-Kudashev-1905-1979.md)
 
 ## Names and Spellings
 

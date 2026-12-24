@@ -30,7 +30,7 @@
 ## Open questions
 
 * **Everything here.** It all comes from a descendant chart of Daniel Kudashev. Which records confirm it?
-* **Geni.** Geni calls her Ekaterina Mikhailovna Golenishcheva-Kutuzova, with the same dates, and gives her a daughter with Nikolay Danilovich: Katharina (Kitty), 1811–1872, who married a Pilar von Pilchau.
+* **Geni.** Geni calls her Ekaterina Mikhailovna Golenishcheva-Kutuzova, with the same dates, and gives her a daughter with [Nikolay Danilovich](https://koudacheff.github.io/#Wiki/Nikolay-Danilovich-Kudashev-1784-1813/README-Nikolay-Danilovich-Kudashev-1784-1813.md): Katharina (Kitty), 1811–1872, who married a Pilar von Pilchau.
 
 ## References
 

@@ -18,7 +18,7 @@
 * Birth: 3 February 1925, Celle, Hanover, Germany
 * Parents: [Ernst Johann Rupp](https://koudacheff.github.io/#Wiki/Ernst-Johann-Rupp-unknown-unknown/README-Ernst-Johann-Rupp-unknown-unknown.md) and [Elsa Dina Sophie Heidemann](https://koudacheff.github.io/#Wiki/Elsa-Dina-Sophie-Heidemann-unknown-unknown/README-Elsa-Dina-Sophie-Heidemann-unknown-unknown.md)
 * Marriage: [Wladimir Wladimirovitch Kudashev](https://koudacheff.github.io/#Wiki/Wladimir-Wladimirovitch-Kudashev-1905-1979/README-Wladimir-Wladimirovitch-Kudashev-1905-1979.md) (1905–1979), married 8 July 1947, Munich-Pasing, Bavaria, Germany
-* Children with Wladimir Wladimirovitch Kudashev: [Alexandre Wladimirovitch Kudashev](https://koudacheff.github.io/#Wiki/Alexandre-Wladimirovitch-Kudashev-1951/README-Alexandre-Wladimirovitch-Kudashev-1951.md)
+* Children with [Wladimir Wladimirovitch Kudashev](https://koudacheff.github.io/#Wiki/Wladimir-Wladimirovitch-Kudashev-1905-1979/README-Wladimir-Wladimirovitch-Kudashev-1905-1979.md): [Alexandre Wladimirovitch Kudashev](https://koudacheff.github.io/#Wiki/Alexandre-Wladimirovitch-Kudashev-1951/README-Alexandre-Wladimirovitch-Kudashev-1951.md)
 
 ## Names and Spellings
 

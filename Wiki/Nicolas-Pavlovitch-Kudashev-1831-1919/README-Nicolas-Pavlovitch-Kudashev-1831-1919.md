@@ -22,7 +22,7 @@
 * Death: 1919, Dokchokovo, Nalchik, Terek, Caucasus, Russia. Executed (éxécuté).
 * Parents: [Paul Kudashev](https://koudacheff.github.io/#Wiki/Paul-Kudashev-unknown-unknown/README-Paul-Kudashev-unknown-unknown.md)
 * Marriage: [Jane Dautokov](https://koudacheff.github.io/#Wiki/Jane-Dautokov-1848-1915/README-Jane-Dautokov-1848-1915.md) (1848–1915)
-* Children with Jane Dautokov: [Wladimir Nicolaiévitch Kudashev](https://koudacheff.github.io/#Wiki/Wladimir-Nicolaievitch-Kudashev-1865-1945/README-Wladimir-Nicolaievitch-Kudashev-1865-1945.md)
+* Children with [Jane Dautokov](https://koudacheff.github.io/#Wiki/Jane-Dautokov-1848-1915/README-Jane-Dautokov-1848-1915.md): [Wladimir Nicolaiévitch Kudashev](https://koudacheff.github.io/#Wiki/Wladimir-Nicolaievitch-Kudashev-1865-1945/README-Wladimir-Nicolaievitch-Kudashev-1865-1945.md)
 
 ## Names and Spellings
 

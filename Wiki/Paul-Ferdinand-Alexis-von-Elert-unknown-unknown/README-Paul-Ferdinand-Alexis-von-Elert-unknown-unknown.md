@@ -14,7 +14,7 @@
 ## Genealogy
 
 * Marriage: [Julie Boddinghaus](https://koudacheff.github.io/#Wiki/Julie-Boddinghaus-unknown-unknown/README-Julie-Boddinghaus-unknown-unknown.md)
-* Children with Julie Boddinghaus: [Ruth Julia von Elert](https://koudacheff.github.io/#Wiki/Ruth-Julia-von-Elert-1896-1945/README-Ruth-Julia-von-Elert-1896-1945.md)
+* Children with [Julie Boddinghaus](https://koudacheff.github.io/#Wiki/Julie-Boddinghaus-unknown-unknown/README-Julie-Boddinghaus-unknown-unknown.md): [Ruth Julia von Elert](https://koudacheff.github.io/#Wiki/Ruth-Julia-von-Elert-1896-1945/README-Ruth-Julia-von-Elert-1896-1945.md)
 
 ## Names and Spellings
 

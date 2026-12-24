@@ -20,7 +20,7 @@ No portrait of her is held in this folder. A portrait of her grandfather is on h
 * Birth: 19 March 1806 ~ Vilnius (Geni, from a baptismal record)
 * Death: 1867 (her husband's page; Geni); October 1867 (a genealogy of the Praslin branch, quoted on Geni)
 * Parents: Count Octave de Choiseul-Gouffier and Wiktoria Potocka (Geni; her husband's page, from her patronymic)
-* Marriage: Prince Sergei Danilovich Kudashev
+* Marriage: [Prince Sergei Danilovich Kudashev](https://koudacheff.github.io/#Wiki/Sergei-Danilovich-Kudashev-1795-1862/README-Sergei-Danilovich-Kudashev-1795-1862.md)
 * Children: ten, in the order of the Senate's list of titled families (her husband's page)
 
 ## Names and Spellings

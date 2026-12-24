@@ -18,7 +18,7 @@
 * Birth: 1903, Russia
 * Death: 1928, Subotica, Yugoslavia
 * Marriage: [Nicolas Vsevolodovitch Kudashev](https://koudacheff.github.io/#Wiki/Nicolas-Vsevolodovitch-Kudashev-1903-1978/README-Nicolas-Vsevolodovitch-Kudashev-1903-1978.md) (1903–1978)
-* Children with Nicolas Vsevolodovitch Kudashev: [Alexis Nicolaiévitch Kudashev](https://koudacheff.github.io/#Wiki/Alexis-Nicolaievitch-Kudashev-1927-1985/README-Alexis-Nicolaievitch-Kudashev-1927-1985.md)
+* Children with [Nicolas Vsevolodovitch Kudashev](https://koudacheff.github.io/#Wiki/Nicolas-Vsevolodovitch-Kudashev-1903-1978/README-Nicolas-Vsevolodovitch-Kudashev-1903-1978.md): [Alexis Nicolaiévitch Kudashev](https://koudacheff.github.io/#Wiki/Alexis-Nicolaievitch-Kudashev-1927-1985/README-Alexis-Nicolaievitch-Kudashev-1927-1985.md)
 
 ## Names and Spellings
 

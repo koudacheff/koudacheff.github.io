@@ -14,7 +14,7 @@
 ## Genealogy
 
 * Marriage: [Paul Ferdinand Alexis von Elert](https://koudacheff.github.io/#Wiki/Paul-Ferdinand-Alexis-von-Elert-unknown-unknown/README-Paul-Ferdinand-Alexis-von-Elert-unknown-unknown.md)
-* Children with Paul Ferdinand Alexis von Elert: [Ruth Julia von Elert](https://koudacheff.github.io/#Wiki/Ruth-Julia-von-Elert-1896-1945/README-Ruth-Julia-von-Elert-1896-1945.md)
+* Children with [Paul Ferdinand Alexis von Elert](https://koudacheff.github.io/#Wiki/Paul-Ferdinand-Alexis-von-Elert-unknown-unknown/README-Paul-Ferdinand-Alexis-von-Elert-unknown-unknown.md): [Ruth Julia von Elert](https://koudacheff.github.io/#Wiki/Ruth-Julia-von-Elert-1896-1945/README-Ruth-Julia-von-Elert-1896-1945.md)
 
 ## Names and Spellings
 

@@ -14,7 +14,7 @@
 ## Genealogy
 
 * Marriage: [Amalia Asensio](https://koudacheff.github.io/#Wiki/Amalia-Asensio-unknown-unknown/README-Amalia-Asensio-unknown-unknown.md)
-* Children with Amalia Asensio: [Maria del Pilar Robert](https://koudacheff.github.io/#Wiki/Maria-del-Pilar-Robert-1919/README-Maria-del-Pilar-Robert-1919.md)
+* Children with [Amalia Asensio](https://koudacheff.github.io/#Wiki/Amalia-Asensio-unknown-unknown/README-Amalia-Asensio-unknown-unknown.md): [Maria del Pilar Robert](https://koudacheff.github.io/#Wiki/Maria-del-Pilar-Robert-1919/README-Maria-del-Pilar-Robert-1919.md)
 
 ## Names and Spellings
 

@@ -24,7 +24,7 @@ He is not the same man as Theo Armour's great-uncle [Prince Sergei Sergeyevich K
 * Geni: <https://www.geni.com/family-tree/index/6000000015780292903>
 * Birth: 29 April 1834 ~ Kiev (Geni; the calendar is not stated)
 * Death: 1915
-* Parents: Prince Sergei Danilovich Kudashev and Mathilde de Choiseul-Gouffier
+* Parents: [Prince Sergei Danilovich Kudashev](https://koudacheff.github.io/#Wiki/Sergei-Danilovich-Kudashev-1795-1862/README-Sergei-Danilovich-Kudashev-1795-1862.md) and Mathilde de Choiseul-Gouffier
 * Partner: Elikonida Ivanovna Orlova (Geni)
 * Siblings: Alexei, Viktor, Maria, Nikolai, [Alexander](https://koudacheff.github.io/#Wiki/Alexander-Sergeyevich-Kudashev-1830-1877/README-Alexander-Sergeyevich-Kudashev-1830-1877.md) (1830–1877), Yekaterina, [Vladimir](https://koudacheff.github.io/#Wiki/Vladimir-Sergeyevich-Kudashev-1833-1871/README-Vladimir-Sergeyevich-Kudashev-1833-1871.md) (1833–1871), Olga, Alexandra (1838–1912)
 
@@ -39,7 +39,7 @@ He is not the same man as Theo Armour's great-uncle [Prince Sergei Sergeyevich K
 
 Geni gives his birth as 29 April 1834 in Kiev. He was the eighth of the ten children in the order of the Senate's list of titled families.[1][4]
 
-His father's page, citing the Brockhaus and Efron encyclopedia, calls him a retired colonel and manager of the Moscow branch of the State Noble Land Bank.[1] He wrote *История императора Александра Павловича* (*History of Emperor Alexander Pavlovich*), published in Moscow by the A. I. Mamontov press in 1912. The page on his nephew Sergei Vladimirovich notes that the book is sometimes credited to the nephew, but that the catalogues of the Russian State Library and the Presidential Library give the author as "кн. С. С. Кудашев".[1][5]
+His father's page, citing the Brockhaus and Efron encyclopedia, calls him a retired colonel and manager of the Moscow branch of the State Noble Land Bank.[1] He wrote *История императора Александра Павловича* (*History of Emperor Alexander Pavlovich*), published in Moscow by the A. I. Mamontov press in 1912. The page on his nephew [Sergei Vladimirovich](https://koudacheff.github.io/#Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/README-Sergei-Vladimirovich-Kudashev-1863-1933.md) notes that the book is sometimes credited to the nephew, but that the catalogues of the Russian State Library and the Presidential Library give the author as "кн. С. С. Кудашев".[1][5]
 
 Geni names his wife as Elikonida Ivanovna Orlova (1835–1915) and gives four children:[4]
 

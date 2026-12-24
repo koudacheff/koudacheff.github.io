@@ -20,8 +20,8 @@ No portrait of her is held in this folder.
 * Geni: <https://www.geni.com/family-tree/index/3967013963140078758>
 * Birth: 1926 (Geni); the place isn't recorded, but her parents were living in Florence
 * Death: not recorded
-* Parents: Prince Sergei Vladimirovich Kudashev and Olga Erikovna von Pistohlkors
-* Marriage: 1955, to Achille Pelà ~ Geni gives the place as the United States
+* Parents: [Prince Sergei Vladimirovich Kudashev](https://koudacheff.github.io/#Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/README-Sergei-Vladimirovich-Kudashev-1863-1933.md) and [Olga Erikovna von Pistohlkors](https://koudacheff.github.io/#Wiki/Olga-Ericovna-von-Pistohlkors-1888-1963/README-Olga-Ericovna-von-Pistohlkors-1888-1963.md)
+* Marriage: 1955, to [Achille Pelà](https://koudacheff.github.io/#Wiki/Achille-Pela-1921-1986/README-Achille-Pela-1921-1986.md) ~ Geni gives the place as the United States
 * Children: Alexandra, born 27 February 1956; Sergio, born 14 January 1957; Olga, born 24 December 1964 (Geni)
 
 ## Names and Spellings

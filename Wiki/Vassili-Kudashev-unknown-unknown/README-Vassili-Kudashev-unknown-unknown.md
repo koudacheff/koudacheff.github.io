@@ -29,7 +29,7 @@
 * **Everything here.** It all comes from Jacques Ferrand's chapter on the Koudachev family. Which records confirm it?
 * **Birth.** No date is given.
 * **Death.** No date is given.
-* **Geni.** Geni gives him no children, so the line from him down to Nicolas Pavlovitch (1831–1919) and the Kudashevs in Germany is not on Geni. On 22 December 2026 I added that line to Geni from Ferrand alone, from his son Grégori down to Wladimir Wladimirovitch (1905–1979), leaving out everyone living.
+* **Geni.** Geni gives him no children, so the line from him down to [Nicolas Pavlovitch](https://koudacheff.github.io/#Wiki/Nicolas-Pavlovitch-Kudashev-1831-1919/README-Nicolas-Pavlovitch-Kudashev-1831-1919.md) (1831–1919) and the Kudashevs in Germany is not on Geni. On 22 December 2026 I added that line to Geni from Ferrand alone, from his son Grégori down to [Wladimir Wladimirovitch](https://koudacheff.github.io/#Wiki/Wladimir-Wladimirovitch-Kudashev-1905-1979/README-Wladimir-Wladimirovitch-Kudashev-1905-1979.md) (1905–1979), leaving out everyone living.
 
 ## References
 

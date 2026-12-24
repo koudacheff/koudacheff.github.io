@@ -22,7 +22,7 @@
 * Death: 3 September 1978, New York, USA
 * Parents: [Vsevolod Vladimirovich Kudashev](https://koudacheff.github.io/#Wiki/Vsevolod-Vladimirovich-Kudashev-1870-unknown/README-Vsevolod-Vladimirovich-Kudashev-1870-unknown.md)
 * Marriage: [Tamara Sergueievna Politansky](https://koudacheff.github.io/#Wiki/Tamara-Sergueievna-Politansky-1903-1928/README-Tamara-Sergueievna-Politansky-1903-1928.md) (1903–1928)
-* Children with Tamara Sergueievna Politansky: [Alexis Nicolaiévitch Kudashev](https://koudacheff.github.io/#Wiki/Alexis-Nicolaievitch-Kudashev-1927-1985/README-Alexis-Nicolaievitch-Kudashev-1927-1985.md)
+* Children with [Tamara Sergueievna Politansky](https://koudacheff.github.io/#Wiki/Tamara-Sergueievna-Politansky-1903-1928/README-Tamara-Sergueievna-Politansky-1903-1928.md): [Alexis Nicolaiévitch Kudashev](https://koudacheff.github.io/#Wiki/Alexis-Nicolaievitch-Kudashev-1927-1985/README-Alexis-Nicolaievitch-Kudashev-1927-1985.md)
 * Marriage: [Claudia Gavrilovna Nikolaiev](https://koudacheff.github.io/#Wiki/Claudia-Gavrilovna-Nikolaiev-1907-unknown/README-Claudia-Gavrilovna-Nikolaiev-1907-unknown.md) (1907–?)
 * Note on the family: His second marriage. Ferrand: children of the first marriage only.
 * Note on his parents' family: Ferrand names the wife only as N... (not known).

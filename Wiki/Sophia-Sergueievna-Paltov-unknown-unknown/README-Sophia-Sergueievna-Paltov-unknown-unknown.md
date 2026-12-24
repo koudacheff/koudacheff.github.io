@@ -14,7 +14,7 @@
 ## Genealogy
 
 * Marriage: [Michel Serguéiévitch Poutiatine](https://koudacheff.github.io/#Wiki/Michel-Sergueievitch-Poutiatine-unknown-unknown/README-Michel-Sergueievitch-Poutiatine-unknown-unknown.md)
-* Children with Michel Serguéiévitch Poutiatine: [Alexandre Mikhailovitch Poutiatine](https://koudacheff.github.io/#Wiki/Alexandre-Mikhailovitch-Poutiatine-1897-1954/README-Alexandre-Mikhailovitch-Poutiatine-1897-1954.md)
+* Children with [Michel Serguéiévitch Poutiatine](https://koudacheff.github.io/#Wiki/Michel-Sergueievitch-Poutiatine-unknown-unknown/README-Michel-Sergueievitch-Poutiatine-unknown-unknown.md): [Alexandre Mikhailovitch Poutiatine](https://koudacheff.github.io/#Wiki/Alexandre-Mikhailovitch-Poutiatine-1897-1954/README-Alexandre-Mikhailovitch-Poutiatine-1897-1954.md)
 
 ## Names and Spellings
 

@@ -23,7 +23,7 @@ No portrait of her is held in this folder.
 * Birth: 17 June 1764 ~ Eastern Georgia (Ancestry trees) ~ or 17 July 1762 (Geni)
 * Death: 17 April 1847 ~ Kiev
 * Father: Prince Sergei Fyodorovich Baratov, major general (Geni)
-* Partner: Prince Daniil Ivanovich Kudashev
+* Partner: [Prince Daniil Ivanovich Kudashev](https://koudacheff.github.io/#Wiki/Daniil-Ivanovich-Kudashev-1737-1816/README-Daniil-Ivanovich-Kudashev-1737-1816.md)
 * Siblings, on Geni: Maria (1755–1816), married name Lutkovskaya; Anna (born about 1760), married name Kulyabka; Elizaveta, married name Shklorevich; Nikolai
 
 ## Names and Spellings
@@ -52,7 +52,7 @@ Her Geni profile says, in English:[5]
 
 > Princess Baratova - a Georgian princess. Her family came from Eastern Georgia. Later in life she was Mother Superior of a convent,known under the name of Evrosinia and is burried in the Lavra-Pecherskaia in Kiev in the wall of Krestoszdvijenskii church which her son Sergei donated to the monastery.
 
-The Ancestry trees give the same date of death, 17 April 1847, and the place as "Lavra in Kiev in Krestosdvijenskii church".[4] The Krestovozdvizhensky is the church of the Exaltation of the Cross. Her son Sergei Danilovich is also said to be buried at the Lavra, by an article that gives no source.[1]
+The Ancestry trees give the same date of death, 17 April 1847, and the place as "Lavra in Kiev in Krestosdvijenskii church".[4] The Krestovozdvizhensky is the church of the Exaltation of the Cross. Her son [Sergei Danilovich](https://koudacheff.github.io/#Wiki/Sergei-Danilovich-Kudashev-1795-1862/README-Sergei-Danilovich-Kudashev-1795-1862.md) is also said to be buried at the Lavra, by an article that gives no source.[1]
 
 ## Open questions
 

@@ -22,7 +22,7 @@ No portrait of her is held in this folder.
 * Birth: 1821 (Geni; an Ancestry-based tree)
 * Death: 1866
 * Parents: Vasily Lukich Lukashevich and Anastasia Moiseyevna Ivanenko (Geni)
-* Partner: Fyodor Fyodorovich Trepov
+* Partner: [Fyodor Fyodorovich Trepov](https://koudacheff.github.io/#Wiki/Fyodor-Fyodorovich-Trepov-1809-1889/README-Fyodor-Fyodorovich-Trepov-1809-1889.md)
 * Children: nine, listed above
 
 ## Names and Spellings
@@ -44,7 +44,7 @@ Geni names her parents as Vasily Lukich Lukashevich and Anastasia Moiseyevna Iva
 
 The part of the entry quoted on Geni does not list his children, so it does not itself name Vera.
 
-She married Fyodor Fyodorovich Trepov, then an officer of the gendarmes. The date and place of the marriage are not known. Their nine children were born between 1849 and 1863. Anastasia was born in Kiev in 1849.[2] Trepov commanded the gendarme regiment in Kiev from 1854 to 1860, and was then posted to Warsaw, first as chief of police and from 1863 as police-master general of the Kingdom of Poland.[1]
+She married [Fyodor Fyodorovich Trepov](https://koudacheff.github.io/#Wiki/Fyodor-Fyodorovich-Trepov-1809-1889/README-Fyodor-Fyodorovich-Trepov-1809-1889.md), then an officer of the gendarmes. The date and place of the marriage are not known. Their nine children were born between 1849 and 1863. Anastasia was born in Kiev in 1849.[2] Trepov commanded the gendarme regiment in Kiev from 1854 to 1860, and was then posted to Warsaw, first as chief of police and from 1863 as police-master general of the Kingdom of Poland.[1]
 
 She died in 1866.[1][3] That was the year her husband was called to St. Petersburg as chief of police, and the year the Senate confirmed him and his children in the hereditary nobility.[2] If Geni's parentage is right, her father died in the same year. One Ancestry-based tree gives her burial at Kiev, with no cemetery.[4]
 

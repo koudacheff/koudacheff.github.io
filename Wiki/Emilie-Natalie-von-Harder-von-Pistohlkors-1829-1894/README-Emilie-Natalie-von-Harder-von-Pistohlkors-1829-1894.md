@@ -20,7 +20,7 @@ No portrait of her is held in this folder.
 * Birth: 18 February 1829 ~ St. Petersburg (Geni)
 * Death: 12 April 1894 ~ Lappier, today Ozolmuiža, Latvia (Geni)
 * Parents: David Johann von Harder and Nathalie von Stieglitz (Geni)
-* Marriage: 25 April 1850, St. Petersburg, to August Friedrich Woldemar von Pistohlkors (Geni)
+* Marriage: 25 April 1850, St. Petersburg, to [August Friedrich Woldemar von Pistohlkors](https://koudacheff.github.io/#Wiki/August-Friedrich-Woldemar-von-Pistohlkors-1822-1886/README-August-Friedrich-Woldemar-von-Pistohlkors-1822-1886.md) (Geni)
 * Children: six, listed above (Geni)
 
 ## Names and Spellings

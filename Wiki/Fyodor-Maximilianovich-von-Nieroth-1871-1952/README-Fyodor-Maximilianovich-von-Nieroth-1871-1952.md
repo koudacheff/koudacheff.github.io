@@ -31,7 +31,7 @@
 
 ## Early life
 
-He was born in St. Petersburg in the summer of 1871, the son of Count Maximilian von Nieroth, an official of the Ministry of the Interior, and Anastasia Fyodorovna Trepova. His grandfather General Fyodor Trepov was then chief of police of the capital.[1][2] He finished a classical gymnasium in 1890 and the Page Corps in 1892, and was commissioned a cornet in the Life Guards Horse Regiment.[1]
+He was born in St. Petersburg in the summer of 1871, the son of [Count Maximilian von Nieroth](https://koudacheff.github.io/#Wiki/Maximilian-Carl-Benedict-von-Nieroth-1846-1914/README-Maximilian-Carl-Benedict-von-Nieroth-1846-1914.md), an official of the Ministry of the Interior, and [Anastasia Fyodorovna Trepova](https://koudacheff.github.io/#Wiki/Anastasia-Fyodorovna-Trepova-1849-1940/README-Anastasia-Fyodorovna-Trepova-1849-1940.md). His grandfather General Fyodor Trepov was then chief of police of the capital.[1][2] He finished a classical gymnasium in 1890 and the Page Corps in 1892, and was commissioned a cornet in the Life Guards Horse Regiment.[1]
 
 ## Military career
 

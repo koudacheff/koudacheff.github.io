@@ -9,7 +9,7 @@
 | **Aleï Tchepaïev syn Kudashev** | |
 | :--- | :--- |
 | **Title** | Prince |
-| **Also written** | Aleï Tchepaïev syn Koudachev, Vassili Kudashev |
+| **Also written** | Aleï Tchepaïev syn Koudachev, [Vassili Kudashev](https://koudacheff.github.io/#Wiki/Vassili-Kudashev-unknown-unknown/README-Vassili-Kudashev-unknown-unknown.md) |
 | **Parent** | [Tchepaï mourza Kudashev](https://koudacheff.github.io/#Wiki/Tchepai-mourza-Kudashev-unknown-unknown/README-Tchepai-mourza-Kudashev-unknown-unknown.md) |
 | **Children** | [Ivan Kudashev](https://koudacheff.github.io/#Wiki/Ivan-Kudashev-son-of-Alei-unknown-unknown/README-Ivan-Kudashev-son-of-Alei-unknown-unknown.md) |
 | **Siblings** | [Kapkoun Tchepaïev syn Kudashev](https://koudacheff.github.io/#Wiki/Kapkoun-Tchepaiev-syn-Kudashev-unknown-unknown/README-Kapkoun-Tchepaiev-syn-Kudashev-unknown-unknown.md)<br>[Seït Tchepaïev syn Kudashev](https://koudacheff.github.io/#Wiki/Seit-Tchepaiev-syn-Kudashev-unknown-unknown/README-Seit-Tchepaiev-syn-Kudashev-unknown-unknown.md) |

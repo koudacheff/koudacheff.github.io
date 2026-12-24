@@ -15,7 +15,7 @@
 ## Genealogy
 
 * Marriage: [Cecilia Dora Farrer](https://koudacheff.github.io/#Wiki/Cecilia-Dora-Farrer-unknown-unknown/README-Cecilia-Dora-Farrer-unknown-unknown.md)
-* Children with Cecilia Dora Farrer: [Gaspard Patrick Hunter Blair](https://koudacheff.github.io/#Wiki/Gaspard-Patrick-Hunter-Blair-1895-1941/README-Gaspard-Patrick-Hunter-Blair-1895-1941.md)
+* Children with [Cecilia Dora Farrer](https://koudacheff.github.io/#Wiki/Cecilia-Dora-Farrer-unknown-unknown/README-Cecilia-Dora-Farrer-unknown-unknown.md): [Gaspard Patrick Hunter Blair](https://koudacheff.github.io/#Wiki/Gaspard-Patrick-Hunter-Blair-1895-1941/README-Gaspard-Patrick-Hunter-Blair-1895-1941.md)
 
 ## Names and Spellings
 

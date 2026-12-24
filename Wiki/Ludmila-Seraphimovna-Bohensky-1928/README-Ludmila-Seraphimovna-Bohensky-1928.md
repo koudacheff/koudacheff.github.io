@@ -16,7 +16,7 @@
 
 * Birth: 7 October 1928, Berlin, Germany
 * Marriage: [Alexis Nicolaiévitch Kudashev](https://koudacheff.github.io/#Wiki/Alexis-Nicolaievitch-Kudashev-1927-1985/README-Alexis-Nicolaievitch-Kudashev-1927-1985.md) (1927–1985)
-* Children with Alexis Nicolaiévitch Kudashev: [Tamara Alexéievna Kudasheva](https://koudacheff.github.io/#Wiki/Tamara-Alexeievna-Kudasheva-1953-1973/README-Tamara-Alexeievna-Kudasheva-1953-1973.md) and [Nicolas Alexéiévitch Kudashev](https://koudacheff.github.io/#Wiki/Nicolas-Alexeievitch-Kudashev-1956/README-Nicolas-Alexeievitch-Kudashev-1956.md)
+* Children with [Alexis Nicolaiévitch Kudashev](https://koudacheff.github.io/#Wiki/Alexis-Nicolaievitch-Kudashev-1927-1985/README-Alexis-Nicolaievitch-Kudashev-1927-1985.md): [Tamara Alexéievna Kudasheva](https://koudacheff.github.io/#Wiki/Tamara-Alexeievna-Kudasheva-1953-1973/README-Tamara-Alexeievna-Kudasheva-1953-1973.md) and [Nicolas Alexéiévitch Kudashev](https://koudacheff.github.io/#Wiki/Nicolas-Alexeievitch-Kudashev-1956/README-Nicolas-Alexeievitch-Kudashev-1956.md)
 
 ## Names and Spellings
 

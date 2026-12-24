@@ -14,7 +14,7 @@
 ## Genealogy
 
 * Marriage: [Ernst Johann Rupp](https://koudacheff.github.io/#Wiki/Ernst-Johann-Rupp-unknown-unknown/README-Ernst-Johann-Rupp-unknown-unknown.md)
-* Children with Ernst Johann Rupp: [Maria Gisela Rupp](https://koudacheff.github.io/#Wiki/Maria-Gisela-Rupp-1925/README-Maria-Gisela-Rupp-1925.md)
+* Children with [Ernst Johann Rupp](https://koudacheff.github.io/#Wiki/Ernst-Johann-Rupp-unknown-unknown/README-Ernst-Johann-Rupp-unknown-unknown.md): [Maria Gisela Rupp](https://koudacheff.github.io/#Wiki/Maria-Gisela-Rupp-1925/README-Maria-Gisela-Rupp-1925.md)
 
 ## Names and Spellings
 

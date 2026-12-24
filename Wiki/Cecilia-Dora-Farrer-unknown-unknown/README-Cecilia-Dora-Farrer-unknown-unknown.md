@@ -14,7 +14,7 @@
 ## Genealogy
 
 * Marriage: [Edward Hunter Blair](https://koudacheff.github.io/#Wiki/Edward-Hunter-Blair-unknown-unknown/README-Edward-Hunter-Blair-unknown-unknown.md)
-* Children with Edward Hunter Blair: [Gaspard Patrick Hunter Blair](https://koudacheff.github.io/#Wiki/Gaspard-Patrick-Hunter-Blair-1895-1941/README-Gaspard-Patrick-Hunter-Blair-1895-1941.md)
+* Children with [Edward Hunter Blair](https://koudacheff.github.io/#Wiki/Edward-Hunter-Blair-unknown-unknown/README-Edward-Hunter-Blair-unknown-unknown.md): [Gaspard Patrick Hunter Blair](https://koudacheff.github.io/#Wiki/Gaspard-Patrick-Hunter-Blair-1895-1941/README-Gaspard-Patrick-Hunter-Blair-1895-1941.md)
 
 ## Names and Spellings
 

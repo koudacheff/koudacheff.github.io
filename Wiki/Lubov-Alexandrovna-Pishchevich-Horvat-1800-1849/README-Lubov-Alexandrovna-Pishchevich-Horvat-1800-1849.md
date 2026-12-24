@@ -20,7 +20,7 @@ No portrait of her is held in this folder.
 * Birth: 1800 (Geni)
 * Death: 13 November 1849 ~ Odessa (Geni)
 * Burial: 15 November 1849 (Geni)
-* Marriage: 28 April 1821, Revovka, Yekaterinoslav Governorate, to Nikolai Antonovich Horvat (Geni)
+* Marriage: 28 April 1821, Revovka, Yekaterinoslav Governorate, to [Nikolai Antonovich Horvat](https://koudacheff.github.io/#Wiki/Nikolai-Antonovich-Horvat-1797-unknown/README-Nikolai-Antonovich-Horvat-1797-unknown.md) (Geni)
 * Children: listed above (Geni)
 
 ## Names and Spellings
@@ -31,7 +31,7 @@ No portrait of her is held in this folder.
 
 ## Life
 
-Geni gives her birth in 1800 and her marriage to Nikolai Antonovich Horvat on 28 April 1821, at Revovka in Yekaterinoslav Governorate.[2] She was about 21. Geni lists at least eight children born between 1826 and 1840, two of them, Leonid and Viktor, in Odessa. One son, Lev, died as a baby in 1829.[2]
+Geni gives her birth in 1800 and her marriage to [Nikolai Antonovich Horvat](https://koudacheff.github.io/#Wiki/Nikolai-Antonovich-Horvat-1797-unknown/README-Nikolai-Antonovich-Horvat-1797-unknown.md) on 28 April 1821, at Revovka in Yekaterinoslav Governorate.[2] She was about 21. Geni lists at least eight children born between 1826 and 1840, two of them, Leonid and Viktor, in Odessa. One son, Lev, died as a baby in 1829.[2]
 
 Her youngest recorded child, Olga, was born in 1840. Lubov died in Odessa on 13 November 1849, aged about 49, when Olga was nine, and was buried two days later.[2]
 

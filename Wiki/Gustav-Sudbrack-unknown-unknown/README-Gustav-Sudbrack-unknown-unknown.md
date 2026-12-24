@@ -14,7 +14,7 @@
 ## Genealogy
 
 * Marriage: [Waltraut Laasch](https://koudacheff.github.io/#Wiki/Waltraut-Laasch-unknown-unknown/README-Waltraut-Laasch-unknown-unknown.md)
-* Children with Waltraut Laasch: [Cornelia Hedwig Martha Sudbrack](https://koudacheff.github.io/#Wiki/Cornelia-Hedwig-Martha-Sudbrack-1952/README-Cornelia-Hedwig-Martha-Sudbrack-1952.md)
+* Children with [Waltraut Laasch](https://koudacheff.github.io/#Wiki/Waltraut-Laasch-unknown-unknown/README-Waltraut-Laasch-unknown-unknown.md): [Cornelia Hedwig Martha Sudbrack](https://koudacheff.github.io/#Wiki/Cornelia-Hedwig-Martha-Sudbrack-1952/README-Cornelia-Hedwig-Martha-Sudbrack-1952.md)
 
 ## Names and Spellings
 

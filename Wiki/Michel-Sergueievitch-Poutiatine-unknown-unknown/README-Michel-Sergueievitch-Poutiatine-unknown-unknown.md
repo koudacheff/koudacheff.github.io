@@ -16,7 +16,7 @@
 ## Genealogy
 
 * Marriage: [Sophia Serguéievna Paltov](https://koudacheff.github.io/#Wiki/Sophia-Sergueievna-Paltov-unknown-unknown/README-Sophia-Sergueievna-Paltov-unknown-unknown.md)
-* Children with Sophia Serguéievna Paltov: [Alexandre Mikhailovitch Poutiatine](https://koudacheff.github.io/#Wiki/Alexandre-Mikhailovitch-Poutiatine-1897-1954/README-Alexandre-Mikhailovitch-Poutiatine-1897-1954.md)
+* Children with [Sophia Serguéievna Paltov](https://koudacheff.github.io/#Wiki/Sophia-Sergueievna-Paltov-unknown-unknown/README-Sophia-Sergueievna-Paltov-unknown-unknown.md): [Alexandre Mikhailovitch Poutiatine](https://koudacheff.github.io/#Wiki/Alexandre-Mikhailovitch-Poutiatine-1897-1954/README-Alexandre-Mikhailovitch-Poutiatine-1897-1954.md)
 * Occupation: Major general (général-major)
 
 ## Names and Spellings

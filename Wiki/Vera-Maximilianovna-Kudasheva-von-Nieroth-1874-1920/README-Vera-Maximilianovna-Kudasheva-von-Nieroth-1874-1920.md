@@ -13,10 +13,10 @@
 | **Born** | Countess Vera Maximilianovna von Nieroth<br>23 July 1874<br>Saint Petersburg, Russian Empire |
 | **Died** | 26 January 1920 (aged 45)<br>Paris, France |
 | **Nationality** | Russian |
-| **Spouse** | Prince Sergei Vladimirovich Kudashev (m. 1894) |
-| **Issue** | Princess Maria (Myra) Sergeyevna Kudasheva (1896–1990)<br>Prince Sergei Sergeyevich Kudashev (1901–1991) |
-| **Father** | Count Maximilian Carl Benedict von Nieroth |
-| **Mother** | Anastasia Fyodorovna Trepova |
+| **Spouse** | [Prince Sergei Vladimirovich Kudashev](https://koudacheff.github.io/#Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/README-Sergei-Vladimirovich-Kudashev-1863-1933.md) (m. 1894) |
+| **Issue** | [Princess Maria (Myra) Sergeyevna Kudasheva](https://koudacheff.github.io/#Wiki/Maria-Sergeyevna-Kudasheva-1896-1990/README-Maria-Sergeyevna-Kudasheva-1896-1990.md) (1896–1990)<br>[Prince Sergei Sergeyevich Kudashev](https://koudacheff.github.io/#Wiki/Sergei-Sergeyevich-Kudashev-1901-1991/README-Sergei-Sergeyevich-Kudashev-1901-1991.md) (1901–1991) |
+| **Father** | [Count Maximilian Carl Benedict von Nieroth](https://koudacheff.github.io/#Wiki/Maximilian-Carl-Benedict-von-Nieroth-1846-1914/README-Maximilian-Carl-Benedict-von-Nieroth-1846-1914.md) |
+| **Mother** | [Anastasia Fyodorovna Trepova](https://koudacheff.github.io/#Wiki/Anastasia-Fyodorovna-Trepova-1849-1940/README-Anastasia-Fyodorovna-Trepova-1849-1940.md) |
 | **Court Appointment** | Maid of Honor (*Freilina*) to Empress Alexandra Feodorovna |
 
 ## Genealogy
@@ -29,22 +29,22 @@
 
 Countess Vera Maximilianovna von Nieroth was born in Saint Petersburg on 23 July 1874 into two prominent families of the Russian Imperial service nobility.[1]
 
-Her father, **Count Maximilian Carl Benedict von Nieroth** (1846–1914), belonged to the House of von Nieroth, a Baltic-German (*Ostsee*) noble family originally from Westphalia that had settled in Livonia and Estonia in the 15th century.[2] Ennobled as Swedish counts in 1706 under King Charles XII through Field Marshal Carl von Nieroth, the family was incorporated into the Russian nobility following the annexation of the Baltic provinces by Peter the Great and confirmed with the comital title in the Russian Empire.[2] Count Maximilian served at the Imperial Court in Saint Petersburg as a Chamberlain (*Kammerherr*), Master of the Hunt (*Jägermeister*), and member of the State Council.[1] Her brother, **Count Fyodor (Theodor) Maximilianovich von Nieroth** (1871–1952), graduated from the Page Corps, commanded the Life Guards Dragoon Regiment during World War I, and served in the White Volunteer Army during the Russian Civil War before emigrating to France.[2]
+Her father, **[Count Maximilian Carl Benedict von Nieroth](https://koudacheff.github.io/#Wiki/Maximilian-Carl-Benedict-von-Nieroth-1846-1914/README-Maximilian-Carl-Benedict-von-Nieroth-1846-1914.md)** (1846–1914), belonged to the House of von Nieroth, a Baltic-German (*Ostsee*) noble family originally from Westphalia that had settled in Livonia and Estonia in the 15th century.[2] Ennobled as Swedish counts in 1706 under King Charles XII through Field Marshal Carl von Nieroth, the family was incorporated into the Russian nobility following the annexation of the Baltic provinces by Peter the Great and confirmed with the comital title in the Russian Empire.[2] Count Maximilian served at the Imperial Court in Saint Petersburg as a Chamberlain (*Kammerherr*), Master of the Hunt (*Jägermeister*), and member of the State Council.[1] Her brother, **[Count Fyodor (Theodor) Maximilianovich von Nieroth](https://koudacheff.github.io/#Wiki/Fyodor-Maximilianovich-von-Nieroth-1871-1952/README-Fyodor-Maximilianovich-von-Nieroth-1871-1952.md)** (1871–1952), graduated from the Page Corps, commanded the Life Guards Dragoon Regiment during World War I, and served in the White Volunteer Army during the Russian Civil War before emigrating to France.[2]
 
-Her mother, **Anastasia Fyodorovna Trepova** (1849–1940), was a daughter of **General Fyodor Trepov** (1812–1889), who served as Governor of Saint Petersburg from 1866 to 1878 and survived an 1878 assassination attempt by the revolutionary Vera Zasulich.[3] Through her mother, Vera was the niece of three senior Imperial officials:
-* **General Fyodor Trepov** (1854–1938), Governor-General of Kiev, Podolia, and Volhynia (1908–1914);[4]
-* **General Dmitri Feodorovich Trepov** (1855–1906), Governor-General of Saint Petersburg and Palace Commandant during the Russian Revolution of 1905;[5]
-* **Alexander Trepov** (1862–1928), Minister of Transport and Prime Minister of the Russian Empire from November 1916 to January 1917.[6]
+Her mother, **[Anastasia Fyodorovna Trepova](https://koudacheff.github.io/#Wiki/Anastasia-Fyodorovna-Trepova-1849-1940/README-Anastasia-Fyodorovna-Trepova-1849-1940.md)** (1849–1940), was a daughter of **[General Fyodor Trepov](https://koudacheff.github.io/#Wiki/Fyodor-Fyodorovich-Trepov-1809-1889/README-Fyodor-Fyodorovich-Trepov-1809-1889.md)** (1812–1889), who served as Governor of Saint Petersburg from 1866 to 1878 and survived an 1878 assassination attempt by the revolutionary Vera Zasulich.[3] Through her mother, Vera was the niece of three senior Imperial officials:
+* **[General Fyodor Trepov](https://koudacheff.github.io/#Wiki/Fyodor-Fyodorovich-Trepov-1854-1938/README-Fyodor-Fyodorovich-Trepov-1854-1938.md)** (1854–1938), Governor-General of Kiev, Podolia, and Volhynia (1908–1914);[4]
+* **[General Dmitri Feodorovich Trepov](https://koudacheff.github.io/#Wiki/Dmitri-Feodorovich-Trepov-1855-1906/README-Dmitri-Feodorovich-Trepov-1855-1906.md)** (1855–1906), Governor-General of Saint Petersburg and Palace Commandant during the Russian Revolution of 1905;[5]
+* **[Alexander Trepov](https://koudacheff.github.io/#Wiki/Alexander-Fyodorovich-Trepov-1862-1928/README-Alexander-Fyodorovich-Trepov-1862-1928.md)** (1862–1928), Minister of Transport and Prime Minister of the Russian Empire from November 1916 to January 1917.[6]
 
 ---
 
 ## Court service and marriage
 
-Prior to her marriage, Countess von Nieroth was appointed a Maid of Honor (*freilina*) to Empress Alexandra Feodorovna.[7] In 1894, she married **Prince Sergei Vladimirovich Kudashev** (1863–1933), a member of a Russian princely family of Tatar origin, an official in the Main Directorate of Appanages, an Imperial Chamberlain (*Kammerherr*), a corporate director, and a collector of 17th-century Dutch and Flemish Old Master paintings.[8][9]
+Prior to her marriage, Countess von Nieroth was appointed a Maid of Honor (*freilina*) to Empress Alexandra Feodorovna.[7] In 1894, she married **[Prince Sergei Vladimirovich Kudashev](https://koudacheff.github.io/#Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/README-Sergei-Vladimirovich-Kudashev-1863-1933.md)** (1863–1933), a member of a Russian princely family of Tatar origin, an official in the Main Directorate of Appanages, an Imperial Chamberlain (*Kammerherr*), a corporate director, and a collector of 17th-century Dutch and Flemish Old Master paintings.[8][9]
 
 The couple had two children:
-* **Princess Maria (Myra) Sergeyevna Kudasheva** (1896–1990), who married the American diplomat Norman Armour in February 1919.[10]
-* **Prince Sergei Sergeyevich Kudashev** (1901–1991).[1]
+* **[Princess Maria (Myra) Sergeyevna Kudasheva](https://koudacheff.github.io/#Wiki/Maria-Sergeyevna-Kudasheva-1896-1990/README-Maria-Sergeyevna-Kudasheva-1896-1990.md)** (1896–1990), who married the American diplomat [Norman Armour](https://theo-armour.github.io/genealogy/#Wiki/Norman-Armour-Sr-1887-1982/README-Norman-Armour-Sr-1887-1982.md) in February 1919.[10]
+* **[Prince Sergei Sergeyevich Kudashev](https://koudacheff.github.io/#Wiki/Sergei-Sergeyevich-Kudashev-1901-1991/README-Sergei-Sergeyevich-Kudashev-1901-1991.md)** (1901–1991).[1]
 
 In Saint Petersburg, the family resided at Mokhovaya Street, 6 (documented in 1902)[8] and later at Bolshaya Morskaya Street, 57 (documented in city and court directories between 1915 and 1917).[11][12]
 
@@ -64,7 +64,7 @@ In the winter of 1916–1917, her uncle Alexander Trepov briefly served as Prime
 
 ## Exile and death
 
-Following the October Revolution of 1917 and the Bolshevik nationalization of private banks and property in December 1917, the Kudashev family's court ranks and administrative connections placed them at risk of arrest.[10] With the assistance of **Norman Armour** (1887–1982), then Second Secretary at the United States Embassy in Petrograd—who obtained false travel documents for the family and was briefly detained by Bolshevik authorities for aiding their departure—Princess Vera, Prince Sergei, and their two children crossed the Finnish border during the winter of 1917–1918 and traveled to neutral Sweden.[10]
+Following the October Revolution of 1917 and the Bolshevik nationalization of private banks and property in December 1917, the Kudashev family's court ranks and administrative connections placed them at risk of arrest.[10] With the assistance of **[Norman Armour](https://theo-armour.github.io/genealogy/#Wiki/Norman-Armour-Sr-1887-1982/README-Norman-Armour-Sr-1887-1982.md)** (1887–1982), then Second Secretary at the United States Embassy in Petrograd—who obtained false travel documents for the family and was briefly detained by Bolshevik authorities for aiding their departure—Princess Vera, Prince Sergei, and their two children crossed the Finnish border during the winter of 1917–1918 and traveled to neutral Sweden.[10]
 
 In Sweden, the family resided at **Villa Skärtofta** in Saltsjöbaden near Stockholm, where their home became a meeting point for exiled Russian aristocrats and diplomats.[10] Following the marriage of her daughter Maria to Norman Armour in Brussels in February 1919, Princess Vera relocated to France, where her widowed mother Anastasia Fyodorovna and brother Count Fyodor von Nieroth had also settled in exile.[1][2]
 

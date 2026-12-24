@@ -12,7 +12,7 @@ No portrait of her is held in this folder.
 | **Born** | 15 April 1840<br>Kiev or Odessa (see Open questions) |
 | **Died** | 25 October 1907 (aged 67)<br>Yalta, Crimea |
 | **Spouse** | [Prince Vladimir Sergeyevich Kudashev](https://koudacheff.github.io/#Wiki/Vladimir-Sergeyevich-Kudashev-1833-1871/README-Vladimir-Sergeyevich-Kudashev-1833-1871.md) (1833–1871) |
-| **Children** | Matilda (born 1857)<br>[Sergei](https://koudacheff.github.io/#Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/README-Sergei-Vladimirovich-Kudashev-1863-1933.md) (1863–1933)<br>Maria (born 1869)<br>Vsevolod (born 1870)<br>Vladimir (died 1957) |
+| **Children** | [Matilda](https://koudacheff.github.io/#Wiki/Matilda-Vladimirovna-Kudasheva-Volkovitskaya-1857-1943/README-Matilda-Vladimirovna-Kudasheva-Volkovitskaya-1857-1943.md) (born 1857)<br>[Sergei](https://koudacheff.github.io/#Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/README-Sergei-Vladimirovich-Kudashev-1863-1933.md) (1863–1933)<br>[Maria](https://koudacheff.github.io/#Wiki/Maria-Vladimirovna-Kudasheva-unknown-unknown/README-Maria-Vladimirovna-Kudasheva-unknown-unknown.md) (born 1869)<br>[Vsevolod](https://koudacheff.github.io/#Wiki/Vsevolod-Vladimirovich-Kudashev-1870-unknown/README-Vsevolod-Vladimirovich-Kudashev-1870-unknown.md) (born 1870)<br>[Vladimir](https://koudacheff.github.io/#Wiki/Vladimir-Vladimirovich-Kudashev-1866-1922/README-Vladimir-Vladimirovich-Kudashev-1866-1922.md) (died 1957) |
 | **Parents** | [Nikolai Antonovich Horvat](https://koudacheff.github.io/#Wiki/Nikolai-Antonovich-Horvat-1797-unknown/README-Nikolai-Antonovich-Horvat-1797-unknown.md) (born 1797), according to unsourced trees (see Open questions) |
 
 ## Genealogy
@@ -20,7 +20,7 @@ No portrait of her is held in this folder.
 * Geni: <https://www.geni.com/family-tree/index/364525368000002484>
 * Birth: 15 April 1840 ~ Kiev or Odessa
 * Death: 25 October 1907 ~ Yalta, Crimea
-* Parents: Nikolai Antonovich Horvat and, according to Geni, Lubov Alexandrovna Pishchevich
+* Parents: Nikolai Antonovich Horvat and, according to Geni, [Lubov Alexandrovna Pishchevich](https://koudacheff.github.io/#Wiki/Lubov-Alexandrovna-Pishchevich-Horvat-1800-1849/README-Lubov-Alexandrovna-Pishchevich-Horvat-1800-1849.md)
 * Partner: Prince Vladimir Sergeyevich Kudashev
 * Children: five, listed above
 
@@ -36,7 +36,7 @@ No portrait of her is held in this folder.
 
 The pages for her husband and son give her birth in 1840. Geneanet gives the date as 15 April.[1] She married Prince Vladimir Sergeyevich Kudashev, a lieutenant and zemstvo deputy in Yelisavetgrad Uyezd. The genealogical forum VGD lists five children, the eldest, Matilda, born in 1857. That date would put the marriage at about 1856, when she was about sixteen. It has not been checked against a primary record.[1]
 
-Her son Sergei was born in Kiev in 1863. Her husband died in Kiev in 1871, leaving her a widow with young children.[1][3] Her grandson Nikolai Vsevolodovich Kudashev (1903–1978), the son of Vsevolod, was born in Kremenchuk and died in New York, and is described as a poet.[1]
+Her son Sergei was born in Kiev in 1863. Her husband died in Kiev in 1871, leaving her a widow with young children.[1][3] Her grandson [Nikolai Vsevolodovich Kudashev](https://koudacheff.github.io/#Wiki/Nicolas-Vsevolodovitch-Kudashev-1903-1978/README-Nicolas-Vsevolodovitch-Kudashev-1903-1978.md) (1903–1978), the son of [Vsevolod](https://koudacheff.github.io/#Wiki/Vsevolod-Vladimirovich-Kudashev-1870-unknown/README-Vsevolod-Vladimirovich-Kudashev-1870-unknown.md), was born in Kremenchuk and died in New York, and is described as a poet.[1]
 
 She died at Yalta on 25 October 1907.[1][4]
 

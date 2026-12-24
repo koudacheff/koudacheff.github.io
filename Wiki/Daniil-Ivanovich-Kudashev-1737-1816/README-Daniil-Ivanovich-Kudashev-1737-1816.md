@@ -14,7 +14,7 @@ No portrait of him is held in this folder.
 | **Rank** | Colonel |
 | **Estates** | Beletskovka, Kremenchuk Uyezd, Poltava Governorate<br>Veselyi Kut, Chigirin Uyezd, Kiev Governorate (bought 1804) |
 | **Spouse** | Princess [Yekaterina Sergeyevna Baratova](https://koudacheff.github.io/#Wiki/Yekaterina-Sergeyevna-Baratova-Kudasheva-1764-1847/README-Yekaterina-Sergeyevna-Baratova-Kudasheva-1764-1847.md) (1764–1847) |
-| **Children** | Yekaterina (1782–1842), [Nikolay](https://koudacheff.github.io/#Wiki/Nikolay-Danilovich-Kudashev-1784-1813/README-Nikolay-Danilovich-Kudashev-1784-1813.md) (1784–1813), Alexandra (born 1789), Maria (about 1790 – 1861), Marfa (1792–1869), [Sergei](https://koudacheff.github.io/#Wiki/Sergei-Danilovich-Kudashev-1795-1862/README-Sergei-Danilovich-Kudashev-1795-1862.md) (1795–1862) |
+| **Children** | Yekaterina (1782–1842), [Nikolay](https://koudacheff.github.io/#Wiki/Nikolay-Danilovich-Kudashev-1784-1813/README-Nikolay-Danilovich-Kudashev-1784-1813.md) (1784–1813), [Alexandra](https://koudacheff.github.io/#Wiki/Alexandra-Kudasheva-1789-unknown/README-Alexandra-Kudasheva-1789-unknown.md) (born 1789), Maria (about 1790 – 1861), Marfa (1792–1869), [Sergei](https://koudacheff.github.io/#Wiki/Sergei-Danilovich-Kudashev-1795-1862/README-Sergei-Danilovich-Kudashev-1795-1862.md) (1795–1862) |
 | **Father** | Prince Ivan Kudashev (Ivan Vasilyevich on Geni; Ivan Ivanovich in one Ancestry tree) |
 
 ## Genealogy
@@ -23,7 +23,7 @@ No portrait of him is held in this folder.
 * Birth: 1737 (Reznik; VGD) ~ or 1730, St. Petersburg (Geni) ~ or 1760, St. Petersburg (Russian Wikipedia; Ancestry trees)
 * Death: 1816 (Reznik) ~ 15 December 1816 (Geni, 2026) ~ Mala Vyska, Yelisavetgrad Uyezd, Kherson Governorate (Geni) ~ or about 1840 (VGD) ~ or 1845 (Russian Wikipedia; Ancestry trees)
 * Father: Prince Ivan Vasilyevich Kudashev, born 1690 (Geni); or Prince Ivan Ivanovich Kudashev, born 1710 (one Ancestry tree)
-* Partner: Princess Yekaterina Sergeyevna Baratova
+* Partner: [Princess Yekaterina Sergeyevna Baratova](https://koudacheff.github.io/#Wiki/Yekaterina-Sergeyevna-Baratova-Kudasheva-1764-1847/README-Yekaterina-Sergeyevna-Baratova-Kudasheva-1764-1847.md)
 * Children: six on Geni, seven according to VGD
 
 ## Names and Spellings

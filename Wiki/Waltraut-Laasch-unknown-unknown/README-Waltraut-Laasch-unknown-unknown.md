@@ -14,7 +14,7 @@
 ## Genealogy
 
 * Marriage: [Gustav Sudbrack](https://koudacheff.github.io/#Wiki/Gustav-Sudbrack-unknown-unknown/README-Gustav-Sudbrack-unknown-unknown.md)
-* Children with Gustav Sudbrack: [Cornelia Hedwig Martha Sudbrack](https://koudacheff.github.io/#Wiki/Cornelia-Hedwig-Martha-Sudbrack-1952/README-Cornelia-Hedwig-Martha-Sudbrack-1952.md)
+* Children with [Gustav Sudbrack](https://koudacheff.github.io/#Wiki/Gustav-Sudbrack-unknown-unknown/README-Gustav-Sudbrack-unknown-unknown.md): [Cornelia Hedwig Martha Sudbrack](https://koudacheff.github.io/#Wiki/Cornelia-Hedwig-Martha-Sudbrack-1952/README-Cornelia-Hedwig-Martha-Sudbrack-1952.md)
 
 ## Names and Spellings
 

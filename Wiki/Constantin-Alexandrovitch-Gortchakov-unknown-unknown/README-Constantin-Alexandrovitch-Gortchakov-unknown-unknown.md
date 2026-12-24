@@ -15,7 +15,7 @@
 ## Genealogy
 
 * Marriage: [Maria Mikhailovna Sturdza](https://koudacheff.github.io/#Wiki/Maria-Mikhailovna-Sturdza-unknown-unknown/README-Maria-Mikhailovna-Sturdza-unknown-unknown.md)
-* Children with Maria Mikhailovna Sturdza: [Maria Constantinovna Gortchakov](https://koudacheff.github.io/#Wiki/Maria-Constantinovna-Gortchakov-1871-1924/README-Maria-Constantinovna-Gortchakov-1871-1924.md)
+* Children with [Maria Mikhailovna Sturdza](https://koudacheff.github.io/#Wiki/Maria-Mikhailovna-Sturdza-unknown-unknown/README-Maria-Mikhailovna-Sturdza-unknown-unknown.md): [Maria Constantinovna Gortchakov](https://koudacheff.github.io/#Wiki/Maria-Constantinovna-Gortchakov-1871-1924/README-Maria-Constantinovna-Gortchakov-1871-1924.md)
 
 ## Names and Spellings
 

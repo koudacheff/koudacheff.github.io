@@ -4,7 +4,7 @@
 
 No portrait of him is held in this folder.
 
-**Achille Pelà** (7 November 1921 – 1986) was an Italian translator, born in Milan. In 1955 he married Olga Sergeyevna Kudasheva, the only child of Prince [Sergei Vladimirovich Kudashev](https://koudacheff.github.io/#Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/README-Sergei-Vladimirovich-Kudashev-1863-1933.md) and his second wife, [Olga Erikovna von Pistohlkors](https://koudacheff.github.io/#Wiki/Olga-Ericovna-von-Pistohlkors-1888-1963/README-Olga-Ericovna-von-Pistohlkors-1888-1963.md). He was the father of [Sergio Pelà](https://koudacheff.github.io/#Wiki/Sergio-Pela-1957/README-Sergio-Pela-1957.md).[1][2][3] Almost nothing else about him is recorded here.
+**Achille Pelà** (7 November 1921 – 1986) was an Italian translator, born in Milan. In 1955 he married [Olga Sergeyevna Kudasheva](https://koudacheff.github.io/#Wiki/Olga-Sergeyevna-Kudasheva-Pela-1926-unknown/README-Olga-Sergeyevna-Kudasheva-Pela-1926-unknown.md), the only child of Prince [Sergei Vladimirovich Kudashev](https://koudacheff.github.io/#Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/README-Sergei-Vladimirovich-Kudashev-1863-1933.md) and his second wife, [Olga Erikovna von Pistohlkors](https://koudacheff.github.io/#Wiki/Olga-Ericovna-von-Pistohlkors-1888-1963/README-Olga-Ericovna-von-Pistohlkors-1888-1963.md). He was the father of [Sergio Pelà](https://koudacheff.github.io/#Wiki/Sergio-Pela-1957/README-Sergio-Pela-1957.md).[1][2][3] Almost nothing else about him is recorded here.
 
 | **Achille Pelà** | |
 | :--- | :--- |
@@ -39,7 +39,7 @@ My notes record him, with a Rosanna Pelà, as the translator of Eddy Bauer's *Hi
 
 ## Open questions
 
-* **His parents.** Ferrand names them, Alfredo Pela and Elda Chiesa, and nothing more: no dates or places.[5] Nothing else here confirms the names. A question for Sergio.
+* **His parents.** Ferrand names them, [Alfredo Pela](https://koudacheff.github.io/#Wiki/Alfredo-Pela-unknown-unknown/README-Alfredo-Pela-unknown-unknown.md) and [Elda Chiesa](https://koudacheff.github.io/#Wiki/Elda-Chiesa-unknown-unknown/README-Elda-Chiesa-unknown-unknown.md), and nothing more: no dates or places.[5] Nothing else here confirms the names. A question for Sergio.
 * **His death.** Only the year, 1986, is recorded, and not the place.
 * **The marriage in the United States.** Geni says so. Where, and why, isn't known.
 * **The translation.** The 1976 De Agostini book should be checked for his name and Rosanna Pelà's.

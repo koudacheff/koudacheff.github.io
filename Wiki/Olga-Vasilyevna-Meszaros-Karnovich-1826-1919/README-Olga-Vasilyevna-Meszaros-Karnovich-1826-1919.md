@@ -20,7 +20,7 @@ No portrait of her is held in this folder. A photograph of a portrait of her is 
 * Birth: 1826 ~ Hungary (Geni); 1830 (the Russian Genealogical Foundation and the Pushkin Museum catalogue, quoted on Geni)
 * Death: August 1919 (Geni; Princess Paley's page)
 * Parents: Vasily Meszaros and Ulyana Yegorovna Paley-Gurkovskaya (the Russian Genealogical Foundation, quoted on Geni)
-* Marriage: Valerian Gavrilovich Karnovich, by 1845, when their first son was born
+* Marriage: [Valerian Gavrilovich Karnovich](https://koudacheff.github.io/#Wiki/Valerian-Gavrilovich-Karnovich-1823-1891/README-Valerian-Gavrilovich-Karnovich-1823-1891.md), by 1845, when their first son was born
 * Children: listed above (Geni)
 
 ## Names and Spellings

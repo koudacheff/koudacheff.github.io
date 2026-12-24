@@ -22,7 +22,7 @@ No portrait of him is held in this folder.
 * Geni: <https://www.geni.com/family-tree/index/6000000015780737724>
 * Birth: 1830 (Geni; Russian Wikipedia, as cited on his son's page)
 * Death: 5 September 1877, of tuberculosis (*Код Киева*, as cited on his father's page)
-* Parents: Prince Sergei Danilovich Kudashev and Mathilde de Choiseul-Gouffier
+* Parents: [Prince Sergei Danilovich Kudashev](https://koudacheff.github.io/#Wiki/Sergei-Danilovich-Kudashev-1795-1862/README-Sergei-Danilovich-Kudashev-1795-1862.md) and Mathilde de Choiseul-Gouffier
 * Partner: Sofia Ivanovna Orlova
 * Siblings: Alexei, Viktor, Maria, Nikolai, Yekaterina, Vladimir (1833–1871), Sergei (1834–1915), Olga, Alexandra (1838–1912)
 

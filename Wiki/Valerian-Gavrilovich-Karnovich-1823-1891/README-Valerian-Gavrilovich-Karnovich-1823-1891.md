@@ -22,7 +22,7 @@ No portrait of him is held in this folder.
 * Death: 17 April 1891 ~ St. Petersburg (Malorossiysky rodoslovnik), "in his 68th year" (*Provintsialny nekropol*)
 * Burial: Gora-Pyatnitskaya, Yaroslavl Uyezd (*Provintsialny nekropol*)
 * Parents: Gavriil Stepanovich Karnovich, a Guards sub-lieutenant, and Lyubov Alekseyevna Goryainova (Geni)
-* Marriage: Olga Vasilyevna Meszaros
+* Marriage: [Olga Vasilyevna Meszaros](https://koudacheff.github.io/#Wiki/Olga-Vasilyevna-Meszaros-Karnovich-1826-1919/README-Olga-Vasilyevna-Meszaros-Karnovich-1826-1919.md)
 * Children: listed above (Geni)
 
 ## Names and Spellings

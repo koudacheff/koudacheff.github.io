@@ -18,7 +18,7 @@
 * Birth: 1848, Daotokov, Nalchik, Terek, Caucasus, Russian Empire
 * Death: 1915, Dokchokovo, Nalchik, Terek, Caucasus, Russian Empire
 * Marriage: [Nicolas Pavlovitch Kudashev](https://koudacheff.github.io/#Wiki/Nicolas-Pavlovitch-Kudashev-1831-1919/README-Nicolas-Pavlovitch-Kudashev-1831-1919.md) (1831–1919)
-* Children with Nicolas Pavlovitch Kudashev: [Wladimir Nicolaiévitch Kudashev](https://koudacheff.github.io/#Wiki/Wladimir-Nicolaievitch-Kudashev-1865-1945/README-Wladimir-Nicolaievitch-Kudashev-1865-1945.md)
+* Children with [Nicolas Pavlovitch Kudashev](https://koudacheff.github.io/#Wiki/Nicolas-Pavlovitch-Kudashev-1831-1919/README-Nicolas-Pavlovitch-Kudashev-1831-1919.md): [Wladimir Nicolaiévitch Kudashev](https://koudacheff.github.io/#Wiki/Wladimir-Nicolaievitch-Kudashev-1865-1945/README-Wladimir-Nicolaievitch-Kudashev-1865-1945.md)
 
 ## Names and Spellings
 

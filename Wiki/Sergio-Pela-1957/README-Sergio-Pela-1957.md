@@ -2,7 +2,7 @@
 
 🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Sergio-Pela-1957)
 
-**Sergio Pelà** (born 1957) is an Italian member of the Kudashev family. He is the son of Achille Pelà (1921–1986) and of Olga Sergeyevna Kudasheva (born 1926), the daughter of Prince [Sergei Vladimirovich Kudashev](https://koudacheff.github.io/#Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/README-Sergei-Vladimirovich-Kudashev-1863-1933.md) and his second wife, [Olga Erikovna von Pistohlkors](https://koudacheff.github.io/#Wiki/Olga-Ericovna-von-Pistohlkors-1888-1963/README-Olga-Ericovna-von-Pistohlkors-1888-1963.md).[1][2][3] His mother was the half-sister of Princess [Maria (Myra) Sergeyevna Kudasheva](https://koudacheff.github.io/#Wiki/Maria-Sergeyevna-Kudasheva-1896-1990/README-Maria-Sergeyevna-Kudasheva-1896-1990.md), my grandmother, so Sergio is my father's half-first cousin. He taught high school in Japan.[1] He keeps family papers and photographs, including views of his grandfather's house in Florence, Villa Granduchessa, which have helped the research into the Koudacheff painting collection.[4]
+**Sergio Pelà** (born 1957) is an Italian member of the Kudashev family. He is the son of [Achille Pelà](https://koudacheff.github.io/#Wiki/Achille-Pela-1921-1986/README-Achille-Pela-1921-1986.md) (1921–1986) and of [Olga Sergeyevna Kudasheva](https://koudacheff.github.io/#Wiki/Olga-Sergeyevna-Kudasheva-Pela-1926-unknown/README-Olga-Sergeyevna-Kudasheva-Pela-1926-unknown.md) (born 1926), the daughter of Prince [Sergei Vladimirovich Kudashev](https://koudacheff.github.io/#Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/README-Sergei-Vladimirovich-Kudashev-1863-1933.md) and his second wife, [Olga Erikovna von Pistohlkors](https://koudacheff.github.io/#Wiki/Olga-Ericovna-von-Pistohlkors-1888-1963/README-Olga-Ericovna-von-Pistohlkors-1888-1963.md).[1][2][3] His mother was the half-sister of Princess [Maria (Myra) Sergeyevna Kudasheva](https://koudacheff.github.io/#Wiki/Maria-Sergeyevna-Kudasheva-1896-1990/README-Maria-Sergeyevna-Kudasheva-1896-1990.md), my grandmother, so Sergio is my father's half-first cousin. He taught high school in Japan.[1] He keeps family papers and photographs, including views of his grandfather's house in Florence, Villa Granduchessa, which have helped the research into the Koudacheff painting collection.[4]
 
 | **Sergio Pelà** | |
 | :--- | :--- |
@@ -11,12 +11,12 @@
 | **Occupation** | High school teacher (Japan)[1] |
 | **Father** | [Achille Pelà](https://koudacheff.github.io/#Wiki/Achille-Pela-1921-1986/README-Achille-Pela-1921-1986.md) (1921–1986)[1] |
 | **Mother** | [Olga Sergeyevna Kudasheva](https://koudacheff.github.io/#Wiki/Olga-Sergeyevna-Kudasheva-Pela-1926-unknown/README-Olga-Sergeyevna-Kudasheva-Pela-1926-unknown.md) (born 1926)[1][2] |
-| **Siblings** | Alexandra Pelà; Olga Pelà[1] |
-| **Grandparents** | Prince Sergei Vladimirovich Kudashev (1863–1933)<br>Olga Erikovna von Pistohlkors (1888–1963) |
+| **Siblings** | [Alexandra Pelà](https://koudacheff.github.io/#Wiki/Alexandra-Pela-1956/README-Alexandra-Pela-1956.md); [Olga Pelà](https://koudacheff.github.io/#Wiki/Olga-Pela-1964/README-Olga-Pela-1964.md)[1] |
+| **Grandparents** | [Prince Sergei Vladimirovich Kudashev](https://koudacheff.github.io/#Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/README-Sergei-Vladimirovich-Kudashev-1863-1933.md) (1863–1933)<br>[Olga Erikovna von Pistohlkors](https://koudacheff.github.io/#Wiki/Olga-Ericovna-von-Pistohlkors-1888-1963/README-Olga-Ericovna-von-Pistohlkors-1888-1963.md) (1888–1963) |
 
 ## Family
 
-Sergio's grandfather, Prince Sergei Vladimirovich Kudashev, was a chamberlain at the court of Nicholas II and a collector of Dutch and Flemish paintings. He escaped Petrograd with his family in 1917–1918 and settled in Florence after his first wife, Princess Vera Maximilianovna, died in Paris in January 1920.[3] In Florence on 10 April 1922 he married Olga Erikovna von Pistohlkors, a daughter of Princess Paley by her first marriage.[2]
+Sergio's grandfather, Prince Sergei Vladimirovich Kudashev, was a chamberlain at the court of Nicholas II and a collector of Dutch and Flemish paintings. He escaped Petrograd with his family in 1917–1918 and settled in Florence after his first wife, [Princess Vera Maximilianovna](https://koudacheff.github.io/#Wiki/Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920/README-Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920.md), died in Paris in January 1920.[3] In Florence on 10 April 1922 he married Olga Erikovna von Pistohlkors, a daughter of Princess Paley by her first marriage.[2]
 
 Their only child, Olga Sergeyevna Kudasheva, was born in 1926, the same year her father obtained Italian recognition of his princely title.[2][3] She was six or seven when her father died in Florence in February 1933.[2] In 1955 she married Achille Pelà.[2]
 

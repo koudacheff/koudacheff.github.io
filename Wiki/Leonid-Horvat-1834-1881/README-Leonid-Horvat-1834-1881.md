@@ -27,7 +27,7 @@
 
 ## Life
 
-Geni's About section gives a short biography. It names his parents as Nikolai Antonovich Horvat and Lubov Alexandrovna Pishchevich, and says he married Maria Pilar von Pilchau. It also gives a paternal haplogroup from 23andMe.[1]
+Geni's About section gives a short biography. It names his parents as [Nikolai Antonovich Horvat](https://koudacheff.github.io/#Wiki/Nikolai-Antonovich-Horvat-1797-unknown/README-Nikolai-Antonovich-Horvat-1797-unknown.md) and [Lubov Alexandrovna Pishchevich](https://koudacheff.github.io/#Wiki/Lubov-Alexandrovna-Pishchevich-Horvat-1800-1849/README-Lubov-Alexandrovna-Pishchevich-Horvat-1800-1849.md), and says he married Maria Pilar von Pilchau. It also gives a paternal haplogroup from 23andMe.[1]
 
 ## Open questions
 

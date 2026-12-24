@@ -18,7 +18,7 @@ She belongs in this family history through her eldest daughter, [Olga Erikovna v
 | **Resting place** | Cimetière Gabriel-Péri, Colombes, near Paris |
 | **Titles** | Countess von Hohenfelsen (Bavaria, 1904)<br>Princess Paley (Russia, 1915) |
 | **Spouses** | [Erich Gerhard von Pistohlkors](https://koudacheff.github.io/#Wiki/Erich-Gerhard-von-Pistohlkors-1853-1935/README-Erich-Gerhard-von-Pistohlkors-1853-1935.md) (m. 1884; divorced)<br>Grand Duke Paul Alexandrovich of Russia (m. 1902; d. 1919) |
-| **Children** | Alexander Erikovich von Pistohlkors (1885–1944)<br>Olga Erikovna von Pistohlkors (1886–1887)<br>Olga Erikovna von Pistohlkors (1888–1963)<br>Marianna Erikovna von Pistohlkors (1890–1976)<br>Prince Vladimir Pavlovich Paley (1897–1918)<br>Princess Irina Pavlovna Paley (1903–1990)<br>Princess Natalia Pavlovna Paley (1905–1981) |
+| **Children** | Alexander Erikovich von Pistohlkors (1885–1944)<br>Olga Erikovna von Pistohlkors (1886–1887)<br>[Olga Erikovna von Pistohlkors](https://koudacheff.github.io/#Wiki/Olga-Ericovna-von-Pistohlkors-1888-1963/README-Olga-Ericovna-von-Pistohlkors-1888-1963.md) (1888–1963)<br>Marianna Erikovna von Pistohlkors (1890–1976)<br>Prince Vladimir Pavlovich Paley (1897–1918)<br>Princess Irina Pavlovna Paley (1903–1990)<br>Princess Natalia Pavlovna Paley (1905–1981) |
 | **Father** | [Valerian Gavrilovich Karnovich](https://koudacheff.github.io/#Wiki/Valerian-Gavrilovich-Karnovich-1823-1891/README-Valerian-Gavrilovich-Karnovich-1823-1891.md) (d. 1891) |
 | **Mother** | [Olga Vasilyevna Meszaros](https://koudacheff.github.io/#Wiki/Olga-Vasilyevna-Meszaros-Karnovich-1826-1919/README-Olga-Vasilyevna-Meszaros-Karnovich-1826-1919.md) (d. 1919) |
 
@@ -28,13 +28,13 @@ She belongs in this family history through her eldest daughter, [Olga Erikovna v
 
 ## Family background
 
-Olga Valerianovna Karnovich was born in St. Petersburg.[2][3] Her father, Valerian Gavrilovich Karnovich, was a chamberlain of the Imperial court and an official of the Ministry of State Property; he died on 17 April 1891.[1][2][3] Her mother, Olga Vasilyevna Meszaros, was of Hungarian and German descent and died in August 1919.[1][2][6] The Karnovich family held the village of Pyatnitskaya Gora in Yaroslavl Governorate.[3]
+Olga Valerianovna Karnovich was born in St. Petersburg.[2][3] Her father, [Valerian Gavrilovich Karnovich](https://koudacheff.github.io/#Wiki/Valerian-Gavrilovich-Karnovich-1823-1891/README-Valerian-Gavrilovich-Karnovich-1823-1891.md), was a chamberlain of the Imperial court and an official of the Ministry of State Property; he died on 17 April 1891.[1][2][3] Her mother, [Olga Vasilyevna Meszaros](https://koudacheff.github.io/#Wiki/Olga-Vasilyevna-Meszaros-Karnovich-1826-1919/README-Olga-Vasilyevna-Meszaros-Karnovich-1826-1919.md), was of Hungarian and German descent and died in August 1919.[1][2][6] The Karnovich family held the village of Pyatnitskaya Gora in Yaroslavl Governorate.[3]
 
 She was the youngest of the family, with one sister and four brothers.[6] Her sister Lyubov married Evgeny Sergeyevich Golovin. Her brothers were Vladimir, Gavriil, Denis (1849–1908), a privy councillor, and Sergei (1853–1918), an actor.[2][3]
 
 ## First marriage
 
-On 30 May 1884 she married Erich Gerhard von Pistohlkors (Эрик Августович фон Пистолькорс, 1853–1935), a Guards officer from a Baltic-German family, who was an aide-de-camp of Grand Duke Vladimir Alexandrovich and later a major general.[1][3][5] They had four children:[1][2]
+On 30 May 1884 she married [Erich Gerhard von Pistohlkors](https://koudacheff.github.io/#Wiki/Erich-Gerhard-von-Pistohlkors-1853-1935/README-Erich-Gerhard-von-Pistohlkors-1853-1935.md) (Эрик Августович фон Пистолькорс, 1853–1935), a Guards officer from a Baltic-German family, who was an aide-de-camp of Grand Duke Vladimir Alexandrovich and later a major general.[1][3][5] They had four children:[1][2]
 
 * Alexander Erikovich (1885–1944), a Life Guards officer, who married Alexandra Taneyeva
 * Olga Erikovna (1886–1887), who died in infancy

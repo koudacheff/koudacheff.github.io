@@ -17,9 +17,9 @@
 | **Died** | 2 October 1871 (aged 38)<br>Kiev, Russian Empire |
 | **Rank** | *Poruchik* (lieutenant) |
 | **Spouse** | [Olga Nikolaevna Horvat](https://koudacheff.github.io/#Wiki/Olga-Nikolaevna-Kudasheva-1840-1907/README-Olga-Nikolaevna-Kudasheva-1840-1907.md) (Хорват) (1840–1907) |
-| **Children** | Matilda (b. 1857)<br>Sergei (1863–1933)<br>Maria (b. 1869)<br>Vsevolod (b. 1870)<br>Vladimir (d. 1957) |
+| **Children** | [Matilda](https://koudacheff.github.io/#Wiki/Matilda-Vladimirovna-Kudasheva-Volkovitskaya-1857-1943/README-Matilda-Vladimirovna-Kudasheva-Volkovitskaya-1857-1943.md) (b. 1857)<br>[Sergei](https://koudacheff.github.io/#Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/README-Sergei-Vladimirovich-Kudashev-1863-1933.md) (1863–1933)<br>[Maria](https://koudacheff.github.io/#Wiki/Maria-Vladimirovna-Kudasheva-unknown-unknown/README-Maria-Vladimirovna-Kudasheva-unknown-unknown.md) (b. 1869)<br>[Vsevolod](https://koudacheff.github.io/#Wiki/Vsevolod-Vladimirovich-Kudashev-1870-unknown/README-Vsevolod-Vladimirovich-Kudashev-1870-unknown.md) (b. 1870)<br>[Vladimir](https://koudacheff.github.io/#Wiki/Vladimir-Vladimirovich-Kudashev-1866-1922/README-Vladimir-Vladimirovich-Kudashev-1866-1922.md) (d. 1957) |
 | **Father** | Prince [Sergei Danilovich Kudashev](https://koudacheff.github.io/#Wiki/Sergei-Danilovich-Kudashev-1795-1862/README-Sergei-Danilovich-Kudashev-1795-1862.md) (1795–1862) |
-| **Mother** | Countess Mathilde de Choiseul-Gouffier |
+| **Mother** | [Countess Mathilde de Choiseul-Gouffier](https://koudacheff.github.io/#Wiki/Mathilde-de-Choiseul-Gouffier-Kudasheva-1806-1867/README-Mathilde-de-Choiseul-Gouffier-Kudasheva-1806-1867.md) |
 | **House** | Kudashev |
 
 ## Genealogy
@@ -30,9 +30,9 @@
 
 Vladimir Sergeyevich Kudashev was born in Kiev in March 1833. Russian genealogical compilations give the date as 22 March;[1][5] the family-tree database Geneanet, as carried into Ancestry exports, gives 23 March.[6] The sources do not say whether the date is Old Style ([Julian](https://en.wikipedia.org/wiki/Old_Style_and_New_Style_dates)) or New Style; Old Style was the civil calendar of the Russian Empire at the time.
 
-He was the son of Prince Sergei Danilovich Kudashev (1795–1862), a *Kammerherr* (chamberlain) and State Councillor, and his wife Mathilde, born Countess de Choiseul-Gouffier, who appears in Russian records as Matilda Oktavyevna.[5][7] The 1892 list of titled families published by the Department of Heraldry of the Governing Senate names Sergei Danilovich, his wife Matilda and their children, including Vladimir and Sergei, among the Kudashevs whose princely title was confirmed.[7]
+He was the son of [Prince Sergei Danilovich Kudashev](https://koudacheff.github.io/#Wiki/Sergei-Danilovich-Kudashev-1795-1862/README-Sergei-Danilovich-Kudashev-1795-1862.md) (1795–1862), a *Kammerherr* (chamberlain) and State Councillor, and his wife Mathilde, born Countess de Choiseul-Gouffier, who appears in Russian records as Matilda Oktavyevna.[5][7] The 1892 list of titled families published by the Department of Heraldry of the Governing Senate names Sergei Danilovich, his wife Matilda and their children, including Vladimir and Sergei, among the Kudashevs whose princely title was confirmed.[7]
 
-A patent of nobility issued under Emperor [Alexander II](https://en.wikipedia.org/wiki/Alexander_II_of_Russia) confirmed Sergei Danilovich's princely status. It traced his descent from Murza Chepai Kudashev and named each of his ten children, Vladimir among them. The family history site that published a scan of the patent dates it to 1864, two years after Sergei Danilovich's death; that date has not been checked against the document itself. The scan was passed down through Vladimir's son Vladimir Vladimirovich, and the whereabouts of the original are unknown.[13]
+A patent of nobility issued under Emperor [Alexander II](https://en.wikipedia.org/wiki/Alexander_II_of_Russia) confirmed Sergei Danilovich's princely status. It traced his descent from Murza Chepai Kudashev and named each of his ten children, Vladimir among them. The family history site that published a scan of the patent dates it to 1864, two years after Sergei Danilovich's death; that date has not been checked against the document itself. The scan was passed down through Vladimir's son [Vladimir Vladimirovich](https://koudacheff.github.io/#Wiki/Vladimir-Vladimirovich-Kudashev-1866-1922/README-Vladimir-Vladimirovich-Kudashev-1866-1922.md), and the whereabouts of the original are unknown.[13]
 
 ![Heading of the patent of nobility of Prince Sergei Danilovich Kudashev](images/1864-kudashev-patent-of-nobility.jpg)
 
@@ -40,7 +40,7 @@ A patent of nobility issued under Emperor [Alexander II](https://en.wikipedia.or
 
 A local-history article by A. Reznik says that Sergei Danilovich was marshal of the nobility of Kherson Governorate in 1844–1847 and is buried at the [Kiev-Pechersk Lavra](https://en.wikipedia.org/wiki/Kyiv_Pechersk_Lavra).[17] *(Unsound: the article cites no sources for either claim.)* If the marshalship is correct, it would explain the family's land in Kherson Governorate, where Vladimir later sat in the zemstvo.
 
-His siblings included [Prince Sergei Sergeyevich Kudashev](https://koudacheff.github.io/#Wiki/Sergei-Sergeyevich-Kudashev-1834-1915/README-Sergei-Sergeyevich-Kudashev-1834-1915.md) (1834–1915) and Princess Alexandra Sergeyevna Kudasheva (1838–1912), who married Alexander Mikhailovich Berdyaev. Their son was the religious philosopher Nikolai Berdyaev (1874–1948), who was therefore Vladimir's nephew.[4][8]
+His siblings included [Prince Sergei Sergeyevich Kudashev](https://koudacheff.github.io/#Wiki/Sergei-Sergeyevich-Kudashev-1834-1915/README-Sergei-Sergeyevich-Kudashev-1834-1915.md) (1834–1915) and [Princess Alexandra Sergeyevna Kudasheva](https://koudacheff.github.io/#Wiki/Alexandra-Sergeyevna-Kudasheva-Berdyaeva-1838-1912/README-Alexandra-Sergeyevna-Kudasheva-Berdyaeva-1838-1912.md) (1838–1912), who married Alexander Mikhailovich Berdyaev. Their son was the religious philosopher Nikolai Berdyaev (1874–1948), who was therefore Vladimir's nephew.[4][8]
 
 ## Career
 
@@ -52,15 +52,15 @@ The town of [Mala Vyska](https://en.wikipedia.org/wiki/Mala_Vyska), in the same 
 
 ## Marriage and children
 
-Kudashev married Olga Nikolaevna Horvat (Ольга Николаевна Хорват), born in Kiev in 1840 (15 April, according to Geneanet). She outlived him by 36 years and died at [Yalta](https://en.wikipedia.org/wiki/Yalta) on 25 October 1907.[1][6] Her father is given as Nikolai Antonovich Horvat (Николай Антонович Хорват, born 1797) in the family tree on the Russian Wikipedia article about her grandson Nikolai Vsevolodovich Kudashev.[16] *(Unsound: the tree cites no source, and no record naming her parents has been found.)* The surname Horvat is shared with the Serbian family of General Ivan Horvat, founder of [New Serbia](https://en.wikipedia.org/wiki/New_Serbia_(Russian_Empire)) in what became Yelisavetgrad Uyezd, but no link between that family and Olga Nikolaevna has been established.
+Kudashev married [Olga Nikolaevna Horvat](https://koudacheff.github.io/#Wiki/Olga-Nikolaevna-Kudasheva-1840-1907/README-Olga-Nikolaevna-Kudasheva-1840-1907.md) (Ольга Николаевна Хорват), born in Kiev in 1840 (15 April, according to Geneanet). She outlived him by 36 years and died at [Yalta](https://en.wikipedia.org/wiki/Yalta) on 25 October 1907.[1][6] Her father is given as [Nikolai Antonovich Horvat](https://koudacheff.github.io/#Wiki/Nikolai-Antonovich-Horvat-1797-unknown/README-Nikolai-Antonovich-Horvat-1797-unknown.md) (Николай Антонович Хорват, born 1797) in the family tree on the Russian Wikipedia article about her grandson [Nikolai Vsevolodovich Kudashev](https://koudacheff.github.io/#Wiki/Nicolas-Vsevolodovitch-Kudashev-1903-1978/README-Nicolas-Vsevolodovitch-Kudashev-1903-1978.md).[16] *(Unsound: the tree cites no source, and no record naming her parents has been found.)* The surname Horvat is shared with the Serbian family of General Ivan Horvat, founder of [New Serbia](https://en.wikipedia.org/wiki/New_Serbia_(Russian_Empire)) in what became Yelisavetgrad Uyezd, but no link between that family and Olga Nikolaevna has been established.
 
 The genealogical forum VGD lists five children:[1]
 
-* **Matilda** (born 1857)
-* **Sergei** (1863–1933), born in Kiev; later *Kammerherr*, Active State Councillor and collector of Dutch and Flemish paintings in St. Petersburg; died in emigration.[3][7]
-* **Maria** (born 1869)
-* **Vsevolod** (born 1870), whose son [Nikolai](https://ru.wikipedia.org/wiki/Кудашев,_Николай_Всеволодович) (1903–1978), born in [Kremenchuk](https://en.wikipedia.org/wiki/Kremenchuk), died in New York and is described as a poet.[1][10][16]
-* **Vladimir** (died 22 February 1957)
+* **[Matilda](https://koudacheff.github.io/#Wiki/Matilda-Vladimirovna-Kudasheva-Volkovitskaya-1857-1943/README-Matilda-Vladimirovna-Kudasheva-Volkovitskaya-1857-1943.md)** (born 1857)
+* **[Sergei](https://koudacheff.github.io/#Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/README-Sergei-Vladimirovich-Kudashev-1863-1933.md)** (1863–1933), born in Kiev; later *Kammerherr*, Active State Councillor and collector of Dutch and Flemish paintings in St. Petersburg; died in emigration.[3][7]
+* **[Maria](https://koudacheff.github.io/#Wiki/Maria-Vladimirovna-Kudasheva-unknown-unknown/README-Maria-Vladimirovna-Kudasheva-unknown-unknown.md)** (born 1869)
+* **[Vsevolod](https://koudacheff.github.io/#Wiki/Vsevolod-Vladimirovich-Kudashev-1870-unknown/README-Vsevolod-Vladimirovich-Kudashev-1870-unknown.md)** (born 1870), whose son [Nikolai](https://ru.wikipedia.org/wiki/Кудашев,_Николай_Всеволодович) (1903–1978), born in [Kremenchuk](https://en.wikipedia.org/wiki/Kremenchuk), died in New York and is described as a poet.[1][10][16]
+* **[Vladimir](https://koudacheff.github.io/#Wiki/Vladimir-Vladimirovich-Kudashev-1866-1922/README-Vladimir-Vladimirovich-Kudashev-1866-1922.md)** (died 22 February 1957)
 
 A birth year of 1857 for Matilda would mean the marriage took place by about 1856, when Olga was about sixteen. That date has not been checked against a primary record.
 

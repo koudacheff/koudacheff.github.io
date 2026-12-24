@@ -18,7 +18,7 @@
 * Birth: 18 December 1952, Bielefeld, Germany
 * Parents: [Gustav Sudbrack](https://koudacheff.github.io/#Wiki/Gustav-Sudbrack-unknown-unknown/README-Gustav-Sudbrack-unknown-unknown.md) and [Waltraut Laasch](https://koudacheff.github.io/#Wiki/Waltraut-Laasch-unknown-unknown/README-Waltraut-Laasch-unknown-unknown.md)
 * Marriage: [Alexandre Wladimirovitch Kudashev](https://koudacheff.github.io/#Wiki/Alexandre-Wladimirovitch-Kudashev-1951/README-Alexandre-Wladimirovitch-Kudashev-1951.md) (born 1951), married 25 February 1980, Cologne, Germany
-* Children with Alexandre Wladimirovitch Kudashev: [Nina (Valéria) Alexandrovna Kudasheva](https://koudacheff.github.io/#Wiki/Nina-Valeria-Alexandrovna-Kudasheva-1983/README-Nina-Valeria-Alexandrovna-Kudasheva-1983.md)
+* Children with [Alexandre Wladimirovitch Kudashev](https://koudacheff.github.io/#Wiki/Alexandre-Wladimirovitch-Kudashev-1951/README-Alexandre-Wladimirovitch-Kudashev-1951.md): [Nina (Valéria) Alexandrovna Kudasheva](https://koudacheff.github.io/#Wiki/Nina-Valeria-Alexandrovna-Kudasheva-1983/README-Nina-Valeria-Alexandrovna-Kudasheva-1983.md)
 
 ## Names and Spellings
 

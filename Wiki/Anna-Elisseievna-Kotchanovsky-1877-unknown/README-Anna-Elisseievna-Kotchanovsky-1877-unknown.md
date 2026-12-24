@@ -18,7 +18,7 @@
 * Birth: 3 February 1877, Worgol, Putivl, Kursk, Russian Empire
 * Parents: [Elisseï Vassiliévitch Kotchanovsky](https://koudacheff.github.io/#Wiki/Elissei-Vassilievitch-Kotchanovsky-unknown-unknown/README-Elissei-Vassilievitch-Kotchanovsky-unknown-unknown.md) and [Anna Pétrovna Chetkov](https://koudacheff.github.io/#Wiki/Anna-Petrovna-Chetkov-unknown-unknown/README-Anna-Petrovna-Chetkov-unknown-unknown.md)
 * Marriage: [Wladimir Nicolaiévitch Kudashev](https://koudacheff.github.io/#Wiki/Wladimir-Nicolaievitch-Kudashev-1865-1945/README-Wladimir-Nicolaievitch-Kudashev-1865-1945.md) (1865–1945); divorced
-* Children with Wladimir Nicolaiévitch Kudashev: [Wladimir Wladimirovitch Kudashev](https://koudacheff.github.io/#Wiki/Wladimir-Wladimirovitch-Kudashev-1905-1979/README-Wladimir-Wladimirovitch-Kudashev-1905-1979.md)
+* Children with [Wladimir Nicolaiévitch Kudashev](https://koudacheff.github.io/#Wiki/Wladimir-Nicolaievitch-Kudashev-1865-1945/README-Wladimir-Nicolaievitch-Kudashev-1865-1945.md): [Wladimir Wladimirovitch Kudashev](https://koudacheff.github.io/#Wiki/Wladimir-Wladimirovitch-Kudashev-1905-1979/README-Wladimir-Wladimirovitch-Kudashev-1905-1979.md)
 
 ## Names and Spellings
 

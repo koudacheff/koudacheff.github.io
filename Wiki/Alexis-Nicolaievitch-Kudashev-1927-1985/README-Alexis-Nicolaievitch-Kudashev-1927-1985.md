@@ -22,7 +22,7 @@
 * Death: 10 May 1985, New York ~ Geni
 * Parents: [Nicolas Vsevolodovitch Kudashev](https://koudacheff.github.io/#Wiki/Nicolas-Vsevolodovitch-Kudashev-1903-1978/README-Nicolas-Vsevolodovitch-Kudashev-1903-1978.md) and [Tamara Sergueievna Politansky](https://koudacheff.github.io/#Wiki/Tamara-Sergueievna-Politansky-1903-1928/README-Tamara-Sergueievna-Politansky-1903-1928.md)
 * Marriage: [Ludmila Seraphimovna Bohensky](https://koudacheff.github.io/#Wiki/Ludmila-Seraphimovna-Bohensky-1928/README-Ludmila-Seraphimovna-Bohensky-1928.md) (born 1928)
-* Children with Ludmila Seraphimovna Bohensky: [Tamara Alexéievna Kudasheva](https://koudacheff.github.io/#Wiki/Tamara-Alexeievna-Kudasheva-1953-1973/README-Tamara-Alexeievna-Kudasheva-1953-1973.md) and [Nicolas Alexéiévitch Kudashev](https://koudacheff.github.io/#Wiki/Nicolas-Alexeievitch-Kudashev-1956/README-Nicolas-Alexeievitch-Kudashev-1956.md)
+* Children with [Ludmila Seraphimovna Bohensky](https://koudacheff.github.io/#Wiki/Ludmila-Seraphimovna-Bohensky-1928/README-Ludmila-Seraphimovna-Bohensky-1928.md): [Tamara Alexéievna Kudasheva](https://koudacheff.github.io/#Wiki/Tamara-Alexeievna-Kudasheva-1953-1973/README-Tamara-Alexeievna-Kudasheva-1953-1973.md) and [Nicolas Alexéiévitch Kudashev](https://koudacheff.github.io/#Wiki/Nicolas-Alexeievitch-Kudashev-1956/README-Nicolas-Alexeievitch-Kudashev-1956.md)
 
 ## Names and Spellings
 

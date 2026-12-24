@@ -2,7 +2,7 @@
 
 🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Sergei-Sergeyevich-Kudashev-1901-1991)
 
-**Prince Sergei Sergeyevich Kudashev** (known within his family as **"Gigi"**; French: *Prince Serge Koudacheff*; Russian: Князь Сергей Сергеевич Кудашев; 15/20 October 1901 – 14 April 1991) was a Russian-born aristocrat and émigré of the Kudashev princely family.\[1\]\[2\]\[3\] The only son of Imperial Russian courtier and art collector Prince Sergei Vladimirovich Kudashev and Countess Vera Maximilianovna von Nieroth, he escaped Petrograd with his parents and sister following the 1917 Russian Revolution and spent the remainder of his life in Western Europe, primarily in France.\[1\]\[4\]
+**Prince Sergei Sergeyevich Kudashev** (known within his family as **"Gigi"**; French: *Prince Serge Koudacheff*; Russian: Князь Сергей Сергеевич Кудашев; 15/20 October 1901 – 14 April 1991) was a Russian-born aristocrat and émigré of the Kudashev princely family.\[1\]\[2\]\[3\] The only son of Imperial Russian courtier and art collector [Prince Sergei Vladimirovich Kudashev](https://koudacheff.github.io/#Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/README-Sergei-Vladimirovich-Kudashev-1863-1933.md) and [Countess Vera Maximilianovna von Nieroth](https://koudacheff.github.io/#Wiki/Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920/README-Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920.md), he escaped Petrograd with his parents and sister following the 1917 Russian Revolution and spent the remainder of his life in Western Europe, primarily in France.\[1\]\[4\]
 
 | **Prince Sergei Sergeyevich Kudashev** |  |
 | :--- | :--- |
@@ -12,9 +12,9 @@
 | **Resting place** | Père-Lachaise Cemetery, Paris (Division 93) |
 | **Nationality** | Russian (Imperial Russia; émigré) |
 | **Other names** | Prince Serge Koudacheff, "Gigi" |
-| **Father** | Prince Sergei Vladimirovich Kudashev (1863–1933) |
-| **Mother** | Countess Vera Maximilianovna von Nieroth (1874–1920) |
-| **Relatives** | Princess Maria (Myra) Kudasheva Armour (sister)<br>Norman Armour (brother-in-law)<br>Count Fyodor Maximilianovich von Nieroth (maternal uncle) |
+| **Father** | [Prince Sergei Vladimirovich Kudashev](https://koudacheff.github.io/#Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/README-Sergei-Vladimirovich-Kudashev-1863-1933.md) (1863–1933) |
+| **Mother** | [Countess Vera Maximilianovna von Nieroth](https://koudacheff.github.io/#Wiki/Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920/README-Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920.md) (1874–1920) |
+| **Relatives** | Princess Maria (Myra) Kudasheva Armour (sister)<br>Norman Armour (brother-in-law)<br>[Count Fyodor Maximilianovich von Nieroth](https://koudacheff.github.io/#Wiki/Fyodor-Maximilianovich-von-Nieroth-1871-1952/README-Fyodor-Maximilianovich-von-Nieroth-1871-1952.md) (maternal uncle) |
 | **House** | Kudashev |
 
 ## Genealogy
@@ -31,7 +31,7 @@ As a young child in St. Petersburg, Kudashev experienced episodes of fragile hea
 
 Following the 1917 Russian Revolution and the Bolshevik seizure of power in October 1917, the Kudashev family's Imperial court standing and financial holdings placed them in immediate danger.\[3\]\[4\] With the assistance of young American diplomat Norman Armour—then Second Secretary at the United States Embassy in Petrograd, who procured false identity documents for the family—sixteen-year-old Sergei escaped across the Finnish border during the winter of 1917–1918 alongside his parents and sister.\[3\]\[8\]
 
-From Finland, the family traveled to neutral Sweden, residing at Villa Skärtofta in Saltsjöbaden near Stockholm.\[8\] In February 1919, his sister Maria married Norman Armour in Stockholm (with a civil ceremony in Brussels), integrating the family into international diplomatic circles.\[8\] Following the death of his mother, Princess Vera, in Paris in January 1920, Kudashev spent his young adulthood between France—where his maternal grandmother Countess Anastasia Fyodorovna von Nieroth (née Trepova) and maternal uncle Major General Count Fyodor Maximilianovich von Nieroth had settled in exile—and Italy, where his father resided in Florence.\[1\]\[4\]
+From Finland, the family traveled to neutral Sweden, residing at Villa Skärtofta in Saltsjöbaden near Stockholm.\[8\] In February 1919, his sister Maria married Norman Armour in Stockholm (with a civil ceremony in Brussels), integrating the family into international diplomatic circles.\[8\] Following the death of his mother, Princess Vera, in Paris in January 1920, Kudashev spent his young adulthood between France—where his maternal grandmother [Countess Anastasia Fyodorovna von Nieroth](https://koudacheff.github.io/#Wiki/Anastasia-Fyodorovna-Trepova-1849-1940/README-Anastasia-Fyodorovna-Trepova-1849-1940.md) (née Trepova) and maternal uncle Major General Count Fyodor Maximilianovich von Nieroth had settled in exile—and Italy, where his father resided in Florence.\[1\]\[4\]
 
 In September 1926, when King Victor Emmanuel III and Prime Minister Benito Mussolini issued a Royal Decree formally recognizing his father's princely title in the Kingdom of Italy and entering the family into the *Libro d'Oro della Nobiltà Italiana*, the patent specified that the title was transmissible within Italy exclusively to legitimate and natural male-line descendants, designating Sergei Sergeyevich as his father's dynastic heir.\[9\]
 

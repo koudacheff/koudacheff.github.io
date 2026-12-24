@@ -14,7 +14,7 @@
 ## Genealogy
 
 * Marriage: [Anna Pétrovna Chetkov](https://koudacheff.github.io/#Wiki/Anna-Petrovna-Chetkov-unknown-unknown/README-Anna-Petrovna-Chetkov-unknown-unknown.md)
-* Children with Anna Pétrovna Chetkov: [Anna Elisséievna Kotchanovsky](https://koudacheff.github.io/#Wiki/Anna-Elisseievna-Kotchanovsky-1877-unknown/README-Anna-Elisseievna-Kotchanovsky-1877-unknown.md)
+* Children with [Anna Pétrovna Chetkov](https://koudacheff.github.io/#Wiki/Anna-Petrovna-Chetkov-unknown-unknown/README-Anna-Petrovna-Chetkov-unknown-unknown.md): [Anna Elisséievna Kotchanovsky](https://koudacheff.github.io/#Wiki/Anna-Elisseievna-Kotchanovsky-1877-unknown/README-Anna-Elisseievna-Kotchanovsky-1877-unknown.md)
 
 ## Names and Spellings
 

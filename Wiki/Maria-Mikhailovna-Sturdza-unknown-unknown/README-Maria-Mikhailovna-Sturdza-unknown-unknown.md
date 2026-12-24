@@ -14,7 +14,7 @@
 ## Genealogy
 
 * Marriage: [Constantin Alexandrovitch Gortchakov](https://koudacheff.github.io/#Wiki/Constantin-Alexandrovitch-Gortchakov-unknown-unknown/README-Constantin-Alexandrovitch-Gortchakov-unknown-unknown.md)
-* Children with Constantin Alexandrovitch Gortchakov: [Maria Constantinovna Gortchakov](https://koudacheff.github.io/#Wiki/Maria-Constantinovna-Gortchakov-1871-1924/README-Maria-Constantinovna-Gortchakov-1871-1924.md)
+* Children with [Constantin Alexandrovitch Gortchakov](https://koudacheff.github.io/#Wiki/Constantin-Alexandrovitch-Gortchakov-unknown-unknown/README-Constantin-Alexandrovitch-Gortchakov-unknown-unknown.md): [Maria Constantinovna Gortchakov](https://koudacheff.github.io/#Wiki/Maria-Constantinovna-Gortchakov-1871-1924/README-Maria-Constantinovna-Gortchakov-1871-1924.md)
 
 ## Names and Spellings
 

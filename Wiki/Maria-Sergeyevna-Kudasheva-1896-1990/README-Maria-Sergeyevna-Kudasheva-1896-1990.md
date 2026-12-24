@@ -2,7 +2,7 @@
 
 🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Maria-Sergeyevna-Kudasheva-1896-1990)
 
-**Princess Maria "Myra" Sergeyevna Kudasheva** (later **Myra Koudacheff Armour**; Russian: Княжна Мария Сергеевна Кудашева; 7 April 1895 or 1896 – 15 September 1990) was a Russian-born aristocrat and American diplomatic hostess. The daughter of Imperial Russian courtier Prince Sergei Vladimirovich Kudashev and Countess Vera Maximilianovna von Nieroth, she escaped Petrograd following the 1917 Russian Revolution with the assistance of American diplomat Norman Armour, whom she married in February 1919.[1][2][3] Over a diplomatic career spanning more than three decades, she accompanied her husband to major United States postings in Europe, North America, and South America—including Ottawa, Buenos Aires, Santiago, Madrid, and Caracas—and later donated his diplomatic papers to Princeton University.[3][4][5]
+**Princess Maria "Myra" Sergeyevna Kudasheva** (later **Myra Koudacheff Armour**; Russian: Княжна Мария Сергеевна Кудашева; 7 April 1895 or 1896 – 15 September 1990) was a Russian-born aristocrat and American diplomatic hostess. The daughter of Imperial Russian courtier [Prince Sergei Vladimirovich Kudashev](https://koudacheff.github.io/#Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/README-Sergei-Vladimirovich-Kudashev-1863-1933.md) and [Countess Vera Maximilianovna von Nieroth](https://koudacheff.github.io/#Wiki/Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920/README-Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920.md), she escaped Petrograd following the 1917 Russian Revolution with the assistance of American diplomat [Norman Armour](https://theo-armour.github.io/genealogy/#Wiki/Norman-Armour-Sr-1887-1982/README-Norman-Armour-Sr-1887-1982.md), whom she married in February 1919.[1][2][3] Over a diplomatic career spanning more than three decades, she accompanied her husband to major United States postings in Europe, North America, and South America—including Ottawa, Buenos Aires, Santiago, Madrid, and Caracas—and later donated his diplomatic papers to Princeton University.[3][4][5]
 
 | **Myra Koudacheff Armour** | |
 | :--- | :--- |
@@ -10,10 +10,10 @@
 | **Born** | 7 April 1895 (or 1896)<br>St. Petersburg, Russian Empire |
 | **Died** | 15 September 1990 (aged 94–95)<br>United States |
 | **Nationality** | Russian (until 1919)<br>American (from 1919) |
-| **Spouse** | Norman Armour (m. 1919; d. 1982) |
-| **Children** | Norman Armour Jr. (b. 1920) |
-| **Father** | Prince Sergei Vladimirovich Kudashev (1863–1933) |
-| **Mother** | Countess Vera Maximilianovna von Nieroth (1874–1920) |
+| **Spouse** | [Norman Armour](https://theo-armour.github.io/genealogy/#Wiki/Norman-Armour-Sr-1887-1982/README-Norman-Armour-Sr-1887-1982.md) (m. 1919; d. 1982) |
+| **Children** | [Norman Armour Jr.](https://theo-armour.github.io/genealogy/#Wiki/Norman-Armour-Jr-1920-1978/README-Norman-Armour-Jr-1920-1978.md) (b. 1920) |
+| **Father** | [Prince Sergei Vladimirovich Kudashev](https://koudacheff.github.io/#Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/README-Sergei-Vladimirovich-Kudashev-1863-1933.md) (1863–1933) |
+| **Mother** | [Countess Vera Maximilianovna von Nieroth](https://koudacheff.github.io/#Wiki/Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920/README-Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920.md) (1874–1920) |
 | **House** | Kudashev |
 
 ## Genealogy
@@ -22,9 +22,9 @@
 
 ## Early life in St. Petersburg
 
-Maria Sergeyevna Kudasheva—known throughout her life by the diminutive **Myra**—was born in St. Petersburg into the upper tier of the Russian Imperial aristocracy.[1][2] Her father, Prince Sergei Vladimirovich Kudashev (1863–1933), held the court ranks of *Kammerjunker* and *Kammerherr* (Chamberlain) under Emperor Nicholas II, served in the Main Directorate of Appanages, and sat on the boards of leading Russian financial and industrial enterprises.[1][6] Her mother, Countess Vera Maximilianovna von Nieroth (1874–1920), had served as a Maid of Honor (*freilina*) to Empress Alexandra Feodorovna and was the daughter of Imperial Master of the Hunt Count Maximilian von Nieroth and Anastasia Fyodorovna Trepova (sister of Prime Minister Alexander Trepov and Palace Commandant Dmitri Trepov).[1][7]
+Maria Sergeyevna Kudasheva—known throughout her life by the diminutive **Myra**—was born in St. Petersburg into the upper tier of the Russian Imperial aristocracy.[1][2] Her father, [Prince Sergei Vladimirovich Kudashev](https://koudacheff.github.io/#Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/README-Sergei-Vladimirovich-Kudashev-1863-1933.md) (1863–1933), held the court ranks of *Kammerjunker* and *Kammerherr* (Chamberlain) under Emperor Nicholas II, served in the Main Directorate of Appanages, and sat on the boards of leading Russian financial and industrial enterprises.[1][6] Her mother, [Countess Vera Maximilianovna von Nieroth](https://koudacheff.github.io/#Wiki/Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920/README-Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920.md) (1874–1920), had served as a Maid of Honor (*freilina*) to Empress Alexandra Feodorovna and was the daughter of Imperial Master of the Hunt [Count Maximilian von Nieroth](https://koudacheff.github.io/#Wiki/Maximilian-Carl-Benedict-von-Nieroth-1846-1914/README-Maximilian-Carl-Benedict-von-Nieroth-1846-1914.md) and [Anastasia Fyodorovna Trepova](https://koudacheff.github.io/#Wiki/Anastasia-Fyodorovna-Trepova-1849-1940/README-Anastasia-Fyodorovna-Trepova-1849-1940.md) (sister of Prime Minister [Alexander Trepov](https://koudacheff.github.io/#Wiki/Alexander-Fyodorovich-Trepov-1862-1928/README-Alexander-Fyodorovich-Trepov-1862-1928.md) and Palace Commandant [Dmitri Trepov](https://koudacheff.github.io/#Wiki/Dmitri-Feodorovich-Trepov-1855-1906/README-Dmitri-Feodorovich-Trepov-1855-1906.md)).[1][7]
 
-She grew up in St. Petersburg alongside her younger brother, Prince Sergei Sergeyevich Kudashev (1901–1991), residing at Mokhovaya Ulitsa, 6 and later at Bol'shaya Morskaya Ulitsa, 57—directly across the Moika Canal from the Yusupov Palace.[1][6][8] Raised in the multilingual environment of the St. Petersburg court nobility, she spoke fluent Russian, French, and English, and in 1915 met Norman Armour (1887–1982), a young American attaché then serving in Paris before his 1916 posting to the United States Embassy in Petrograd.[3][9]
+She grew up in St. Petersburg alongside her younger brother, [Prince Sergei Sergeyevich Kudashev](https://koudacheff.github.io/#Wiki/Sergei-Sergeyevich-Kudashev-1901-1991/README-Sergei-Sergeyevich-Kudashev-1901-1991.md) (1901–1991), residing at Mokhovaya Ulitsa, 6 and later at Bol'shaya Morskaya Ulitsa, 57—directly across the Moika Canal from the Yusupov Palace.[1][6][8] Raised in the multilingual environment of the St. Petersburg court nobility, she spoke fluent Russian, French, and English, and in 1915 met [Norman Armour](https://theo-armour.github.io/genealogy/#Wiki/Norman-Armour-Sr-1887-1982/README-Norman-Armour-Sr-1887-1982.md) (1887–1982), a young American attaché then serving in Paris before his 1916 posting to the United States Embassy in Petrograd.[3][9]
 
 ## 1917 Revolution and escape from Russia
 
@@ -34,7 +34,7 @@ In Sweden, the family settled at Villa Skärtofta in Saltsjöbaden, outside Stoc
 
 ## Marriage and diplomatic career
 
-On 2 February 1919, Princess Maria married Norman Armour in an Orthodox ceremony at the Russian church in Stockholm, with United States Minister to Sweden Ira Nelson Morris serving as best man (contemporary press notices also noted Armour's new diplomatic assignment to the American Embassy in Brussels).[2][11] Their son, Norman Armour Jr., was born in Brussels in February 1920, shortly after Princess Vera Kudasheva's death in Paris in January 1920.[1][2]
+On 2 February 1919, Princess Maria married Norman Armour in an Orthodox ceremony at the Russian church in Stockholm, with United States Minister to Sweden Ira Nelson Morris serving as best man (contemporary press notices also noted Armour's new diplomatic assignment to the American Embassy in Brussels).[2][11] Their son, [Norman Armour Jr.](https://theo-armour.github.io/genealogy/#Wiki/Norman-Armour-Jr-1920-1978/README-Norman-Armour-Jr-1920-1978.md), was born in Brussels in February 1920, shortly after Princess Vera Kudasheva's death in Paris in January 1920.[1][2]
 
 Over the next three decades, Myra Armour accompanied her husband across a series of senior United States diplomatic postings, gaining a reputation in diplomatic memoirs and press profiles as an accomplished linguist and hostess:[4][5][12]
 

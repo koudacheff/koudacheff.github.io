@@ -23,7 +23,7 @@
 * Death: 11 November 1901
 * Parents: [Alexander Sergeyevich Kudashev](https://koudacheff.github.io/#Wiki/Alexander-Sergeyevich-Kudashev-1830-1877/README-Alexander-Sergeyevich-Kudashev-1830-1877.md)
 * Marriage: [Maria Constantinovna Gortchakov](https://koudacheff.github.io/#Wiki/Maria-Constantinovna-Gortchakov-1871-1924/README-Maria-Constantinovna-Gortchakov-1871-1924.md) (1871–1924), married 16 April 1893, St. Petersburg, Russian Empire
-* Children with Maria Constantinovna Gortchakov: [Sophia Alexéievna Kudasheva](https://koudacheff.github.io/#Wiki/Sophia-Alexeievna-Kudasheva-1895-1968/README-Sophia-Alexeievna-Kudasheva-1895-1968.md) and [Maria Alexéievna Kudasheva](https://koudacheff.github.io/#Wiki/Maria-Alexeievna-Kudasheva-1901-1967/README-Maria-Alexeievna-Kudasheva-1901-1967.md)
+* Children with [Maria Constantinovna Gortchakov](https://koudacheff.github.io/#Wiki/Maria-Constantinovna-Gortchakov-1871-1924/README-Maria-Constantinovna-Gortchakov-1871-1924.md): [Sophia Alexéievna Kudasheva](https://koudacheff.github.io/#Wiki/Sophia-Alexeievna-Kudasheva-1895-1968/README-Sophia-Alexeievna-Kudasheva-1895-1968.md) and [Maria Alexéievna Kudasheva](https://koudacheff.github.io/#Wiki/Maria-Alexeievna-Kudasheva-1901-1967/README-Maria-Alexeievna-Kudasheva-1901-1967.md)
 
 ## Names and Spellings
 

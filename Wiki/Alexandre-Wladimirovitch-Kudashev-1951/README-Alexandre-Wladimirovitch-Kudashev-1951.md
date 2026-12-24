@@ -21,7 +21,7 @@
 * Birth: 28 May 1951, Buenos Aires, Argentina
 * Parents: [Wladimir Wladimirovitch Kudashev](https://koudacheff.github.io/#Wiki/Wladimir-Wladimirovitch-Kudashev-1905-1979/README-Wladimir-Wladimirovitch-Kudashev-1905-1979.md) and [Maria Gisela Rupp](https://koudacheff.github.io/#Wiki/Maria-Gisela-Rupp-1925/README-Maria-Gisela-Rupp-1925.md)
 * Marriage: [Cornelia Hedwig Martha Sudbrack](https://koudacheff.github.io/#Wiki/Cornelia-Hedwig-Martha-Sudbrack-1952/README-Cornelia-Hedwig-Martha-Sudbrack-1952.md) (born 1952), married 25 February 1980, Cologne, Germany
-* Children with Cornelia Hedwig Martha Sudbrack: [Nina (Valéria) Alexandrovna Kudasheva](https://koudacheff.github.io/#Wiki/Nina-Valeria-Alexandrovna-Kudasheva-1983/README-Nina-Valeria-Alexandrovna-Kudasheva-1983.md)
+* Children with [Cornelia Hedwig Martha Sudbrack](https://koudacheff.github.io/#Wiki/Cornelia-Hedwig-Martha-Sudbrack-1952/README-Cornelia-Hedwig-Martha-Sudbrack-1952.md): [Nina (Valéria) Alexandrovna Kudasheva](https://koudacheff.github.io/#Wiki/Nina-Valeria-Alexandrovna-Kudasheva-1983/README-Nina-Valeria-Alexandrovna-Kudasheva-1983.md)
 * Education: Doctor of philosophy (docteur en philosophie)
 
 ## Names and Spellings

@@ -23,7 +23,7 @@
 * Parents: [Wladimir Nicolaiévitch Kudashev](https://koudacheff.github.io/#Wiki/Wladimir-Nicolaievitch-Kudashev-1865-1945/README-Wladimir-Nicolaievitch-Kudashev-1865-1945.md) and [Anna Elisséievna Kotchanovsky](https://koudacheff.github.io/#Wiki/Anna-Elisseievna-Kotchanovsky-1877-unknown/README-Anna-Elisseievna-Kotchanovsky-1877-unknown.md)
 * Marriage: [Ruth Julia von Elert](https://koudacheff.github.io/#Wiki/Ruth-Julia-von-Elert-1896-1945/README-Ruth-Julia-von-Elert-1896-1945.md) (1896–1945), married 22 September 1934, 17th arrondissement, Paris, France
 * Marriage: [Maria Gisela Rupp](https://koudacheff.github.io/#Wiki/Maria-Gisela-Rupp-1925/README-Maria-Gisela-Rupp-1925.md) (born 1925), married 8 July 1947, Munich-Pasing, Bavaria, Germany
-* Children with Maria Gisela Rupp: [Alexandre Wladimirovitch Kudashev](https://koudacheff.github.io/#Wiki/Alexandre-Wladimirovitch-Kudashev-1951/README-Alexandre-Wladimirovitch-Kudashev-1951.md)
+* Children with [Maria Gisela Rupp](https://koudacheff.github.io/#Wiki/Maria-Gisela-Rupp-1925/README-Maria-Gisela-Rupp-1925.md): [Alexandre Wladimirovitch Kudashev](https://koudacheff.github.io/#Wiki/Alexandre-Wladimirovitch-Kudashev-1951/README-Alexandre-Wladimirovitch-Kudashev-1951.md)
 
 ## Names and Spellings
 

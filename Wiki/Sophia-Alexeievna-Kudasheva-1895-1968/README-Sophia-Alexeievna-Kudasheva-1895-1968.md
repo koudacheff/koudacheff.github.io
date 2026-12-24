@@ -23,7 +23,7 @@
 * Death: 19 October 1968, Straiton, Maybole, Scotland
 * Parents: [Alexis Alexandrovitch Kudashev](https://koudacheff.github.io/#Wiki/Alexis-Alexandrovitch-Kudashev-1861-1901/README-Alexis-Alexandrovitch-Kudashev-1861-1901.md) and [Maria Constantinovna Gortchakov](https://koudacheff.github.io/#Wiki/Maria-Constantinovna-Gortchakov-1871-1924/README-Maria-Constantinovna-Gortchakov-1871-1924.md)
 * Marriage: [Gaspard Patrick Hunter Blair](https://koudacheff.github.io/#Wiki/Gaspard-Patrick-Hunter-Blair-1895-1941/README-Gaspard-Patrick-Hunter-Blair-1895-1941.md) (1895–1941), married 12 May 1929, Aubourn, Lincoln, England
-* Children with Gaspard Patrick Hunter Blair: [Francis John Hunter Blair](https://koudacheff.github.io/#Wiki/Francis-John-Hunter-Blair-1930/README-Francis-John-Hunter-Blair-1930.md) and [Catherine Isabel Hunter Blair](https://koudacheff.github.io/#Wiki/Catherine-Isabel-Hunter-Blair-1933/README-Catherine-Isabel-Hunter-Blair-1933.md)
+* Children with [Gaspard Patrick Hunter Blair](https://koudacheff.github.io/#Wiki/Gaspard-Patrick-Hunter-Blair-1895-1941/README-Gaspard-Patrick-Hunter-Blair-1895-1941.md): [Francis John Hunter Blair](https://koudacheff.github.io/#Wiki/Francis-John-Hunter-Blair-1930/README-Francis-John-Hunter-Blair-1930.md) and [Catherine Isabel Hunter Blair](https://koudacheff.github.io/#Wiki/Catherine-Isabel-Hunter-Blair-1933/README-Catherine-Isabel-Hunter-Blair-1933.md)
 * Marriage: [Robert Cathcart Kemble Lambert](https://koudacheff.github.io/#Wiki/Robert-Cathcart-Kemble-Lambert-1874-1950/README-Robert-Cathcart-Kemble-Lambert-1874-1950.md) (1874–1950), married 18 July 1945, Ayr, Scotland
 * Note on the family: s.p. (sans postérité: no issue).
 

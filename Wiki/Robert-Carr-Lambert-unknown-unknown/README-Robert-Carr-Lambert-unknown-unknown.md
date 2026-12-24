@@ -14,7 +14,7 @@
 ## Genealogy
 
 * Marriage: [Mary Mabel Hamilton](https://koudacheff.github.io/#Wiki/Mary-Mabel-Hamilton-unknown-unknown/README-Mary-Mabel-Hamilton-unknown-unknown.md)
-* Children with Mary Mabel Hamilton: [Robert Cathcart Kemble Lambert](https://koudacheff.github.io/#Wiki/Robert-Cathcart-Kemble-Lambert-1874-1950/README-Robert-Cathcart-Kemble-Lambert-1874-1950.md)
+* Children with [Mary Mabel Hamilton](https://koudacheff.github.io/#Wiki/Mary-Mabel-Hamilton-unknown-unknown/README-Mary-Mabel-Hamilton-unknown-unknown.md): [Robert Cathcart Kemble Lambert](https://koudacheff.github.io/#Wiki/Robert-Cathcart-Kemble-Lambert-1874-1950/README-Robert-Cathcart-Kemble-Lambert-1874-1950.md)
 
 ## Names and Spellings
 

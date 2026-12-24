@@ -14,7 +14,7 @@
 ## Genealogy
 
 * Marriage: [Elda Chiesa](https://koudacheff.github.io/#Wiki/Elda-Chiesa-unknown-unknown/README-Elda-Chiesa-unknown-unknown.md)
-* Children with Elda Chiesa: [Achille Pelà](https://koudacheff.github.io/#Wiki/Achille-Pela-1921-1986/README-Achille-Pela-1921-1986.md)
+* Children with [Elda Chiesa](https://koudacheff.github.io/#Wiki/Elda-Chiesa-unknown-unknown/README-Elda-Chiesa-unknown-unknown.md): [Achille Pelà](https://koudacheff.github.io/#Wiki/Achille-Pela-1921-1986/README-Achille-Pela-1921-1986.md)
 
 ## Names and Spellings
 

@@ -21,7 +21,7 @@
 * Death: 1 June 1941, Crete, Greece. On board the cruiser Calcutta.
 * Parents: [Edward Hunter Blair](https://koudacheff.github.io/#Wiki/Edward-Hunter-Blair-unknown-unknown/README-Edward-Hunter-Blair-unknown-unknown.md) and [Cecilia Dora Farrer](https://koudacheff.github.io/#Wiki/Cecilia-Dora-Farrer-unknown-unknown/README-Cecilia-Dora-Farrer-unknown-unknown.md)
 * Marriage: [Sophia Alexéievna Kudasheva](https://koudacheff.github.io/#Wiki/Sophia-Alexeievna-Kudasheva-1895-1968/README-Sophia-Alexeievna-Kudasheva-1895-1968.md) (1895–1968), married 12 May 1929, Aubourn, Lincoln, England
-* Children with Sophia Alexéievna Kudasheva: [Francis John Hunter Blair](https://koudacheff.github.io/#Wiki/Francis-John-Hunter-Blair-1930/README-Francis-John-Hunter-Blair-1930.md) and [Catherine Isabel Hunter Blair](https://koudacheff.github.io/#Wiki/Catherine-Isabel-Hunter-Blair-1933/README-Catherine-Isabel-Hunter-Blair-1933.md)
+* Children with [Sophia Alexéievna Kudasheva](https://koudacheff.github.io/#Wiki/Sophia-Alexeievna-Kudasheva-1895-1968/README-Sophia-Alexeievna-Kudasheva-1895-1968.md): [Francis John Hunter Blair](https://koudacheff.github.io/#Wiki/Francis-John-Hunter-Blair-1930/README-Francis-John-Hunter-Blair-1930.md) and [Catherine Isabel Hunter Blair](https://koudacheff.github.io/#Wiki/Catherine-Isabel-Hunter-Blair-1933/README-Catherine-Isabel-Hunter-Blair-1933.md)
 * Occupation: Commander (capitaine de frégate), Royal Navy
 
 ## Names and Spellings

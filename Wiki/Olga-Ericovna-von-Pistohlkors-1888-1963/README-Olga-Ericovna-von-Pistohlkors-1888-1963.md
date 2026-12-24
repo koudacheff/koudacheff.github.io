@@ -6,7 +6,7 @@
 
 | `1911~-family-of-princess-paley.jpg` | "The family of Princess Olga Paley", about 1911; photographer unknown. Geni uses this photograph for Olga's profile, but neither Geni nor Wikimedia Commons says which figure she is. Public domain. | [Source](https://commons.wikimedia.org/wiki/File:The_family_of_Princess_Oga_Paley.JPG) |
 
-**Olga Erikovna von Pistohlkors** (Russian: Ольга Эриковна Пистолькорс; by her first marriage Countess von Kreutz, by her second Princess Kudasheva; 8 October 1888 – 1963) was a Russian noblewoman of Baltic-German descent. She was a daughter of Major General Erich von Pistohlkors and of Olga Valerianovna Karnovich, who later became [Princess Paley](https://koudacheff.github.io/#Wiki/Olga-Valerianovna-Paley-1865-1929/README-Olga-Valerianovna-Paley-1865-1929.md), the morganatic wife of Grand Duke Paul Alexandrovich of Russia.[1][2] In 1922, in Florence, she became the second wife of [Prince Sergei Vladimirovich Kudashev](https://koudacheff.github.io/#Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/README-Sergei-Vladimirovich-Kudashev-1863-1933.md) (1863–1933).[1][2][3]
+**Olga Erikovna von Pistohlkors** (Russian: Ольга Эриковна Пистолькорс; by her first marriage Countess von Kreutz, by her second Princess Kudasheva; 8 October 1888 – 1963) was a Russian noblewoman of Baltic-German descent. She was a daughter of Major General Erich von Pistohlkors and of [Olga Valerianovna Karnovich](https://koudacheff.github.io/#Wiki/Olga-Valerianovna-Paley-1865-1929/README-Olga-Valerianovna-Paley-1865-1929.md), who later became [Princess Paley](https://koudacheff.github.io/#Wiki/Olga-Valerianovna-Paley-1865-1929/README-Olga-Valerianovna-Paley-1865-1929.md), the morganatic wife of Grand Duke Paul Alexandrovich of Russia.[1][2] In 1922, in Florence, she became the second wife of [Prince Sergei Vladimirovich Kudashev](https://koudacheff.github.io/#Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/README-Sergei-Vladimirovich-Kudashev-1863-1933.md) (1863–1933).[1][2][3]
 
 Very little is recorded about her own life. The fullest glimpses of her are in her mother's memoir, *Souvenirs de Russie* (1923), where she appears as "Countess Kreutz".[10] This page sets out what the sources say and marks what is not yet confirmed.
 
@@ -15,10 +15,10 @@ Very little is recorded about her own life. The fullest glimpses of her are in h
 | **Native name** | Ольга Эриковна Пистолькорс |
 | **Born** | 8 October 1888<br>Kronstadt, near St. Petersburg, Russian Empire[1] |
 | **Died** | 1963<br>Rome, according to one source[3] |
-| **Spouses** | Count Alexander Alexandrovich von Kreutz (m. 1906; divorced)<br>Prince Sergei Vladimirovich Kudashev (m. 1922; d. 1933) |
+| **Spouses** | Count Alexander Alexandrovich von Kreutz (m. 1906; divorced)<br>[Prince Sergei Vladimirovich Kudashev](https://koudacheff.github.io/#Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/README-Sergei-Vladimirovich-Kudashev-1863-1933.md) (m. 1922; d. 1933) |
 | **Children** | Count Alexander Alexandrovich von Kreutz (1907–1980)<br>[Olga Sergeyevna Kudasheva](https://koudacheff.github.io/#Wiki/Olga-Sergeyevna-Kudasheva-Pela-1926-unknown/README-Olga-Sergeyevna-Kudasheva-Pela-1926-unknown.md) (b. 1926; later Olga Pelà) |
 | **Father** | [Erich Gerhard von Pistohlkors](https://koudacheff.github.io/#Wiki/Erich-Gerhard-von-Pistohlkors-1853-1935/README-Erich-Gerhard-von-Pistohlkors-1853-1935.md) (1853–1935) |
-| **Mother** | Olga Valerianovna Karnovich, later Princess Paley (1864 or 1865–1929) |
+| **Mother** | [Olga Valerianovna Karnovich](https://koudacheff.github.io/#Wiki/Olga-Valerianovna-Paley-1865-1929/README-Olga-Valerianovna-Paley-1865-1929.md), later Princess Paley (1864 or 1865–1929) |
 | **House** | Pistohlkors |
 
 ## Genealogy
@@ -27,7 +27,7 @@ Very little is recorded about her own life. The fullest glimpses of her are in h
 
 ## Family background
 
-Her father, Erich Gerhard von Pistohlkors (Эрик Августович фон Пистолькорс, 1853–1935), was a Russian officer from a Baltic-German noble family who reached the rank of major general and died in Riga.[1][2] Her mother, Olga Valerianovna Karnovich, was the daughter of the chamberlain Valerian Gavrilovich Karnovich and Olga Vasilyevna Meszaros.[1][2] The couple married in 1884.[1][2]
+Her father, [Erich Gerhard von Pistohlkors](https://koudacheff.github.io/#Wiki/Erich-Gerhard-von-Pistohlkors-1853-1935/README-Erich-Gerhard-von-Pistohlkors-1853-1935.md) (Эрик Августович фон Пистолькорс, 1853–1935), was a Russian officer from a Baltic-German noble family who reached the rank of major general and died in Riga.[1][2] Her mother, Olga Valerianovna Karnovich, was the daughter of the chamberlain [Valerian Gavrilovich Karnovich](https://koudacheff.github.io/#Wiki/Valerian-Gavrilovich-Karnovich-1823-1891/README-Valerian-Gavrilovich-Karnovich-1823-1891.md) and [Olga Vasilyevna Meszaros](https://koudacheff.github.io/#Wiki/Olga-Vasilyevna-Meszaros-Karnovich-1826-1919/README-Olga-Vasilyevna-Meszaros-Karnovich-1826-1919.md).[1][2] The couple married in 1884.[1][2]
 
 The children of the marriage were:[1][2]
 
@@ -84,9 +84,9 @@ On 10 April 1922, in Florence, Olga married Prince Sergei Vladimirovich Kudashev
 
 How the two met is not recorded. Both were in Sweden as refugees: Olga went there in the spring of 1917, and Prince Sergei and his family lived at Saltsjöbaden, near Stockholm, in 1917–1918.[7][10] No source seen so far says that they knew each other there.
 
-The marriage made her stepmother to his two grown children, [Princess Maria (Myra) Sergeyevna](https://koudacheff.github.io/#Wiki/Maria-Sergeyevna-Kudasheva-1896-1990/README-Maria-Sergeyevna-Kudasheva-1896-1990.md) (1896–1990), the wife of the American diplomat Norman Armour, and Prince Sergei Sergeyevich (1901–1991). Olga was eight years older than her stepdaughter.
+The marriage made her stepmother to his two grown children, [Princess Maria (Myra) Sergeyevna](https://koudacheff.github.io/#Wiki/Maria-Sergeyevna-Kudasheva-1896-1990/README-Maria-Sergeyevna-Kudasheva-1896-1990.md) (1896–1990), the wife of the American diplomat Norman Armour, and [Prince Sergei Sergeyevich](https://koudacheff.github.io/#Wiki/Sergei-Sergeyevich-Kudashev-1901-1991/README-Sergei-Sergeyevich-Kudashev-1901-1991.md) (1901–1991). Olga was eight years older than her stepdaughter.
 
-In 1926 Olga and Sergei had a daughter, Olga Sergeyevna Kudasheva, who married Achille Pelà in 1955.[1][3][7] In the same year Sergei obtained Italian recognition of his princely title by a Royal Decree of 3 September 1926.[7]
+In 1926 Olga and Sergei had a daughter, [Olga Sergeyevna Kudasheva](https://koudacheff.github.io/#Wiki/Olga-Sergeyevna-Kudasheva-Pela-1926-unknown/README-Olga-Sergeyevna-Kudasheva-Pela-1926-unknown.md), who married [Achille Pelà](https://koudacheff.github.io/#Wiki/Achille-Pela-1921-1986/README-Achille-Pela-1921-1986.md) in 1955.[1][3][7] In the same year Sergei obtained Italian recognition of his princely title by a Royal Decree of 3 September 1926.[7]
 
 Prince Sergei died in Florence on 27 or 28 February 1933 and was buried in the Cimitero Evangelico agli Allori.[7] Olga was a widow at forty-four, with a daughter of six or seven.
 

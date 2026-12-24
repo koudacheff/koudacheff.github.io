@@ -13,9 +13,9 @@
 | **Native name** | Графиня Анастасия Фёдоровна Нирод (Трепова) |
 | **Born** | 15 May 1849<br>Kiev, Russian Empire |
 | **Died** | 25 September 1940 (aged 91)<br>Amblainville, Oise, France |
-| **Spouse** | Count Maximilian von Nieroth (1846–1914) |
+| **Spouse** | [Count Maximilian von Nieroth](https://koudacheff.github.io/#Wiki/Maximilian-Carl-Benedict-von-Nieroth-1846-1914/README-Maximilian-Carl-Benedict-von-Nieroth-1846-1914.md) (1846–1914) |
 | **Children** | [Fyodor](https://koudacheff.github.io/#Wiki/Fyodor-Maximilianovich-von-Nieroth-1871-1952/README-Fyodor-Maximilianovich-von-Nieroth-1871-1952.md) (1871–1952)<br>[Vera](https://koudacheff.github.io/#Wiki/Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920/README-Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920.md) (1874–1920) |
-| **Father** | General Fyodor Fyodorovich Trepov (1812–1889) |
+| **Father** | [General Fyodor Fyodorovich Trepov](https://koudacheff.github.io/#Wiki/Fyodor-Fyodorovich-Trepov-1809-1889/README-Fyodor-Fyodorovich-Trepov-1809-1889.md) (1812–1889) |
 | **Mother** | [Vera Vasilyevna Lukashevich](https://koudacheff.github.io/#Wiki/Vera-Vasilyevna-Lukashevich-Trepova-1821-1866/README-Vera-Vasilyevna-Lukashevich-Trepova-1821-1866.md) (1817 or 1821 – 1866) |
 
 ## Genealogy
@@ -24,7 +24,7 @@
 
 ## Family
 
-Anastasia Fyodorovna Trepova was born in Kiev on 15 May 1849, according to the genealogical record in this folder.[1] She was the eldest of the nine children of Fyodor Fyodorovich Trepov, then a gendarme officer, and [Vera Vasilyevna Lukashevich](https://koudacheff.github.io/#Wiki/Vera-Vasilyevna-Lukashevich-Trepova-1821-1866/README-Vera-Vasilyevna-Lukashevich-Trepova-1821-1866.md).[2][3] Her mother died in 1866, the year her father was called to St. Petersburg as chief of police and the family was confirmed in the hereditary nobility.[2][3]
+Anastasia Fyodorovna Trepova was born in Kiev on 15 May 1849, according to the genealogical record in this folder.[1] She was the eldest of the nine children of [Fyodor Fyodorovich Trepov](https://koudacheff.github.io/#Wiki/Fyodor-Fyodorovich-Trepov-1809-1889/README-Fyodor-Fyodorovich-Trepov-1809-1889.md), then a gendarme officer, and [Vera Vasilyevna Lukashevich](https://koudacheff.github.io/#Wiki/Vera-Vasilyevna-Lukashevich-Trepova-1821-1866/README-Vera-Vasilyevna-Lukashevich-Trepova-1821-1866.md).[2][3] Her mother died in 1866, the year her father was called to St. Petersburg as chief of police and the family was confirmed in the hereditary nobility.[2][3]
 
 Her brothers and sisters were:[2]
 
@@ -41,10 +41,10 @@ A research note in this wiki describes her as a former maid of honour to Empress
 
 ## Marriage
 
-She married Count Maximilian von Nieroth, a young official who had joined her father's office at the St. Petersburg police in 1868.[5] The date of the marriage has not been found. Their son was born in St. Petersburg in 1871.[6] They had two children:[5]
+She married [Count Maximilian von Nieroth](https://koudacheff.github.io/#Wiki/Maximilian-Carl-Benedict-von-Nieroth-1846-1914/README-Maximilian-Carl-Benedict-von-Nieroth-1846-1914.md), a young official who had joined her father's office at the St. Petersburg police in 1868.[5] The date of the marriage has not been found. Their son was born in St. Petersburg in 1871.[6] They had two children:[5]
 
-* **Count Fyodor (Theodor) Maximilianovich von Nieroth** (1871–1952), major general, who commanded the Life Guards Dragoon Regiment.
-* **Countess Vera Maximilianovna von Nieroth** (1874–1920), maid of honour to Empress Alexandra Feodorovna, who in 1894 married Prince Sergei Vladimirovich Kudashev. Their daughter Maria married the American diplomat Norman Armour.[4]
+* **[Count Fyodor (Theodor) Maximilianovich von Nieroth](https://koudacheff.github.io/#Wiki/Fyodor-Maximilianovich-von-Nieroth-1871-1952/README-Fyodor-Maximilianovich-von-Nieroth-1871-1952.md)** (1871–1952), major general, who commanded the Life Guards Dragoon Regiment.
+* **[Countess Vera Maximilianovna von Nieroth](https://koudacheff.github.io/#Wiki/Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920/README-Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920.md)** (1874–1920), maid of honour to Empress Alexandra Feodorovna, who in 1894 married [Prince Sergei Vladimirovich Kudashev](https://koudacheff.github.io/#Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/README-Sergei-Vladimirovich-Kudashev-1863-1933.md). Their daughter [Maria](https://koudacheff.github.io/#Wiki/Maria-Sergeyevna-Kudasheva-1896-1990/README-Maria-Sergeyevna-Kudasheva-1896-1990.md) married the American diplomat [Norman Armour](https://theo-armour.github.io/genealogy/#Wiki/Norman-Armour-Sr-1887-1982/README-Norman-Armour-Sr-1887-1982.md).[4]
 
 Her husband rose to be a *Jägermeister* of the court and a member of the State Council, and owned land in Volhynia. Russian Wikipedia mentions an ancestral estate of hers there as well.[5] He died in May 1914.[5]
 

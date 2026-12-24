@@ -14,7 +14,7 @@
 ## Genealogy
 
 * Marriage: [Robert Carr Lambert](https://koudacheff.github.io/#Wiki/Robert-Carr-Lambert-unknown-unknown/README-Robert-Carr-Lambert-unknown-unknown.md)
-* Children with Robert Carr Lambert: [Robert Cathcart Kemble Lambert](https://koudacheff.github.io/#Wiki/Robert-Cathcart-Kemble-Lambert-1874-1950/README-Robert-Cathcart-Kemble-Lambert-1874-1950.md)
+* Children with [Robert Carr Lambert](https://koudacheff.github.io/#Wiki/Robert-Carr-Lambert-unknown-unknown/README-Robert-Carr-Lambert-unknown-unknown.md): [Robert Cathcart Kemble Lambert](https://koudacheff.github.io/#Wiki/Robert-Cathcart-Kemble-Lambert-1874-1950/README-Robert-Cathcart-Kemble-Lambert-1874-1950.md)
 
 ## Names and Spellings
 

@@ -14,7 +14,7 @@
 ## Genealogy
 
 * Marriage: [Alfredo Pela](https://koudacheff.github.io/#Wiki/Alfredo-Pela-unknown-unknown/README-Alfredo-Pela-unknown-unknown.md)
-* Children with Alfredo Pela: [Achille Pelà](https://koudacheff.github.io/#Wiki/Achille-Pela-1921-1986/README-Achille-Pela-1921-1986.md)
+* Children with [Alfredo Pela](https://koudacheff.github.io/#Wiki/Alfredo-Pela-unknown-unknown/README-Alfredo-Pela-unknown-unknown.md): [Achille Pelà](https://koudacheff.github.io/#Wiki/Achille-Pela-1921-1986/README-Achille-Pela-1921-1986.md)
 
 ## Names and Spellings
 
