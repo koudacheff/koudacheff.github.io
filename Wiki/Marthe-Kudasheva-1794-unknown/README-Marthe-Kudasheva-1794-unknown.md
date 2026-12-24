@@ -54,4 +54,9 @@ Found on the web with Claude. Each line names where it was read. None of it has 
 * **Dates and husband.** Марфа Даниловна, 1791–1870, born at Beletskovka, wife of Major-General K. G. Gerbel (1794–1869), buried in St Petersburg: [an article by A. Reznik on the Kudashevs at Beletskovka](https://kremenhistory.org.ua/knjaz-d-i-kudashev-i-ego-semja-v-istorii-beleckovki/) (2018), which gives no sources except a parish register for the births at Beletskovka
 * **Birth year.** The article says 1791; Ferrand says 1794, which is the year the article gives for her husband
 
+### 2026-12-23 ~ Russian Wikipedia family articles
+
+From the Russian Wikipedia articles on the Nirod and Kudashev families, read on this date, set against the notes in the [documents](https://koudacheff.github.io/#documents/README.md) folder. Wikipedia is not an original record. Nothing above has been changed.
+
+* **A possible son with an article.** The family tree in [Кудашевы](https://ru.wikipedia.org/wiki/Кудашевы) has Марфа Даниловна Кудашева, 1794–1870, and links [Гербель, Даниил Карлович](https://ru.wikipedia.org/wiki/Гербель,_Даниил_Карлович), 1819–1873. It also names Maria Karlovna (1820–1895), Alexandra Karlovna (1823–1853) and Nikolai Karlovich Gerbel (1837–1927). The tree does not show how they are related to her; the patronymic fits a husband named Karl. I have not read the article
 ## My Comments

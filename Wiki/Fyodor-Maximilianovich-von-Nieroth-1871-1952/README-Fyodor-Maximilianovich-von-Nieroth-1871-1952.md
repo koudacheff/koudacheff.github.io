@@ -102,3 +102,10 @@ Found on the web with Claude. Each line names where it was read. None of it has 
 * **Son Mikhail.** Born in St. Petersburg on 25 November 1899, died in Paris on 28 February 1944, buried at Père Lachaise. He received the St. George Cross, 4th class, and was an officer in Cossack units in the Civil War. He married Countess Ekaterina Petrovna Kleinmichel in Berlin on 3 July 1922. They had a son and a daughter, whose families I have left out because some may be living ([Tomazov, Counts Nirod](<https://web.archive.org/web/20071114202749/http://www.petergen.com/dk/nieroth.pdf>))
 * **Daughter Darya.** Born in St. Petersburg on 3 November (15 November, New Style) 1900, died in Washington on 13 March 1979. In 1940 in Calcutta she married Richard W. Byrd (1899–1975), the United States consul there ([Tomazov, Counts Nirod](<https://web.archive.org/web/20071114202749/http://www.petergen.com/dk/nieroth.pdf>))
 * **His memoirs.** Russian Wikipedia names *Ширвинт. 1/14 августа 1914 г.: Лейб-драгуны дома и на войне* (Paris, 1930–1931) and *Воспоминания камер-пажа* (1959) ([Russian Wikipedia, F. M. Nirod](<https://ru.wikipedia.org/wiki/Нирод,_Фёдор_Максимилианович>))
+
+### 2026-12-23 ~ Russian Wikipedia family articles
+
+From the Russian Wikipedia articles on the Nirod and Kudashev families, read on this date, set against the notes in the [documents](https://koudacheff.github.io/#documents/README.md) folder. Wikipedia is not an original record. Nothing above has been changed.
+
+* **The family article.** [Нироды](https://ru.wikipedia.org/wiki/Нироды) lists him as major general, a hero of the First World War and a White émigré, 1871–1952. His grandfather [Evstafy Evstafyevich](https://ru.wikipedia.org/wiki/Нирод,_Евстафий_Евстафьевич) has an article too
+* **A cousin of the same name and service.** The article lists Fyodor Mikhailovich Nirod (1878–1913), aide-de-camp to the Emperor, colonel, without an article of his own. He is not in this wiki

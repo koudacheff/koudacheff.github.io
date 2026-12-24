@@ -64,4 +64,9 @@ Found on the web with Claude. Each line names where it was read. None of it has 
   * Mikhail (born 1895, died after 1924), emigrated with his parents
 * **Grandchildren, through Fyodor.** Dmitry (born 1903, died in Kiev about 1921), Marina (1904–1984) and Fyodor (1907–1996) ([Tomazov, Counts Nirod](<https://web.archive.org/web/20071114202749/http://www.petergen.com/dk/nieroth.pdf>)). The younger Fyodor became chief designer of the Kiev Opera and Ballet Theatre and People's Artist of the USSR ([Russian Wikipedia, F. F. Nirod](<https://ru.wikipedia.org/wiki/Нирод,_Фёдор_Фёдорович>)). Later generations are left out here.
 
+### 2026-12-23 ~ Russian Wikipedia family articles
+
+From the Russian Wikipedia articles on the Nirod and Kudashev families, read on this date, set against the notes in the [documents](https://koudacheff.github.io/#documents/README.md) folder. Wikipedia is not an original record. Nothing above has been changed.
+
+* **The family article.** [Нироды](https://ru.wikipedia.org/wiki/Нироды) lists her husband as Mavriky (Mikhail) Evstafyevich, 1852–1930, assistant minister of the Imperial Court, and, without articles of their own, Fyodor Mikhailovich (1878–1913), Alexei Mikhailovich (1882–1904, midshipman on the *Varyag*) and Georgy Mikhailovich (1884–1905, midshipman on the *Svetlana*, killed at Tsushima). The family tree there also has a Mikhail Fyodorovich Nirod (1899–1944)
 ## My Comments

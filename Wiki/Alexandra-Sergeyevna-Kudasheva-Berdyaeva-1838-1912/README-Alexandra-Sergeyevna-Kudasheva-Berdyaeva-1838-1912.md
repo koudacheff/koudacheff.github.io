@@ -87,4 +87,9 @@ From the 76 scans in the [Documents Gallery](https://koudacheff.github.io/#WordP
 * **Ikonnikov.** No. 67: born 10 March 1838, married to Alexandre Mikhaïlovitch Berdiaev ([scan 0014](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0014.jpg))
 * **In the Lavra guide.** The entry for her father says she married the cavalry captain A. M. Berdyaev and names their sons Nikolai, the philosopher, and Sergei, a poet, translator, theatre critic and doctor ([scan 0056](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0056.jpg))
 
+### 2026-12-23 ~ Russian Wikipedia family articles
+
+From the Russian Wikipedia articles on the Nirod and Kudashev families, read on this date, set against the notes in the [documents](https://koudacheff.github.io/#documents/README.md) folder. Wikipedia is not an original record. Nothing above has been changed.
+
+* **Her elder son has an article.** The family tree in [Кудашевы](https://ru.wikipedia.org/wiki/Кудашевы) links [Бердяев, Сергей Александрович (поэт)](https://ru.wikipedia.org/wiki/Бердяев,_Сергей_Александрович_%28поэт%29), 1860–1914. The tree does not show how he is related; the Lavra guide and Lowrie, in the note above, both give her a son Sergei
 ## My Comments

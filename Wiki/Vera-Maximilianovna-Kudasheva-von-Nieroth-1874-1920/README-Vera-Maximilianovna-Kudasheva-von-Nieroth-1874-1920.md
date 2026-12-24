@@ -121,3 +121,9 @@ From the 76 scans in the [Documents Gallery](https://koudacheff.github.io/#WordP
 
 * **Ikonnikov.** Under her husband, no. 91: Countess Vera, born 23 July 1874, died 26 January 1920, buried at Père Lachaise in Paris; daughter of Count Maximilien Evstafievitch Nieroth and Anastasia Fedorovna Trepov; a maid of honour ([scan 0016](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0016.jpg)). Ikonnikov, *La Noblesse de Russie*, 2nd ed., tome H.1 (Paris, 1959), "Les princes Koudachev"
 * **The court almanac.** *Almanach de St-Pétersbourg* 1913/14, p. 298: Véra Maximilianovna, born Countess Nieroth, former maid of honour to Their Majesties the Empresses; for her parents and brothers it points to the entry of Count Maximilian Nieroth ([scan 0005](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0005.jpg))
+
+### 2026-12-23 ~ Russian Wikipedia family articles
+
+From the Russian Wikipedia articles on the Nirod and Kudashev families, read on this date, set against the notes in the [documents](https://koudacheff.github.io/#documents/README.md) folder. Wikipedia is not an original record. Nothing above has been changed.
+
+* **The family article.** [Нироды](https://ru.wikipedia.org/wiki/Нироды) is the Russian Wikipedia article on her father's family. It lists her father, her brother Fyodor, her uncle Mikhail and her grandfather [Evstafy Evstafyevich](https://ru.wikipedia.org/wiki/Нирод,_Евстафий_Евстафьевич), each with an article of his own. She is not named in it

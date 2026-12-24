@@ -1,6 +1,6 @@
 # Koudacheff Wiki
 
-One folder per person: the Kudashev princes, the families they married into (Trepov, von Nieroth, Horvat, Pistohlkors and others) and their descendants. 162 people in all.
+One folder per person: the Kudashev princes, the families they married into (Trepov, von Nieroth, Horvat, Pistohlkors and others) and their descendants. 164 people in all.
 
 These pages moved here from [Theo Armour's genealogy](https://theo-armour.github.io/genealogy) on 2026-12-23. The pages there are now placeholders that link here. The [style guide](https://theo-armour.github.io/genealogy/#Wiki/README.md) for a page is still the one in that repo.
 
@@ -72,6 +72,7 @@ These pages moved here from [Theo Armour's genealogy](https://theo-armour.github
 * [Count Fyodor Maximilianovich von Nieroth](Fyodor-Maximilianovich-von-Nieroth-1871-1952/README-Fyodor-Maximilianovich-von-Nieroth-1871-1952.md) ~ 1871–1952
 * [Gaspard Patrick Hunter Blair](Gaspard-Patrick-Hunter-Blair-1895-1941/README-Gaspard-Patrick-Hunter-Blair-1895-1941.md) ~ 1895–1941
 * [Grégori Kudashev](Gregori-Kudashev-unknown-unknown/README-Gregori-Kudashev-unknown-unknown.md) ~ ?–?
+* [Count Gustav Reinhold Johann von Nieroth](Gustav-Reinhold-Johann-von-Nieroth-1799-1881/README-Gustav-Reinhold-Johann-von-Nieroth-1799-1881.md) ~ 1799–1881
 * [Gustav Sudbrack](Gustav-Sudbrack-unknown-unknown/README-Gustav-Sudbrack-unknown-unknown.md) ~ ?–?
 * [Irina Sirotinine](Irina-Sirotinine-1925/README-Irina-Sirotinine-1925.md) ~ 1925
 * [Ivan Kudashev](Ivan-Kudashev-1859-1933/README-Ivan-Kudashev-1859-1933.md) ~ 1859–1933
@@ -129,6 +130,7 @@ These pages moved here from [Theo Armour's genealogy](https://theo-armour.github
 * [Ossip Kudashev](Ossip-Kudashev-unknown-unknown/README-Ossip-Kudashev-unknown-unknown.md) ~ ?–?
 * [Paul Ferdinand Alexis von Elert](Paul-Ferdinand-Alexis-von-Elert-unknown-unknown/README-Paul-Ferdinand-Alexis-von-Elert-unknown-unknown.md) ~ ?–?
 * [Paul Kudashev](Paul-Kudashev-unknown-unknown/README-Paul-Kudashev-unknown-unknown.md) ~ ?–?
+* [Pauline Dorothea Elisabeth von Stenger](Pauline-Dorothea-Elisabeth-von-Stenger-1816-1880/README-Pauline-Dorothea-Elisabeth-von-Stenger-1816-1880.md) ~ 1816–1880
 * [Robert Carr Lambert](Robert-Carr-Lambert-unknown-unknown/README-Robert-Carr-Lambert-unknown-unknown.md) ~ ?–?
 * [Robert Cathcart Kemble Lambert](Robert-Cathcart-Kemble-Lambert-1874-1950/README-Robert-Cathcart-Kemble-Lambert-1874-1950.md) ~ 1874–1950
 * [Ruth Julia von Elert](Ruth-Julia-von-Elert-1896-1945/README-Ruth-Julia-von-Elert-1896-1945.md) ~ 1896–1945

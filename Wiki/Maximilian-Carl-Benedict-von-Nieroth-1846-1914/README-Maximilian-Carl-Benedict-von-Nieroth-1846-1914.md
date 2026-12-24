@@ -19,8 +19,8 @@
 | **Court rank** | *Jägermeister* (1898) |
 | **Spouse** | [Anastasia Fyodorovna Trepova](https://koudacheff.github.io/#Wiki/Anastasia-Fyodorovna-Trepova-1849-1940/README-Anastasia-Fyodorovna-Trepova-1849-1940.md) (1849–1940) |
 | **Children** | [Fyodor](https://koudacheff.github.io/#Wiki/Fyodor-Maximilianovich-von-Nieroth-1871-1952/README-Fyodor-Maximilianovich-von-Nieroth-1871-1952.md) (1871–1952)<br>[Vera](https://koudacheff.github.io/#Wiki/Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920/README-Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920.md) (1874–1920) |
-| **Father** | Count Evstafy Evstafyevich Nirod (Gustaf Reinhold Johan von Nieroth), general of cavalry |
-| **Mother** | Paulina Fyodorovna Shtenger (Pauline Dorothea Elisabeth von Stenger) |
+| **Father** | [Count Evstafy Evstafyevich Nirod](https://koudacheff.github.io/#Wiki/Gustav-Reinhold-Johann-von-Nieroth-1799-1881/README-Gustav-Reinhold-Johann-von-Nieroth-1799-1881.md) (Gustaf Reinhold Johan von Nieroth), general of cavalry |
+| **Mother** | [Paulina Fyodorovna Shtenger](https://koudacheff.github.io/#Wiki/Pauline-Dorothea-Elisabeth-von-Stenger-1816-1880/README-Pauline-Dorothea-Elisabeth-von-Stenger-1816-1880.md) (Pauline Dorothea Elisabeth von Stenger) |
 | **Religion** | Lutheran |
 
 ## Genealogy
@@ -97,3 +97,13 @@ Found on the web with Claude. Each line names where it was read. None of it has 
 * **Title.** On 4 May 1887 the Senate entered him and his children among the Counts Nirod ([Tomazov, Counts Nirod](<https://web.archive.org/web/20071114202749/http://www.petergen.com/dk/nieroth.pdf>))
 * **Other posts.** Privy councillor (21 December 1905); member of the Alexeyevsky committee for the wounded (1906) ([Tomazov, Counts Nirod](<https://web.archive.org/web/20071114202749/http://www.petergen.com/dk/nieroth.pdf>))
 * **A difference.** Tomazov dates his Order of St. Alexander Nevsky to 23 April 1907; this page has 1908 ([Tomazov, Counts Nirod](<https://web.archive.org/web/20071114202749/http://www.petergen.com/dk/nieroth.pdf>))
+
+### 2026-12-23 ~ Russian Wikipedia family articles
+
+From the Russian Wikipedia articles on the Nirod and Kudashev families, read on this date, set against the notes in the [documents](https://koudacheff.github.io/#documents/README.md) folder. Wikipedia is not an original record. Nothing above has been changed.
+
+* **The family article.** [Нироды](https://ru.wikipedia.org/wiki/Нироды) lists him as privy councillor, master of the hunt and member of the State Council. It gives his birth as 1848 in its list and 1846/1848 in its family tree; this page has 1846
+* **His father has an article.** [Нирод, Евстафий Евстафьевич](https://ru.wikipedia.org/wiki/Нирод,_Евстафий_Евстафьевич) (Gustav Johann), general of cavalry, commander of the 4th Cavalry Division. The list gives 1799–1881, the tree on the same page 1799–1871. He now has [a page here](https://koudacheff.github.io/#Wiki/Gustav-Reinhold-Johann-von-Nieroth-1799-1881/README-Gustav-Reinhold-Johann-von-Nieroth-1799-1881.md)
+* **Uncles with articles.** The same article lists Alexander Evstafyevich (1805–1881), general of cavalry; Nikolai Evstafyevich (1806–1864), major general; and Mikhail Evstafyevich (1815–1871), lieutenant general. How each is related to him is for the articles to show; I have not read them
+* **The origin of the title.** The article's history says the Swedish major Magnus Wilhelm von Nirod was made a baron in 1687 and a Karl von Nirod a count in 1706
+* **A nephew.** Fyodor Mikhailovich Nirod (1878–1913), aide-de-camp to the Emperor, colonel, is listed without an article of his own. He is not in this wiki
