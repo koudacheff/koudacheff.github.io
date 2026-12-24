@@ -2,7 +2,7 @@
 
 ## 2026-12-23
 
-* **Favicon** — `favicon.png`, the shield from the 1904 coat of arms (crossed sabres under a crescent and star), cropped from `images/kudashev-coat-of-arms-1904.jpg`. Set as `faviconFile` in the TooToo config block, so it is the tab icon and the header icon
+* **Favicon** — `favicon.png`, the charge from the shield of the 1904 coat of arms (crossed sabres under a crescent and star on red, with no border), cropped from `images/kudashev-coat-of-arms-1904.jpg`. Set as `faviconFile` in the TooToo config block, so it is the tab icon and the header icon
 
 * **Family links in the biographies** — on 74 pages, family members named in the summary tables and the text now link to their own pages: parents, spouses, children and siblings, at the first mention. No wording changed. People with no page yet stay plain text. Checked: every wiki link on every page resolves
 
