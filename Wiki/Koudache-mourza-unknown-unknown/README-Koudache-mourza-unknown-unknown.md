@@ -55,4 +55,11 @@ Found on the web with Claude. Each line names where it was read. None of it has 
 * **The printed tree.** Lobanov-Rostovsky, *Русская родословная книга*, 2nd ed., vol. 1 (St Petersburg, 1895), pp. 289–293, corrections pp. 450–451: [scan at archive.org](https://archive.org/details/1-1895/page/n296/mode/1up). It starts with Chepai and runs to about 1890. Ferrand's early chart follows it closely
 * **Not seen yet:** Dumin, *Дворянские роды Российской империи*, vol. 3 (Moscow, 1996), pp. 165–171, the likeliest modern account; and Akchurin, "Родословные татарских князей из фонда Саровского монастыря" (Kazan, 2011)
 
+### 2026-12-23 ~ The family web site of 2007–2010
+
+From posts on the family web site koudachev.wordpress.com, copied in this repo under [WordPress-Posts](https://koudacheff.github.io/#WordPress-Posts/README.md). They are family accounts and name no sources. Nothing above has been changed.
+
+* **Two branches.** Marion Scheinberger-Koudacheff's account of 2009 says one branch of the family stayed Muslim and the other became Christian early in the 17th century, since the Orthodox faith was required for admission to the Russian nobility. "Our ancestor Kudach Murza took the precaution to only convert his first three sons" ([The Princes Kudachev](https://koudacheff.github.io/#WordPress-Posts/2009/2009-02-09-the-princes-kudachev-koudacheff.md))
+* **Land and bees.** It says Boris Godunov gave him land in the Temnikov region, and that the family's wealth came from keeping bees, which are still in the arms of Temnikov and Tambov
+* **Akchurin.** A 2010 post points to letters patent of the early 16th century from Grand Duke Vasili Ivanovich to Prince Akchura Adashev and his children, for estates on the river Tsna, and calls Prince Akchurin an ancestor of the family ([Prince Akchurin](https://koudacheff.github.io/#WordPress-Posts/2010/2010-07-18-akchurin.md)). That fits Geni's line through Adashev
 ## My Comments

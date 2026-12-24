@@ -123,3 +123,15 @@ No residence of Nikolay's own has been documented. He served from 1801 in the Li
 * Михайловский-Данилевский, А. И. *Описание Отечественной войны в 1812 году*. St. Petersburg, 1839. Account of the army partisan detachments.
 * Лобанов-Ростовский, А. Б. *Русская родословная книга*. 2nd ed. Vol. 1. St. Petersburg, 1895.
 * Moscow Central State Archive (ЦГА Москвы), F. 2125, Op. 1, D. 872, f. 51: register of the Church of the Burning Bush (Неопалимой Купины), cited by Russian Wikipedia for the family.
+
+## Research Notes
+
+### 2026-12-23 ~ The family web site of 2007–2010
+
+From posts on the family web site koudachev.wordpress.com, copied in this repo under [WordPress-Posts](https://koudacheff.github.io/#WordPress-Posts/README.md). They are family accounts and name no sources. Nothing above has been changed.
+
+* **Birth.** Marion Scheinberger-Koudacheff's account of 2009 gives 1786, as Geni does ([The Princes Kudachev](https://koudacheff.github.io/#WordPress-Posts/2009/2009-02-09-the-princes-kudachev-koudacheff.md)). This page has 1784
+* **Burial.** It says he is buried in a church in Leipzig
+* **Children.** It says he had no children. This page has a daughter, Yekaterina Nikolayevna
+* **The wound.** It says he was wounded at the battle of Leipzig in 1812. The battle was in 1813
+* **Portrait.** It places his portrait in the Hermitage, between those of Alexander I and Kutuzov

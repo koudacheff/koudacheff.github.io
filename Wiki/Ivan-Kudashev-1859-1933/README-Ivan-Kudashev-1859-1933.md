@@ -59,4 +59,11 @@ Found on the web with Claude. Each line names where it was read. None of it has 
 * **The family tree in print.** Lobanov-Rostovsky's 1895 Kudashev genealogy is said to have been supplied by Prince Ivan Alexandrovich Kudashev: Lobanov-Rostovsky, *Русская родословная книга*, 2nd ed., vol. 1 (St Petersburg, 1895), pp. 289–293, corrections pp. 450–451: [scan at archive.org](https://archive.org/details/1-1895/page/n296/mode/1up)
 * **Also:** [Wikidata Q4244366](https://www.wikidata.org/wiki/Q4244366). No portrait found
 
+### 2026-12-23 ~ The family web site of 2007–2010
+
+From posts on the family web site koudachev.wordpress.com, copied in this repo under [WordPress-Posts](https://koudacheff.github.io/#WordPress-Posts/README.md). They are family accounts and name no sources. Nothing above has been changed.
+
+* **Wife.** Marion Scheinberger-Koudacheff's account of 2009 names her as Countess Olga Carlovna Tholl, born 1861 ([The Princes Kudachev](https://koudacheff.github.io/#WordPress-Posts/2009/2009-02-09-the-princes-kudachev-koudacheff.md)). Geni has Toll, 1863–1916
+* **Postings, as that account gives them.** Minister resident in Darmstadt, 1901–1906; minister in Denmark, 1906–1910; ambassador in Belgium, 1910–1916; ambassador in Spain, 1916–1918
+* **A nephew.** It calls him the uncle of Vladimir Vladimirovich Kudashev (1891–1957), to whom he dedicated a photograph
 ## My Comments

@@ -68,4 +68,12 @@ Found on the web with Claude. Each line names where it was read. None of it has 
 * **A printed source for her name and marriage.** Lobanov-Rostovsky, published while she was alive, has Princess Alexandra Sergeyevna, born 1838, married to Alexander Mikhailovich Berdyaev ([p. 292](https://archive.org/details/1-1895/page/n299/mode/1up))
 * **Alina.** Russian Wikipedia's article on her son calls her Алина Сергеевна (1838–1912) and cites a register of the Old Kiev church of St George on FamilySearch, which I have not read ([Бердяев, Николай Александрович](https://ru.wikipedia.org/wiki/%D0%91%D0%B5%D1%80%D0%B4%D1%8F%D0%B5%D0%B2,_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B9_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%BE%D0%B2%D0%B8%D1%87))
 
+### 2026-12-23 ~ The family web site of 2007–2010
+
+From posts on the family web site koudachev.wordpress.com, copied in this repo under [WordPress-Posts](https://koudacheff.github.io/#WordPress-Posts/README.md). They are family accounts and name no sources. Nothing above has been changed.
+
+* **Lowrie's biography.** Marion Scheinberger-Koudacheff's email of 2007 points to Donald Lowrie, *Rebellious Prophet* (1960), a life of Nikolai Berdyaev. She says its chapter on the family circle describes the French connection through the marriage of Mathilde de Choiseul-Gouffier to Sergei Danilovich Kudashev, and that it has pictures of Alexandra and of Count Choiseul-Gouffier ([Email from Marion](https://koudacheff.github.io/#WordPress-Posts/2007/2007-10-08-email-from-marion-berdyaev-koudacheff-rolland-updates.md)). The book has not been read for this page
+* **Holidays with the Branickis.** The same email says pages 18 and 38 of the book tell of Berdyaev's holidays on the estate of his rich Polish relative, Countess Branicka, who owned the town of Belaya Tserkov
+* **A family likeness.** Marion's mother met Berdyaev in France, and always said he looked like many of the Kudashevs in build and bearing
+* **Birth year.** The 2007 post on Berdyaev gives her birth as 1835. This page and the post on the patent of nobility have 1838
 ## My Comments

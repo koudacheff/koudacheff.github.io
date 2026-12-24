@@ -58,5 +58,15 @@ She was widowed in March 1862 and died in 1867.[1][2]
 * Nikolai Berdyaev, *Самопознание* (*Self-Knowledge*), on his Choiseul-Gouffier ancestry.
 * Kiev burial records for 1867.
 
-## My Comments
+## Research Notes
 
+### 2026-12-23 ~ The family web site of 2007–2010
+
+From posts on the family web site koudachev.wordpress.com, copied in this repo under [WordPress-Posts](https://koudacheff.github.io/#WordPress-Posts/README.md). They are family accounts and name no sources. Nothing above has been changed.
+
+* **Her mother.** Marion Scheinberger-Koudacheff's email of 2007 gives Viktoria Potocka as born in Moscow in 1780 and died in 1826, a daughter of Count Stanislaw Potocki (born Tulczyn 1752, died 14 March 1805) and Countess Josephine Mniszech (died 29 August 1798) ([Email from Marion](https://koudacheff.github.io/#WordPress-Posts/2007/2007-10-08-email-from-marion-berdyaev-koudacheff-rolland-updates.md))
+* **Her father.** The same email gives Count Antoine Louis Octave de Choiseul-Gouffier as born in Paris on 30 April 1773 and died on 4 November 1840
+* **Her parents' divorce.** It says they divorced in 1821, and that Viktoria then married Alexis Bakhmetev (1774 – 15 September 1841)
+* **The Branicki connection.** Viktoria's sister Roza (15 August 1782 – 1843) married Wladislaw Branicki. Marion links this to Berdyaev's holidays on the estate of Countess Branicka at Belaya Tserkov
+* **Her birth.** Marion's account of 2009 says she was born in Russia ([The Princes Kudachev](https://koudacheff.github.io/#WordPress-Posts/2009/2009-02-09-the-princes-kudachev-koudacheff.md))
+## My Comments

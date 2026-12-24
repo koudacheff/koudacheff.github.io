@@ -57,4 +57,11 @@ Found on the web with Claude. Each line names where it was read. None of it has 
 * **Rakovo.** A grant of 14 November 1626 for the village of Rakovo, Shatsk district, is cited in [ufagen.ru](https://ufagen.ru/node/5584), which quotes the Tambov nobility assembly file of 1807 (not in the part of the page I could check)
 * **More sons than Ferrand shows.** Lobanov-Rostovsky lists four: Kapkun, Seit, Alei, and Nazar, who died childless. The 1720 extract quoted at ufagen.ru names the brothers Vasily, Nazar and Seit beside Alei, and the Shatsk documents add a Rozmamet ([*Шацкий уезд XVII века. Государевы служилые люди*](https://rgada.info/publicat/%D0%A8%D0%B0%D1%86%D0%BA%D0%B8%D0%B9%20%D1%83%D0%B5%D0%B7%D0%B4%20XVII%20%D0%B2%D0%B5%D0%BA%D0%B0.%20%D0%93%D0%BE%D1%81%D1%83%D0%B4%D0%B0%D1%80%D0%B5%D0%B2%D1%8B%20%D1%81%D0%BB%D1%83%D0%B6%D0%B8%D0%BB%D1%8B%D0%B5%20%D0%BB%D1%8E%D0%B4%D0%B8.pdf) (transcribed documents, rgada.info))
 
+### 2026-12-23 ~ The family web site of 2007–2010
+
+From posts on the family web site koudachev.wordpress.com, copied in this repo under [WordPress-Posts](https://koudacheff.github.io/#WordPress-Posts/README.md). They are family accounts and name no sources. Nothing above has been changed.
+
+* **In the nobility registers.** Marion Scheinberger-Koudacheff's account of 2009 says he is entered in the 5th part of the Penza nobility register and in the 6th part of the Penza and Kiev registers ([The Princes Kudachev](https://koudacheff.github.io/#WordPress-Posts/2009/2009-02-09-the-princes-kudachev-koudacheff.md))
+* **Moscow, 1618.** It says he took part in the siege of Moscow in 1618
+* **Land.** It says he owned land at "Kussenova, Schatzk" in 1621, and that the Shatsk land register of 1649 calls him *knyaz*, prince
 ## My Comments

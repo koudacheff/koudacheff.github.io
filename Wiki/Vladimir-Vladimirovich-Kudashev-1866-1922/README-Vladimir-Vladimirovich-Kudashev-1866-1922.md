@@ -53,4 +53,14 @@ Found on the web with Claude. Each line names where it was read. None of it has 
 * **In the printed genealogy** as a son of Vladimir Sergeyevich, with no birth year or post ([p. 292](https://archive.org/details/1-1895/page/n299/mode/1up))
 * **Another death date.** A list of Vladimir Sergeyevich's children on the VGD site has Vladimir died 22 February 1957 ([baza.vgd.ru](https://baza.vgd.ru/1/17728)). This page has 1922, from Geni. Neither cites a record
 
+### 2026-12-23 ~ The family web site of 2007–2010
+
+From posts on the family web site koudachev.wordpress.com, copied in this repo under [WordPress-Posts](https://koudacheff.github.io/#WordPress-Posts/README.md). They are family accounts and name no sources. Nothing above has been changed.
+
+* **Wife and sons.** Marion Scheinberger-Koudacheff's account of 2009 says his wife was Nina Nikolaevna Masanova, and that they had three sons: Vladimir, George and Evgenii ([The Princes Kudachev](https://koudacheff.github.io/#WordPress-Posts/2009/2009-02-09-the-princes-kudachev-koudacheff.md))
+* **Divorce.** The same account says the couple divorced, and that his wife fled with the two younger sons to Serbia
+* **Office.** It calls him "President of the Nobility" of Volhynia, as Geni does
+* **His son Vladimir.** Vladimir Vladimirovich the younger, Marion's grandfather: 26 December 1891 – 23 February 1957, a captain in the Chevalier Guard regiment. He married Fanny Karlovna, Baroness Standertskjöld, and had two daughters, Tatiana and Irina. After the Revolution the family settled in Nice; the couple divorced, and he emigrated to New York
+* **The 1957 death date.** The VGD list's "Vladimir, died 22 February 1957" is one day away from the son's death in this account. So it probably belongs to the son, not to this Vladimir. That is an inference, not something either source says
+* **His son George.** An engineer, who married a Slovenian woman. Their son Raphael, born 1933, died in his late twenties. Marion visited the grave near Celje, in Slovenia
 ## My Comments

@@ -81,4 +81,12 @@ None of these daughters married a Belsky, so General Belsky's wife may be the se
 * The Poltava and Kherson nobility genealogy books, for his land and his service.
 * The death registers of Mala Vyska or Beletskovka for 1816, and of Kiev for the 1840s.
 
+## Research Notes
+
+### 2026-12-23 ~ The family web site of 2007–2010
+
+From posts on the family web site koudachev.wordpress.com, copied in this repo under [WordPress-Posts](https://koudacheff.github.io/#WordPress-Posts/README.md). They are family accounts and name no sources. Nothing above has been changed.
+
+* **His father.** Marion Scheinberger-Koudacheff's account of 2009 makes him the son of Prince Ivan Ivanovich, who was in turn the son of Prince Ivan Vasilyevich, *stolnik* of the Tsar in 1690 ([The Princes Kudachev](https://koudacheff.github.io/#WordPress-Posts/2009/2009-02-09-the-princes-kudachev-koudacheff.md)). That would account for both names on this page: Ivan Vasilyevich would be his grandfather, not his father
+* **Dates and rank.** It gives 1760–1845, the rank of colonel, and the court office of chamberlain
 ## My Comments

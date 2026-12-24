@@ -123,3 +123,15 @@ Prince Sergei Danilovich Kudashev died in Kiev on 18 March 1862, aged 66.[12] Re
 * Лобанов-Ростовский, А. Б. *Русская родословная книга*. 2nd ed. Vol. 1. St. Petersburg, 1895. pp. 289–293, 450–452.
 * Думин, С. В.; Первушкин, В. В.; Шишлов, С. Л. "Князья Кудашевы". In *Дворянские роды Российской империи*. Vol. 3. Moscow, 1996. pp. 165–171.
 * The formulary service record (*формулярный список*) of S. D. Kudashev, which should be in the files of the Kiev provincial administration or the Heraldry Department (RGIA, St. Petersburg). It would settle his birthplace, his war service and his ranks.
+
+## Research Notes
+
+### 2026-12-23 ~ The family web site of 2007–2010
+
+From posts on the family web site koudachev.wordpress.com, copied in this repo under [WordPress-Posts](https://koudacheff.github.io/#WordPress-Posts/README.md). They are family accounts and name no sources. Nothing above has been changed.
+
+* **Burial.** Marion Scheinberger-Koudacheff's account of 2009 says he is buried at the Kiev-Pechersk Lavra, "at the wall of the Kresto-Vozdvijenskii church", the church of the Exaltation of the Cross ([The Princes Kudachev](https://koudacheff.github.io/#WordPress-Posts/2009/2009-02-09-the-princes-kudachev-koudacheff.md)). This is a second account of the burial, beside Reznik's. Neither names a record
+* **A gift to the monastery.** The same account says he gave "this church and land" to the monastery, and that in 2009 the monks still tended his grave and were writing a book on his life
+* **Offices.** It calls him counsellor to the governor of Kiev and later governor himself. This page has Vice-Governor, from the yearbooks
+* **Death year.** It gives "1795-1862 (1869)"
+* **The war against Napoleon.** The 2010 post on his patent of nobility says the patent mentions his part in the war against Napoleon, his career and his decorations ([Patent of Nobility](https://koudacheff.github.io/#WordPress-Posts/2010/2010-08-05-nobility-patent-prince-sergei-danilovitch-kudashev.md)). The scan is in this repo: [kudashev-nobility-patent.pdf](https://koudacheff.github.io/WordPress-Posts/2010/images/kudashev-nobility-patent.pdf). Its text has not been read for this page

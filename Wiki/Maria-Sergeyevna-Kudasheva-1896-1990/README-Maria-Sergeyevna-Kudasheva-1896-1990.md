@@ -69,3 +69,11 @@ Biographical databases occasionally confuse Princess Maria (Myra) Sergeyevna Kud
 13. Art Canada Institute. *Yousuf Karsh: Biography* (noting 1930s Ottawa portrait sitting of Myra Armour, wife of U.S. Minister Norman Armour).
 14. McGee Deutsch, Sandra (2023). *Gendering Antifascism: Women's Activism in Argentina and the World, 1933–1947*. University of Pittsburgh Press (noting Myra Koudacheff Armour's wartime activities in Buenos Aires).
 15. FamilySearch Genealogical Record: "Princess Myra Sergueievna Koudashev (1895–1990)", death date 15 September 1990.
+
+## Research Notes
+
+### 2026-12-23 ~ The family web site of 2007–2010
+
+From posts on the family web site koudachev.wordpress.com, copied in this repo under [WordPress-Posts](https://koudacheff.github.io/#WordPress-Posts/README.md). They are family accounts and name no sources. Nothing above has been changed.
+
+* **The 1921 drawing.** A 2010 post shows her portrait with the caption "Drawing by Olive Sewall in 1921" ([Princess Myra Koudachev](https://koudacheff.github.io/#WordPress-Posts/2010/2010-07-21-princess-myra-koudachev.md)). The copy of the image in this folder is named for Olive Snell. Which name is right has not been checked
