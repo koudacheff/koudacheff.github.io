@@ -1,22 +1,48 @@
 # Koudacheff
 
-![Coat of arms of the Princes Kudashev](images/kudashev-coat-of-arms-1904.jpg)
+<img src="images/kudashev-coat-of-arms-1904.jpg" alt="Coat of arms of the Princes Kudashev" width="260">
 
 *Coat of arms of the Princes Kudashev, from the* Общий гербовник *(General Armorial), part 17, 1904. Public domain, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kudashev_17-6.jpg) and [gerbovnik.ru](https://gerbovnik.ru/arms/2757).*
 
 Family history of the Kudashev family — Князья Кудашевы — written *Koudacheff* in the French spelling the family used after leaving Russia.
 
-This is the home of the [koudacheff](https://github.com/koudacheff) GitHub organization.
+## Who they were
+
+The Kudashevs were a princely family of Tatar origin. The line here goes back to Chepai-murza, who served the Tsar in the early 1600s. By the 1800s the family was settled around Kiev. After 1917 they scattered, to France, Italy and the United States.
+
+At the centre of this site is my great-grandfather, Prince [Sergei Vladimirovich Kudashev](Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/README-Sergei-Vladimirovich-Kudashev-1863-1933.md) (1863–1933). He was born in Kiev and served at court in St. Petersburg as a chamberlain and an official of the Appanages. He formed a [collection of paintings](Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/Koudacheff-Collection/koudacheff-collection.md), sold in Amsterdam in 1905, and lived at 57 Bolshaya Morskaya. After the Revolution he left Russia by way of Sweden, and from 1920 lived in Florence, where he died.
+
+He married Countess [Vera von Nieroth](Wiki/Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920/README-Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920.md). Their daughter, Princess [Maria Sergeyevna](Wiki/Maria-Sergeyevna-Kudasheva-1896-1990/README-Maria-Sergeyevna-Kudasheva-1896-1990.md), known as Myra, was my grandmother. The site holds what I have found about his family, and about the families it married into: the von Nieroths, the Trepovs, the Horvats and others.
+
+## Others to start with
+
+- [Nikolay Danilovich](Wiki/Nikolay-Danilovich-Kudashev-1784-1813/README-Nikolay-Danilovich-Kudashev-1784-1813.md) (1784–1813) ~ major general, son-in-law of Kutuzov, mortally wounded at Leipzig
+- [Sergei Danilovich](Wiki/Sergei-Danilovich-Kudashev-1795-1862/README-Sergei-Danilovich-Kudashev-1795-1862.md) (1795–1862) ~ his brother, from whom most of the people here descend. His grave is at the Kiev-Pechersk Lavra
+- [Ivan Alexandrovich](Wiki/Ivan-Kudashev-1859-1933/README-Ivan-Kudashev-1859-1933.md) (1859–1933) ~ diplomat, envoy to Denmark, Belgium and Spain
+- [Nikolai Alexandrovich](Wiki/Nikolai-Alexandrovich-Kudashev-1868-1925/README-Nikolai-Alexandrovich-Kudashev-1868-1925.md) (1868–1925) ~ diplomat, envoy to China
+- [Alexander Sergeyevich](Wiki/Alexander-Sergeyevich-Kudashev-1872-1917/README-Alexander-Sergeyevich-Kudashev-1872-1917.md) (1872–1917) ~ professor at the Kiev Polytechnic, who built and flew an aeroplane in Kiev in 1910
+
+The [lineage chart](documents/kudashev-lineage-chart.html) shows my grandmother's ancestors on one page, with portraits and dates.
 
 ## Where things are
 
-- [Theo Armour's genealogy](https://theo-armour.github.io/genealogy) — the wider family: the Armour, Burrage and Shirk sides, the master family tree.
-- [GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/) — browse the family tree interactively.
 - [Wiki](Wiki/README.md) — one page per person: 164 Kudashevs, the families they married into, and their descendants.
-- [Documents](documents/README.md) — source documents: the [family overview](documents/README-Kudashev.md) and lineage chart, Ferrand's chapter on the family, Tomazov's genealogy of the Counts Nirod with an English guide, and correspondence.
-- [WordPress Posts](WordPress-Posts/README.md) — copies of the posts and scanned documents from koudachev.wordpress.com, the family web site of 2007–2010.
-- [Journal](0-koudacheff-journal.md) — dated notes on what has changed in this repo.
+- [Documents](documents/README.md) — the [family overview](documents/README-Kudashev.md), Ferrand's chapter on the family, Tomazov's genealogy of the Counts Nirod with an English guide, and correspondence.
+- [GEDCOM files](GEDCOM-files/README.md) — the Kudashev tree from Ferrand, 134 people, as a file to import into Geni, Ancestry or MyHeritage.
+- [WordPress Posts](WordPress-Posts/README.md) — the family web site of 2007–2010. Its [Documents Gallery](WordPress-Posts/Documents-Gallery/README.md) has the patent of arms, photographs of the graves at the Lavra and Ikonnikov's chapter on the family.
+- [Journal](0-koudacheff-journal.md) — dated notes on what has changed here.
+
+Elsewhere:
+
+- [Theo Armour's genealogy](https://theo-armour.github.io/genealogy) — the wider family: the Armour, Burrage and Shirk sides, and the master family tree.
+- [GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/) — browse the family tree interactively.
 
 ## About the name
 
 *Kudashev* is the standard modern transliteration of Кудашев. *Koudacheff* is the older French form found in émigré-era documents. Both refer to the same family.
+
+## Corrections and additions
+
+I keep this site. Much of it comes from printed genealogies and the web, and has not been checked against original records. If you are family, or know the family, I'd welcome corrections, photographs and stories.
+
+This is the home of the [koudacheff](https://github.com/koudacheff) GitHub organization.

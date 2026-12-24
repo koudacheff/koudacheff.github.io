@@ -52,7 +52,7 @@ Geni's About section links her birth record, from the Transfiguration Church in 
 
 ## References
 
-1. Jacques Ferrand, *Les familles princières de l'ancien Empire de Russie*, 2ème édition: Koudachev (Paris, 1997, first edition), Filiation 2, p. 8. Read in "The Koudachev Family", Revision 1.0, 11 September 2000, a scan of the chapter, left in French: [koudachev-geneology.pdf](https://koudacheff.github.io/documents/koudachev-geneology.pdf). Page numbers are those of the PDF. As recorded in `GEDCOM-files/kudashev-ferrand.ged`.
+1. Jacques Ferrand, *Les familles princières de l'ancien Empire de Russie*, 2ème édition: Koudachev (Paris, 1997, first edition), Filiation 2, p. 8. Read in "The Koudachev Family", Revision 1.0, 11 September 2000, a scan of the chapter, left in French: [koudachev-geneology.pdf](https://koudacheff.github.io/documents/koudachev-geneology.pdf). Page numbers are those of the PDF. As recorded in `GEDCOM-files/kudashev-genealogy.ged`.
 2. Geni, profile of Мелитина Владимировнa Кудашевa, https://www.geni.com/profile/index/6000000092447109241, as exported from Geni in August 2025. `GEDCOM-files/2025/2025-08-18-export-geni/export-BloodTree.ged`
 3. A. B. Lobanov-Rostovsky, *Русская родословная книга*, 2nd ed., vol. 1 (St Petersburg, 1895), [p. 293](https://archive.org/details/1-1895/page/n300/mode/1up). Her husband's name is misprinted there as Вагкавицкий.
 4. Pyotr Volkovitsky, [Как ветерок по полю ржи](https://7iskusstv.com/2016/Nomer5/Volkovicky1.php), a family memoir, 2016.

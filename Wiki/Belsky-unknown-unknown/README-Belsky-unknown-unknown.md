@@ -32,7 +32,7 @@ Given name not known (Nn on the chart).[1]
 
 1. *Arbre de descendance D. Kudashev 12.08.10*, a descendant chart of Daniel Kudashev, in French; who drew it is not recorded: Daniel Kudashev and Catherine Baratoff, children 2-6. [Cropped image of the top of the chart](https://koudacheff.github.io/documents/images/Arbre%20de%20descendance%20D.%20Kudashev%2012.08.10-cropped.png).
 
-All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
+All of it as recorded in `GEDCOM-files/kudashev-genealogy.ged`.
 
 ## Links
 
