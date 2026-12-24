@@ -107,3 +107,15 @@ Kudashev married Countess Yekaterina Vasilyevna Stenbock-Fermor, whose previous 
 * Карамаш, С.; Татарчук, В. *Піонер-літакобудівник князь Олександр Кудашев*. Kyiv, 2010. The only book-length study.
 * *Авиация и время*, No. 3, 2010 (special issue for the centenary of the first flight).
 * "Биплан Кудашева" and "Кудашев-3". *Уголок неба* (airwar.ru). Aircraft data.
+
+## Research Notes
+
+### 2026-12-23 ~ The family web site of 2007–2010
+
+From posts on the family web site koudachev.wordpress.com, copied in this repo under [WordPress-Posts](https://koudacheff.github.io/#WordPress-Posts/README.md). They are family accounts and name no sources. Nothing above has been changed.
+
+* **His son's wife.** Marion Scheinberger-Koudacheff's account of 2009 and her email of 2007 say Maria ("Masha") was the daughter of the French governess in a Kudashev household in St. Petersburg and of a Russian nobleman who never recognised her ([The Princes Kudachev](https://koudacheff.github.io/#WordPress-Posts/2009/2009-02-09-the-princes-kudachev-koudacheff.md); [Email from Marion](https://koudacheff.github.io/#WordPress-Posts/2007/2007-10-08-email-from-marion-berdyaev-koudacheff-rolland-updates.md))
+* **His son's death.** They say she fled to France with her husband during the Revolution, and that he died there: of typhoid in one account, in Paris in the early 1920s in the other. This page has him dying in the Civil War, in 1918 or 1920
+* **His grandson.** They say Sergei stayed in the USSR with his grandmother, was a brilliant student of mathematics, married a young ballerina, Tatiana, at eighteen, and died in 1941 defending Moscow. A memorial at the Faculty of Mathematics is said to carry his name
+* **Where this came from.** Marion heard it in Moscow in 1988 from the journalist Ella Maksimova, who had written an article about him. The article has not been found
+* **The engagement to Romain Rolland.** A 2007 post links *Time* magazine's notice of 16 April 1934 ([Time Magazine 1934-04-16](https://koudacheff.github.io/#WordPress-Posts/2007/2007-10-07-time-magazine-1934-04-16-romain-rolland-engaged-to-marie-koudachev.md))

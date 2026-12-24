@@ -52,4 +52,11 @@ Found on the web with Claude. Each line names where it was read. None of it has 
 * **In the boyar books** of 1680–92 ([Russian Wikipedia, Кудашевы](https://ru.wikipedia.org/wiki/%D0%9A%D1%83%D0%B4%D0%B0%D1%88%D0%B5%D0%B2%D1%8B))
 * **Sisters.** Maria, who married a Svintsov, and Daria, who married a Vysheslavtsev: Lobanov-Rostovsky, *Русская родословная книга*, 2nd ed., vol. 1 (St Petersburg, 1895), pp. 289–293, corrections pp. 450–451: [scan at archive.org](https://archive.org/details/1-1895/page/n296/mode/1up)
 
+### 2026-12-23 ~ The family web site of 2007–2010
+
+From posts on the family web site koudachev.wordpress.com, copied in this repo under [WordPress-Posts](https://koudacheff.github.io/#WordPress-Posts/README.md). They are family accounts and name no sources. Nothing above has been changed.
+
+* **Stolnik.** Marion Scheinberger-Koudacheff's account of 2009 calls him Prince Ivan Vasilyevich, *stolnik* of the Tsar in 1690, with a second name, Uraz ([The Princes Kudachev](https://koudacheff.github.io/#WordPress-Posts/2009/2009-02-09-the-princes-kudachev-koudacheff.md))
+* **A daughter.** It names a daughter, Princess Evdokia Vasilyevna, called Daria, who owned land in Shatsk and Temnikov and married Vasili Sergeyevich Vyacheslavtsev, a landowner in 1693
+* **His son Ivan.** It makes his son Prince Ivan Ivanovich the father of [Daniil Ivanovich Kudashev](https://koudacheff.github.io/#Wiki/Daniil-Ivanovich-Kudashev-1737-1816/README-Daniil-Ivanovich-Kudashev-1737-1816.md)
 ## My Comments
