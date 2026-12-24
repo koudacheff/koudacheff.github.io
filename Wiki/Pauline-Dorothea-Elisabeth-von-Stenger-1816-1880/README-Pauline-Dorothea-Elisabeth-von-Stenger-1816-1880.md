@@ -41,4 +41,15 @@ She was born in Reval, a daughter of Major General Friedrich Wilhelm Stenger and
 * [Kudashev family folder](https://koudacheff.github.io/#documents/README-Kudashev.md)
 * [The von Nieroths](https://koudacheff.github.io/#documents/Neroths.md)
 
+## Research Notes
+
+### 2026-12-23 ~ The Stenger question
+
+Found on the web with Claude, to learn whether the Stenger who was the mother of the Nirod brothers and the Shtenger said to be the father of Fyodor Trepov belonged to one family. Read through summaries of the pages, not the pages themselves, so the wording of each source is still to check. Nothing above has been changed.
+
+* **One man.** Friedrich Wilhelm von Stenger was called Fyodor Andreevich Shtenger in Russian. The [Erik Amburger database](https://amburger.ios-regensburg.de/index.php?id=78710) gives both names for the same person: born at Laudohn on 6/17 July 1770, died at Gatchina on 8/20 February 1832, commandant of Gatchina from 1805 and its director from 1822, major general in 1829. It names his father as Heinrich, so the patronymic Andreevich is a Russian convention. That answers the open question above about her father's name
+* **Her mother.** Julia Sophie Helene von Taube, married in St. Petersburg on 21 October 1810, died 1825 ([Erik Amburger database](https://amburger.ios-regensburg.de/index.php?id=78710)). The database gives him an earlier wife, Maria Schnitzer (1800); the Gatchina historian V. Kislov gives a later one, Augusta Friderici (1826)
+* **Her brothers and sister.** Kislov lists five children: Pauline (born at Reval, 1816–1880), Sophia (1818–1905), Vasily, Alexander and Yuly ([V. Kislov on Stenger](http://kraeved-gatchina.de/ocherki/vydayushchiesya-zhiteli/shtenger-fedor/))
+* **Fyodor Trepov grew up in her father's house.** Kislov says Trepov was officially a foundling taken in by Stenger, and that some researchers, whom he does not name, think him Stenger's natural son, which would make him her half-brother. A memoir by Anton Shtukenberg, which I know only through Kislov, calls the boy "Fritz", a ward of the household ([Kislov on Trepov](https://kraeved-gatchina.de/ocherki/vydayushchiesya-zhiteli/trepov-fyodor/)). Russian Wikipedia states it as fact: the natural son of F. A. Shtenger, director of Pavlovsk and Gatchina
+* **So her sons may have married their cousins.** Maximilian and Mikhail Nirod married two of Trepov's daughters. Kislov raises the possibility that Anastasia Trepova was Maximilian's cousin through his mother ([Kislov, second part](https://kraeved-gatchina.de/ocherki/vydayushchiesya-zhiteli/shtenger-2/)). If Trepov was Stenger's son, they were half first cousins. It is a possibility and no more: nothing I found names Trepov's mother or proves who his father was
 ## My Comments

@@ -87,3 +87,14 @@ Trepov died in Kiev on 23 November (5 December) 1889 and was buried at the Vydub
 * "Fyodor Trepov". *Wikipedia*. <https://en.wikipedia.org/wiki/Fyodor_Trepov>
 * Кони, А. Ф. *Воспоминания о деле Веры Засулич* [Memoirs of the Vera Zasulich case]. The account by the presiding judge.
 * Милютин, Д. А. *Воспоминания, 1863–1864*. On Trepov in Poland.
+
+## Research Notes
+
+### 2026-12-23 ~ The Stenger question
+
+Found on the web with Claude, to learn whether the Stenger who was the mother of the Nirod brothers and the Shtenger said to be the father of Fyodor Trepov belonged to one family. Read through summaries of the pages, not the pages themselves, so the wording of each source is still to check. Nothing above has been changed.
+
+* **One man.** Friedrich Wilhelm von Stenger was called Fyodor Andreevich Shtenger in Russian. The [Erik Amburger database](https://amburger.ios-regensburg.de/index.php?id=78710) gives both names for the same person: born at Laudohn on 6/17 July 1770, died at Gatchina on 8/20 February 1832, commandant of Gatchina from 1805 and its director from 1822, major general in 1829. It names his father as Heinrich, so the patronymic Andreevich is a Russian convention
+* **What is said of his birth.** Russian Wikipedia calls him the natural son of F. A. Shtenger, director of the towns of Pavlovsk and Gatchina. The Gatchina historian V. Kislov is more careful: officially a foundling taken in by Stenger, with other accounts making him Stenger's natural son, the son of a junior officer, or a son of Nicholas I, and Kislov does not choose ([Kislov on Trepov](https://kraeved-gatchina.de/ocherki/vydayushchiesya-zhiteli/trepov-fyodor/)). A memoir by Anton Shtukenberg, known to me only through Kislov, calls the boy "Fritz", a ward of Stenger's household
+* **Stenger's daughter married a Nirod.** Pauline von Stenger (1816–1880) married Count Gustav (Evstafy Evstafyevich) Nirod at Gatchina in 1835; she now has [a page here](https://koudacheff.github.io/#Wiki/Pauline-Dorothea-Elisabeth-von-Stenger-1816-1880/README-Pauline-Dorothea-Elisabeth-von-Stenger-1816-1880.md). Her sons Maximilian and Mikhail married his daughters Anastasia and Sofia. If he was Stenger's son, the couples were half first cousins; Kislov raises it as a possibility ([Kislov, second part](https://kraeved-gatchina.de/ocherki/vydayushchiesya-zhiteli/shtenger-2/))
+* **Not found.** His mother's name; any record of his birth or adoption. Sources Kislov and the database point to, and I have not read: Shtukenberg's memoir, K. A. Gubastov on families of natural descent, and *Петербургский некрополь* IV, 587

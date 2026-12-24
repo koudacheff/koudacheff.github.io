@@ -9,9 +9,9 @@ No portrait of her is held in this folder.
 | **Princess Yekaterina Sergeyevna Baratova** | |
 | :--- | :--- |
 | **Native name** | Екатерина Сергеевна, княжна Баратова |
-| **Born** | 17 June 1764, Eastern Georgia (two Ancestry trees; 1764 also in Kobyakov and VGD)<br>17 July 1762 (Geni) |
+| **Born** | 17 June 1762 (her gravestone at the Lavra)<br>17 June 1764, Eastern Georgia (two Ancestry trees; 1764 also in Kobyakov, VGD and Ikonnikov)<br>17 July 1762 (Geni) |
 | **Died** | 17 April 1847<br>Kiev |
-| **Resting place** | Kiev-Pechersk Lavra, according to Geni |
+| **Resting place** | Kiev-Pechersk Lavra, at the wall of the church of the Exaltation of the Cross (her plaque is photographed) |
 | **Religious name** | Evrosinia (Euphrosyne), according to Geni |
 | **Spouse** | Prince [Daniil Ivanovich Kudashev](https://koudacheff.github.io/#Wiki/Daniil-Ivanovich-Kudashev-1737-1816/README-Daniil-Ivanovich-Kudashev-1737-1816.md) |
 | **Children** | Yekaterina (1782–1842), [Nikolay](https://koudacheff.github.io/#Wiki/Nikolay-Danilovich-Kudashev-1784-1813/README-Nikolay-Danilovich-Kudashev-1784-1813.md) (1784–1813), Alexandra (born 1789), Maria (about 1790 – 1861), Marfa (1792–1869), [Sergei](https://koudacheff.github.io/#Wiki/Sergei-Danilovich-Kudashev-1795-1862/README-Sergei-Danilovich-Kudashev-1795-1862.md) (1795–1862) |
@@ -20,7 +20,7 @@ No portrait of her is held in this folder.
 ## Genealogy
 
 * Geni: <https://www.geni.com/family-tree/index/6000000002660071241>
-* Birth: 17 June 1764 ~ Eastern Georgia (Ancestry trees) ~ or 17 July 1762 (Geni)
+* Birth: 17 June 1762 (her gravestone) ~ or 17 June 1764, Eastern Georgia (Ancestry trees) ~ or 17 July 1762 (Geni)
 * Death: 17 April 1847 ~ Kiev
 * Father: Prince Sergei Fyodorovich Baratov, major general (Geni)
 * Partner: [Prince Daniil Ivanovich Kudashev](https://koudacheff.github.io/#Wiki/Daniil-Ivanovich-Kudashev-1737-1816/README-Daniil-Ivanovich-Kudashev-1737-1816.md)
@@ -57,7 +57,7 @@ The Ancestry trees give the same date of death, 17 April 1847, and the place as 
 ## Open questions
 
 * **Baratova or Baranova.** Every source found in this repository gives Baratova. Baranova appears only in earlier versions of wiki pages.[1][2]
-* **Her birth.** 17 June 1764 or 17 July 1762. Both give the 17th, so they may come from one original date.[4][5] 1764 is used for the folder name, since it has the most support.
+* **Her birth.** 17 June 1764 or 17 July 1762. Both give the 17th, so they may come from one original date.[4][5] Her gravestone at the Lavra, read from photographs in December 2026, gives 17 June 1762: the day and month of the trees with the year of Geni. The folder name keeps 1764, chosen before the stone was read.
 * **Her religious life.** Which convent she headed, and when she took vows. Geni gives no source.[5] Her great-grandson, the philosopher Nikolai Berdyaev, confirms the heart of it: he writes that his mother's grandmother, Princess Kudasheva born Princess Baratova, became a true nun after her husband's death, and that he kept a large oil portrait of her in a nun's habit, with a very stern face, into the Soviet years.[6] Where is that portrait now?
 * **Her burial.** The Geni note says that Sergei gave the church to the monastery. This has not been checked.[5]
 * **Her father's place in the Baratov family.** Geni's note places Sergei Fyodorovich as a grandson of Grigory Alexandrovich Baratov, whose sons were lieutenants when the family's title was confirmed in 1839. A daughter of his could not have been born in 1762 or 1764, so the note has probably joined two men of the same name.[5]

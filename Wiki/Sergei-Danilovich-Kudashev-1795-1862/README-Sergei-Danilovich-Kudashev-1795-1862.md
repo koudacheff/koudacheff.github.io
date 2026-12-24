@@ -15,7 +15,7 @@
 | **Native name** | Князь Сергей Данилович Кудашев |
 | **Born** | 29 May 1795<br>Beletskovka, near [Kremenchuk](https://en.wikipedia.org/wiki/Kremenchuk) (according to one source) |
 | **Died** | 18 March 1862 (aged 66)<br>Kiev, Russian Empire |
-| **Resting place** | [Kiev-Pechersk Lavra](https://en.wikipedia.org/wiki/Kyiv_Pechersk_Lavra) (unconfirmed) |
+| **Resting place** | [Kiev-Pechersk Lavra](https://en.wikipedia.org/wiki/Kyiv_Pechersk_Lavra), beside the church of the Exaltation of the Cross |
 | **Offices** | Vice-Governor of Kiev Governorate (1838–1844)<br>Marshal of the Nobility of Kherson Governorate (1844–1847) |
 | **Ranks** | *Kammerherr* (chamberlain)<br>State Councillor (*статский советник*) |
 | **Spouse** | [Countess Mathilde de Choiseul-Gouffier](https://koudacheff.github.io/#Wiki/Mathilde-de-Choiseul-Gouffier-Kudasheva-1806-1867/README-Mathilde-de-Choiseul-Gouffier-Kudasheva-1806-1867.md) (1806–1867) |
@@ -34,7 +34,7 @@ Sergei Danilovich Kudashev was born on 29 May 1795.[12] A local-history article 
 
 His father was [Prince Daniil (Danila) Ivanovich Kudashev](https://koudacheff.github.io/#Wiki/Daniil-Ivanovich-Kudashev-1737-1816/README-Daniil-Ivanovich-Kudashev-1737-1816.md), a colonel. His dates are given as 1760–1845 by Russian Wikipedia and Geni, and as 1737–c. 1840 by the genealogy forum VGD.[10][15] His mother was [Yekaterina Sergeyevna](https://koudacheff.github.io/#Wiki/Yekaterina-Sergeyevna-Baratova-Kudasheva-1764-1847/README-Yekaterina-Sergeyevna-Baratova-Kudasheva-1764-1847.md). The VGD forum names her as Princess Baratova (Баратова), of the Georgian princely house of Baratov; earlier versions of this page gave Baranova. VGD lists Sergei as the youngest of seven children. His siblings included Major General [Prince Nikolai Danilovich Kudashev](https://koudacheff.github.io/#Wiki/Nikolay-Danilovich-Kudashev-1784-1813/README-Nikolay-Danilovich-Kudashev-1784-1813.md) (1784–1813), who married Yekaterina Mikhailovna, a daughter of Field Marshal Mikhail Kutuzov. Nikolai commanded a partisan detachment in 1812 and died of wounds received at the Battle of Leipzig.[2][5][15]
 
-Reznik also says that Sergei Danilovich served in the war of 1812 and the foreign campaigns of the Russian army that followed.[11] *(Unsound: the article cites no source for this, and no service record has been found.)*
+Reznik also says that Sergei Danilovich served in the war of 1812 and the foreign campaigns of the Russian army that followed.[11] *(Reznik cites no source, but the patent of arms and a guide to the Lavra burials give the same service: a junker in the Pavlograd Hussars in 1812, at Kulm in 1813, retired in 1816 as a lieutenant. See the Research Notes below.)*
 
 ## Kiev and Kherson
 
@@ -72,7 +72,7 @@ The other children (Alexei, Viktor, Maria, Nikolai, Yekaterina and Olga) are kno
 
 ## Death
 
-Prince Sergei Danilovich Kudashev died in Kiev on 18 March 1862, aged 66.[12] Reznik says he was buried at the Kiev-Pechersk Lavra.[11] *(Unsound: the article cites no source, and no burial record has been found.)* His widow Mathilde died in 1867.[12]
+Prince Sergei Danilovich Kudashev died in Kiev on 18 March 1862, aged 66.[12] Reznik says he was buried at the Kiev-Pechersk Lavra.[11] *(Reznik cites no source, but photographs show his marble cross there, beside the church of the Exaltation of the Cross, and a guide to the Lavra burials describes it. See the Research Notes below.)* His widow Mathilde died in 1867.[12]
 
 ![Heading of the patent of nobility of Prince Sergei Danilovich Kudashev](images/1864-kudashev-patent-of-nobility.jpg)
 
@@ -81,8 +81,8 @@ Prince Sergei Danilovich Kudashev died in Kiev on 18 March 1862, aged 66.[12] Re
 ## Discrepancies and unverified claims
 
 * **Birthplace.** Beletskovka comes from one article (Reznik), which says it is based on a parish register but does not give the archive reference.[11]
-* **Service in 1812–1814.** This is claimed by Reznik without a source.[11]
-* **Burial at the Kiev-Pechersk Lavra.** This is claimed by Reznik without a source.[11]
+* **Service in 1812–1814.** Reznik gives no source.[11] The patent of arms and the Lavra guide, read in December 2026, give the same service; they differ on the class of his Order of St. Anne (4th or 3rd). No service record has been found.
+* **Burial at the Kiev-Pechersk Lavra.** Reznik gives no source.[11] Photographs of his cross and its inscription, and a guide to the Lavra burials, now show it. No burial record has been found.
 * **Death year.** One Rodovid note and a Proza.ru article give 1865. Most sources give 1862.[12]
 * **His mother's surname.** Baratova (VGD) or Baranova (earlier versions of this page).[15]
 * **His father's dates.** 1760–1845 (Russian Wikipedia, Geni) or 1737–c. 1840 (VGD).[10][15]
