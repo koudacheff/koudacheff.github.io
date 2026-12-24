@@ -1,11 +1,17 @@
 # Koudacheff Journal
 
+## Releases
+
+Newest first. Each one is a tagged snapshot of this repository on GitHub.
+
+* [v1.1.0](https://github.com/koudacheff/koudacheff.github.io/releases/tag/v1.1.0) — 2026-12-23 — The family wiki: 165 people, the documents folder, the Documents Gallery captioned, the Kudashev GEDCOM file and a new home page
+* [v1.0.0](https://github.com/koudacheff/koudacheff.github.io/releases/tag/v1.0.0) — 2026-12-23 — WordPress archive complete: the home page, the 18 posts of the old web site and the 76 gallery scans
+
 ## 2026-12-23
 
 * **Decided: the scans stay public** — the Documents Gallery, password-protected on the old WordPress site, stays public here, including the pages scanned from Ikonnikov (1959) and Lowrie (1960). This settles the two open questions further down this entry
 * **A page for Marion** — Marion Scheinberger-Koudacheff, who started the old family web site with me and kept her grandfather's papers, has a short page. Her dates are my recollection: she died about 2021, aged about 90. The Wiki has 165 people. A viewer link opening at Sergei Vladimirovich is on the GEDCOM files Read Me
 * **The six portraits** — Theo believes the uncaptioned portraits in the Documents Gallery are probably of Marion's grandfather, Vladimir Vladimirovich Kudashev (1891–1957). Noted under the gallery table and on his father's page. The signed photograph I had read as "И. Кудашев" may be "Вл. Кудашев"; the note on Ivan Alexandrovich's page says so
-* **Leads followed and the patent read** — the middle pages of Sergei Danilovich's patent of arms are read: his full service record with dates, and the Senate ruling of 30 May 1861 that explains why the patent is dated 1864. The Wikipedia articles on the Nirod uncles, Daniil Gerbel and Sergei Berdyaev are read and noted on seven pages. Evstafy Nirod's year of death stays open (1871 in two German reference works, 1881 in Tomazov). Maximilian's parents are in the master tree and their pages have the viewer link
 * **Leads followed and the patent read** — the middle pages of Sergei Danilovich's patent of arms are read: his full service record with dates, and the Senate ruling of 30 May 1861 that explains why the patent is dated 1864. The Wikipedia articles on the Nirod uncles, Daniil Gerbel and Sergei Berdyaev are read and noted on seven pages. Evstafy Nirod's year of death stays open (1871 in two German reference works, 1881 in Tomazov). Maximilian's parents are in the master tree and their pages have the viewer link
 * **The Stenger question** — Pauline von Stenger's father, Friedrich Wilhelm von Stenger, and the "F. A. Shtenger" in whose house Fyodor Trepov grew up were one man, director of Gatchina (the Amburger database gives both names). Whether Trepov was his natural son is claimed, not proven. If he was, Maximilian von Nieroth and Anastasia Trepova were half first cousins. Notes on four pages. Read through summaries only; Shtukenberg's memoir and Gubastov are still to read
 * **Two summaries brought up to date** — Sergei Danilovich's resting place is no longer "unconfirmed", and the two "Unsound" remarks on his 1812 service and his burial now point to the patent, the Lavra guide and the photographs. His mother's page gives her gravestone's date of birth, 17 June 1762, first. Her folder name still says 1764
