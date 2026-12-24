@@ -55,4 +55,10 @@ Found on the web with Claude. Each line names where it was read. None of it has 
 * **Russian name:** Ольга Сергеевна Гудим-Левкович, рожд. княжна Кудашева (Lobanov-Rostovsky, *Русская родословная книга* (1895), vol. 1, [p. 292](https://archive.org/details/1-1895/page/n299/mode/1up))
 * **She married.** Lobanov-Rostovsky gives Olga, born 1836, as the wife of Alexei Vasilyevich Gudim-Levkovich (Алексей Васильевич Гудим-Левкович), born 1839, died 1887 ([p. 292](https://archive.org/details/1-1895/page/n299/mode/1up))
 
+### 2026-12-23 ~ The Documents Gallery scans
+
+From the 76 scans in the [Documents Gallery](https://koudacheff.github.io/#WordPress-Posts/Documents-Gallery/README.md) of the old family web site, read on this date. Each line names its scan. Nothing above has been changed.
+
+* **Ikonnikov.** No. 66: born 28 January 1836, married to Alexei Vassilievitch Goudime-Levkovitch, born 1839, died 1887, entered in the nobility of Kiev in 1855. Ikonnikov gives no date of death for her ([scan 0013](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0013.jpg)). Ikonnikov, *La Noblesse de Russie*, 2nd ed., tome H.1 (Paris, 1959), "Les princes Koudachev"
+
 ## My Comments

@@ -144,4 +144,12 @@ In July 2026 the State Archives of Florence told the provenance researcher Erik 
 7. "Prince Sergei Vladimirovich Kudashev". Theo Armour Genealogy. <https://koudacheff.github.io/#Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/README-Sergei-Vladimirovich-Kudashev-1863-1933.md>
 8. "Olga Erikovna Koudacheff". Find a Grave, memorial 160529125. <https://www.findagrave.com/memorial/160529125/olga_erikovna-koudacheff> (not read).
 9. Van der Graaf, Erik. Note to Theo Armour, 8 July 2026. Theo Armour Genealogy. <https://koudacheff.github.io/#Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/additional-notes-not-in-README.md>
-10. Paley, Princess [Olga Valerianovna] (1923). *Souvenirs de Russie (1916–1919)*. Paris: Librairie Plon. Chapters IV, XI, XVI and XXVII, and author's note 4. English edition: *Memories of Russia, 1916–1919* (London: Herbert Jenkins, 1924). Both texts are on this site: <https://theo-armour.github.io/genealogy/#Kudashev/souvenirs-de-russie/souvenirs-de-russie.md>; <https://theo-armour.github.io/genealogy/#Kudashev/souvenirs-de-russie/memories-of-russia.md>
+10. Paley, Princess [Olga Valerianovna] (1923). *Souvenirs de Russie (1916–1919)*. Paris: Librairie Plon. Chapters IV, XI, XVI and XXVII, and author's note 4. English edition: *Memories of Russia, 1916–1919* (London: Herbert Jenkins, 1924). Both texts are on this site: <https://koudacheff.github.io/#Wiki/Olga-Valerianovna-Paley-1865-1929/souvenirs-de-russie/souvenirs-de-russie.md>; <https://koudacheff.github.io/#Wiki/Olga-Valerianovna-Paley-1865-1929/souvenirs-de-russie/memories-of-russia.md>
+
+## Research Notes
+
+### 2026-12-23 ~ The Documents Gallery scans
+
+From the 76 scans in the [Documents Gallery](https://koudacheff.github.io/#WordPress-Posts/Documents-Gallery/README.md) of the old family web site, read on this date. Each line names its scan. Nothing above has been changed.
+
+* **Ikonnikov.** Under her second husband, no. 91: Olga, born 18 October 1888 (her birth record, communicated by Count A. Kreutz), daughter of Erik Gerhard Avgoustovitch von Pistohlkors and Olga Valerianovna Karnovitch. First married to Count Alexandre Alexandrovitch Kreutz, born 27 September 1883, died in Paris on 16 January 1948. Married to Prince Sergueï Vladimirovitch on 10/23 April 1922 at Florence ([scan 0016](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0016.jpg)). Ikonnikov, *La Noblesse de Russie*, 2nd ed., tome H.1 (Paris, 1959), "Les princes Koudachev"

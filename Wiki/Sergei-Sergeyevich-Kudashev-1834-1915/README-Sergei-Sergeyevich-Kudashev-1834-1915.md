@@ -79,4 +79,12 @@ He died in 1915, the same year as his wife, according to Geni.[1][4]
 * His service record, for the change from colonel to the Land Bank.
 * Moscow or St. Petersburg death and burial records for 1915.
 
+## Research Notes
+
+### 2026-12-23 ~ The Documents Gallery scans
+
+From the 76 scans in the [Documents Gallery](https://koudacheff.github.io/#WordPress-Posts/Documents-Gallery/README.md) of the old family web site, read on this date. Each line names its scan. Nothing above has been changed.
+
+* **Ikonnikov.** No. 65: born 1834, died at Yalta on 14 May 1915 (*Novoe Vremia* no. 14085). In 1900 an actual state councillor and member of the council of the Nobles' Land Bank. Married to Elikonida Ivanovna Orlov, born 1836, died 6 April 1916. Children: Anna (1862), Maria (1866), Elikonida (1868), Sophia (1870), Alexandre (1872) and Ekaterina (1874) ([scan 0013](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0013.jpg), [scan 0016](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0016.jpg), [scan 0017](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0017.jpg)). Ikonnikov, *La Noblesse de Russie*, 2nd ed., tome H.1 (Paris, 1959), "Les princes Koudachev"
+
 ## My Comments

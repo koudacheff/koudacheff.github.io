@@ -60,4 +60,10 @@ Found on the web with Claude. Each line names where it was read. None of it has 
 * **Princely title.** Entered in the nobility book in 1859 on his own service, and moved to the part for ancient nobility with the title of prince in 1862 ([otkudarodom.ua](https://www.otkudarodom.ua/ru/kudashev-aleksey-sergeevich))
 * **Sources disagree on his wife's patronymic.** The Kharkov entry cites a St. Petersburg record of his marriage to Екатерина Ивановна; Lobanov-Rostovsky has Алексеевна. Two marriages or a mistake, not known
 
+### 2026-12-23 ~ The Documents Gallery scans
+
+From the 76 scans in the [Documents Gallery](https://koudacheff.github.io/#WordPress-Posts/Documents-Gallery/README.md) of the old family web site, read on this date. Each line names its scan. Nothing above has been changed.
+
+* **Ikonnikov.** No. 58: born 24 February 1825, died at Odessa in 1879. A volunteer in the Ordensky cuirassiers in 1842, second lieutenant in 1847, in the Chevalier Guards from 1849, lieutenant in 1851, retired in 1853 as a captain-lieutenant; marshal of the nobility of Zmiev, 1861–1864. He had 750 serfs in the Bobrinetz district and 799 in Podolia. Married from 9 May 1852 to Ekaterina, born 24 February 1824, daughter of Ivan Evgrafovitch Khlopov and Sophia Mikhaïlovna Koulikovsky; she died on 5 August 1914 at Zavidovo ([scan 0012](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0012.jpg)). Ikonnikov, *La Noblesse de Russie*, 2nd ed., tome H.1 (Paris, 1959), "Les princes Koudachev"
+
 ## My Comments

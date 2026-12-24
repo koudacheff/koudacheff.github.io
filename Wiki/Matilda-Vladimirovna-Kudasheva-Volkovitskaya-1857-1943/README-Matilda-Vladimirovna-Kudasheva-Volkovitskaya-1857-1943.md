@@ -59,7 +59,7 @@ Geni's About section links her birth record, from the Transfiguration Church in 
 
 ## Links
 
-* [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
+* [Kudashev family folder](https://koudacheff.github.io/#documents/README-Kudashev.md)
 * Geni: https://www.geni.com/profile/index/6000000092447109241
 * Birth record, as linked from Geni: https://www.familysearch.org/ark:/61903/3:1:9396-G255-D?wc=XTC8-DP8%3A1588783411%2C66438401%2C69918401%2C1589443755%26cc%3D1503045&lang=ru&i=6&cc=1503045
 
@@ -75,5 +75,12 @@ Found on the web with Claude. Each line names where it was read. None of it has 
 * **Later life.** He rose to lieutenant general and died in 1909. She fled the Bolsheviks to Poland in 1918, lived in Warsaw with her youngest daughter, and died there in 1943 ([memoir](https://7iskusstv.com/2016/Nomer5/Volkovicky1.php))
 * **Geni's profile name.** A search result showed the Geni profile linked above under the name Матильда Владимировна Волковицкая (Кудашева); only the search summary was seen, the page itself would not load ([Geni](https://www.geni.com/profile/index/6000000092447109241))
 * **A list of her parents' children** at [baza.vgd.ru](https://baza.vgd.ru/1/17728) has Matilda (1857), Maria (1869), Sergei (1863–1933), Vsevolod (1870) and Vladimir (d. 22 February 1957). Ferrand gives Maria's birth as 1860
+
+### 2026-12-23 ~ The Documents Gallery scans
+
+From the 76 scans in the [Documents Gallery](https://koudacheff.github.io/#WordPress-Posts/Documents-Gallery/README.md) of the old family web site, read on this date. Each line names its scan. Nothing above has been changed.
+
+* **Ikonnikov.** No. 94: born 1857, married to Vladimir Ildefonsovitch "Vagkavitzky" ([scan 0016](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0016.jpg)). Ikonnikov, *La Noblesse de Russie*, 2nd ed., tome H.1 (Paris, 1959), "Les princes Koudachev"
+* **The typed family list.** "Princess Matilda Vladimirovna, 1857, m. Gen.-Art. Vladimir Ildefonsovitch Volkavitsky" ([scan 0028](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0028.jpg))
 
 ## My Comments

@@ -89,4 +89,13 @@ From posts on the family web site koudachev.wordpress.com, copied in this repo u
 
 * **His father.** Marion Scheinberger-Koudacheff's account of 2009 makes him the son of Prince Ivan Ivanovich, who was in turn the son of Prince Ivan Vasilyevich, *stolnik* of the Tsar in 1690 ([The Princes Kudachev](https://koudacheff.github.io/#WordPress-Posts/2009/2009-02-09-the-princes-kudachev-koudacheff.md)). That would account for both names on this page: Ivan Vasilyevich would be his grandfather, not his father
 * **Dates and rank.** It gives 1760–1845, the rank of colonel, and the court office of chamberlain
+
+### 2026-12-23 ~ The Documents Gallery scans
+
+From the 76 scans in the [Documents Gallery](https://koudacheff.github.io/#WordPress-Posts/Documents-Gallery/README.md) of the old family web site, read on this date. Each line names its scan. Nothing above has been changed.
+
+* **Ikonnikov.** No. 27, Danila Ivanovitch: born 17 December 1737 (citing Lobanov-Rostovsky I, 450), colonel; he ceded Rakovo, the estate of his ancestors, to his uncle Fedor Ivanovitch; also given as court councillor. Married to Princess Ekaterina Sergueevna Baratov, born 1764 ([scan 0010](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0010.jpg)). Ikonnikov, *La Noblesse de Russie*, 2nd ed., tome H.1 (Paris, 1959), "Les princes Koudachev"
+* **His children in Ikonnikov.** Nikolaï (born 1786); Ekaterina (born 1785), married to Vassili Ivanovitch Korbé; Elisaveta, married to a Major-General Belsky; Alexandra, married to Prince Nikolaï Spiridonovitch Manvelov (born 1780); Maria (born 1790, died 2 May 1861), married to Major-General Egor Andreevitch von Agté; Marfa (born 1794), married to Karl Gerbel, "probably" Karl Gustavovitch (1788–1852); and Sergueï ([scan 0011](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0011.jpg))
+* **The typed family list.** A French list marked "list of my grandfather" has him as "nee 1760 #1845 Colonel", wife born Princess Baratov ([scan 0026](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0026.jpg)). That is the 1760 and 1845 already noted above from other places
+
 ## My Comments

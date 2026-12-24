@@ -62,4 +62,11 @@ Found on the web with Claude. Each line names where it was read. None of it has 
 * **These disagree with this page.** The same article gives her dates as "1817?–1901". With the birth date above, 2 October 1827, she would have been only ten or eleven in 1838, so either the birth year or the marriage year is wrong
 * **His death.** Wikipedia says Podolinsky died in his own house in Kiev on the night of 4 January 1886 and was buried in the Zverinets cemetery ([Wikipedia](https://ru.wikipedia.org/wiki/%D0%9F%D0%BE%D0%B4%D0%BE%D0%BB%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9,_%D0%90%D0%BD%D0%B4%D1%80%D0%B5%D0%B9_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87)); Lobanov-Rostovsky has 1885
 
+### 2026-12-23 ~ The Documents Gallery scans
+
+From the 76 scans in the [Documents Gallery](https://koudacheff.github.io/#WordPress-Posts/Documents-Gallery/README.md) of the old family web site, read on this date. Each line names its scan. Nothing above has been changed.
+
+* **Ikonnikov.** No. 60: born 2 October 1827, died in Paris on 2 April 1901, buried at Kiev (*Novoe Vremia* no. 9030). Married to Andreï Ivanovitch Podolinsky, born 1806, died 4 January 1885 ([scan 0013](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0013.jpg)). Ikonnikov, *La Noblesse de Russie*, 2nd ed., tome H.1 (Paris, 1959), "Les princes Koudachev"
+* **In the Lavra guide.** The entry for her father says she married the poet A. I. Podolinsky ([scan 0056](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0056.jpg))
+
 ## My Comments

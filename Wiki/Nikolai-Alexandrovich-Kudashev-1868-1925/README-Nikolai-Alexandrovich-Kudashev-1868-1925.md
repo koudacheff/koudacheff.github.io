@@ -82,3 +82,13 @@ He moved to France in 1921 and died in Paris in 1925.[1] Another source gives 19
 * Самойлов, Н. А. "Князь Н. А. Кудашев — последний посланник Российской империи в Китае" (2023), full text. Also in the St. Petersburg University repository: <https://dspace.spbu.ru/handle/11701/44229>
 * *Российское зарубежье во Франции 1919–2000: биографический словарь*. Moscow: Наука, 2008. Vol. 1, p. 771.
 * "List of ambassadors of Russia to China". *Wikipedia*. <https://en.wikipedia.org/wiki/List_of_ambassadors_of_Russia_to_China>
+
+## Research Notes
+
+### 2026-12-23 ~ The Documents Gallery scans
+
+From the 76 scans in the [Documents Gallery](https://koudacheff.github.io/#WordPress-Posts/Documents-Gallery/README.md) of the old family web site, read on this date. Each line names its scan. Nothing above has been changed.
+
+* **Ikonnikov.** No. 90, Nikolaï Alexandrovitch: "born at Kiev 14 September 1863, died 28 February 1933", communicated by Count A. Kreutz. In 1910 a gentleman of the court and first secretary of the embassy at Washington; in 1914 chamberlain, actual state councillor and counsellor of the embassy at Vienna ([scan 0015](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0015.jpg), [scan 0016](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0016.jpg)). Those dates are almost the same as the ones Ikonnikov gives his cousin Sergueï Vladimirovitch in the next entry, from the same informant, so they look like a slip. Ikonnikov, *La Noblesse de Russie*, 2nd ed., tome H.1 (Paris, 1959), "Les princes Koudachev"
+* **The typed family list.** "Prince Nicolai Alexandrovitch, nee 1866, #1921", wife Cathrine Alexandrovna Isvolskaya, ambassador at Peking ([scan 0027](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0027.jpg)). This page has 1868–1925
+* **The court almanac.** *Almanach de St-Pétersbourg* 1913/14: counsellor of the embassy at Vienna in 1912, formerly at Washington; Vienna, Reisnerstrasse ([scan 0005](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0005.jpg))

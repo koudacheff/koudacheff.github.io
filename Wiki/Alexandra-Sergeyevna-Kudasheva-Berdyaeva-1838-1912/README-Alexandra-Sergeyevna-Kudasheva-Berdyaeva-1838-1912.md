@@ -76,4 +76,15 @@ From posts on the family web site koudachev.wordpress.com, copied in this repo u
 * **Holidays with the Branickis.** The same email says pages 18 and 38 of the book tell of Berdyaev's holidays on the estate of his rich Polish relative, Countess Branicka, who owned the town of Belaya Tserkov
 * **A family likeness.** Marion's mother met Berdyaev in France, and always said he looked like many of the Kudashevs in build and bearing
 * **Birth year.** The 2007 post on Berdyaev gives her birth as 1835. This page and the post on the patent of nobility have 1838
+
+### 2026-12-23 ~ The Documents Gallery scans
+
+From the 76 scans in the [Documents Gallery](https://koudacheff.github.io/#WordPress-Posts/Documents-Gallery/README.md) of the old family web site, read on this date. Each line names its scan. Nothing above has been changed.
+
+* **Lowrie's chapter, now read.** The note above said nobody had read it. The gallery holds the title page, chapter 2 and the plates of Donald A. Lowrie, *Rebellious Prophet: A Life of Nicolai Berdyaev* (New York: Harper, 1960)
+* **What it says of her.** Lowrie's chart gives her 1838–1912 and her marriage to Alexander Michailovitch Berdyaev (1836–1916) in 1859, with two sons, Serge and Nicolai ([scan 0065](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0065.jpg), [scan 0073](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0073.jpg)). The caption to her portrait says she was educated in Paris, always spoke French and never learned to write good Russian ([scan 0070](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0070.jpg))
+* **Portraits.** Her portrait and her husband's as a young officer are on the same plate ([scan 0070](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0070.jpg))
+* **Ikonnikov.** No. 67: born 10 March 1838, married to Alexandre Mikhaïlovitch Berdiaev ([scan 0014](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0014.jpg))
+* **In the Lavra guide.** The entry for her father says she married the cavalry captain A. M. Berdyaev and names their sons Nikolai, the philosopher, and Sergei, a poet, translator, theatre critic and doctor ([scan 0056](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0056.jpg))
+
 ## My Comments

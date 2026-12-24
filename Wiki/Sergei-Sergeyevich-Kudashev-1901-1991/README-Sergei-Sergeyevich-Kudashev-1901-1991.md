@@ -53,3 +53,12 @@ Prince Sergei Sergeyevich Kudashev died on 14 April 1991 at the age of 89.\[1\] 
 8. Armour, Norman. Biographical and diplomatic papers (Collection MC028), Seeley G. Mudd Manuscript Library, Princeton University.
 9. Koudacheff Family Archive. Italian Royal Patent confirming the princely title and coat of arms under Royal Decree of 3 September 1926, signed by King Victor Emmanuel III and Benito Mussolini (1926–1927).
 10. Leavitt, Robert Keith; Brunhouse, Robert L. *Restless Blood* (biographical records of Frans Blom, Myra Koudacheff, and Serge Koudacheff).
+
+## Research Notes
+
+### 2026-12-23 ~ The Documents Gallery scans
+
+From the 76 scans in the [Documents Gallery](https://koudacheff.github.io/#WordPress-Posts/Documents-Gallery/README.md) of the old family web site, read on this date. Each line names its scan. Nothing above has been changed.
+
+* **Ikonnikov.** No. 120: born in St. Petersburg on 20 October 1901, from his own account communicated by Count A. Kreutz; of his father's first marriage; in 1914 a pupil in the sixth class of the Imperial Alexander Lyceum ([scan 0019](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0019.jpg)). Ikonnikov, *La Noblesse de Russie*, 2nd ed., tome H.1 (Paris, 1959), "Les princes Koudachev"
+* **The court almanac.** *Almanach de St-Pétersbourg* 1913/14: "Pr. Serge Serguéievitch, * 1901" ([scan 0005](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0005.jpg))

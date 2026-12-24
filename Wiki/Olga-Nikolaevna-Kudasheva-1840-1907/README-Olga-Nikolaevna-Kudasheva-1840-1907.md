@@ -67,4 +67,11 @@ She died at Yalta on 25 October 1907.[1][4]
 From posts on the family web site koudachev.wordpress.com, copied in this repo under [WordPress-Posts](https://koudacheff.github.io/#WordPress-Posts/README.md). They are family accounts and name no sources. Nothing above has been changed.
 
 * **Vladimir, died 1957.** The VGD forum's list of Vladimir Sergeyevich's children ends with a Vladimir who died on 22 February 1957. Marion Scheinberger-Koudacheff's account of 2009 gives the son Vladimir Vladimirovich the dates 1866–1922, and gives 23 February 1957 as the death of *his* son, Vladimir Vladimirovich the younger, born 26 December 1891 ([The Princes Kudachev](https://koudacheff.github.io/#WordPress-Posts/2009/2009-02-09-the-princes-kudachev-koudacheff.md)). So the forum's entry is probably the grandson. That is an inference, not something either source says. See [Vladimir Vladimirovich Kudashev](https://koudacheff.github.io/#Wiki/Vladimir-Vladimirovich-Kudashev-1866-1922/README-Vladimir-Vladimirovich-Kudashev-1866-1922.md)
+
+### 2026-12-23 ~ The Documents Gallery scans
+
+From the 76 scans in the [Documents Gallery](https://koudacheff.github.io/#WordPress-Posts/Documents-Gallery/README.md) of the old family web site, read on this date. Each line names its scan. Nothing above has been changed.
+
+* **Ikonnikov.** Under her first husband, no. 64: born 1840, died at Yalta on 25 October 1907, from a notice by her children and grandchildren in *Novoe Vremia* no. 11362. Daughter of Nikolaï Antonovitch Horváth and Lubov Alexandrovna Pistchevitch. She married again, to Ivan Trofimovitch Tarassov, in 1900 a professor at Moscow University ([scan 0013](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0013.jpg)). Ikonnikov, *La Noblesse de Russie*, 2nd ed., tome H.1 (Paris, 1959), "Les princes Koudachev"
+
 ## My Comments

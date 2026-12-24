@@ -10,10 +10,10 @@ This is the home of the [koudacheff](https://github.com/koudacheff) GitHub organ
 
 ## Where things are
 
-- [Theo Armour's genealogy](https://theo-armour.github.io/genealogy) — the wider family: the Armour, Burrage and Shirk sides, the [Kudashev](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md) family overview and the master family tree.
+- [Theo Armour's genealogy](https://theo-armour.github.io/genealogy) — the wider family: the Armour, Burrage and Shirk sides, the master family tree.
 - [GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/) — browse the family tree interactively.
 - [Wiki](Wiki/README.md) — one page per person: 162 Kudashevs, the families they married into, and their descendants.
-- [Documents](documents/README.md) — source documents: Ferrand's chapter on the family, Tomazov's genealogy of the Counts Nirod with an English guide, and correspondence.
+- [Documents](documents/README.md) — source documents: the [family overview](documents/README-Kudashev.md) and lineage chart, Ferrand's chapter on the family, Tomazov's genealogy of the Counts Nirod with an English guide, and correspondence.
 - [WordPress Posts](WordPress-Posts/README.md) — copies of the posts and scanned documents from koudachev.wordpress.com, the family web site of 2007–2010.
 - [Journal](0-koudacheff-journal.md) — dated notes on what has changed in this repo.
 

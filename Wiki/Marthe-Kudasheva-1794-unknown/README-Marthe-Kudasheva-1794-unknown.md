@@ -36,13 +36,13 @@
 
 ## References
 
-1. *Arbre de descendance D. Kudashev 12.08.10*, a descendant chart of Daniel Kudashev, in French; who drew it is not recorded: Daniel Kudashev and Catherine Baratoff, children 2-6. [Cropped image of the top of the chart](https://theo-armour.github.io/genealogy/Kudashev/images/Arbre%20de%20descendance%20D.%20Kudashev%2012.08.10-cropped.png).
+1. *Arbre de descendance D. Kudashev 12.08.10*, a descendant chart of Daniel Kudashev, in French; who drew it is not recorded: Daniel Kudashev and Catherine Baratoff, children 2-6. [Cropped image of the top of the chart](https://koudacheff.github.io/documents/images/Arbre%20de%20descendance%20D.%20Kudashev%2012.08.10-cropped.png).
 
 All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 
 ## Links
 
-* [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
+* [Kudashev family folder](https://koudacheff.github.io/#documents/README-Kudashev.md)
 * Geni: https://www.geni.com/profile/index/6000000009744664289
 
 ## Research Notes

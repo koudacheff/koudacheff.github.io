@@ -114,3 +114,10 @@ Found on the web with Claude. Each line names where it was read. None of it has 
 * **Dates confirmed elsewhere.** A published genealogy of the Counts Nirod also gives her birth in St. Petersburg on 23 July 1874 and her death in Paris on 26 January 1920 ([Tomazov, Counts Nirod](<https://web.archive.org/web/20071114202749/http://www.petergen.com/dk/nieroth.pdf>))
 * **Maid of honour.** The list dates her appointment to 1 January 1895, which is after the 1894 marriage; this page says she was appointed before it ([list of maids of honour](<https://ru.wikipedia.org/wiki/Список_фрейлин_российского_императорского_двора>))
 * **Her husband.** Prince Sergei was born in Kiev on 14 September 1863 and died in Florence on 27 February 1933. He married second Olga Erikovna von Pistolkors (1888–1963) ([Tomazov, Counts Nirod](<https://web.archive.org/web/20071114202749/http://www.petergen.com/dk/nieroth.pdf>))
+
+### 2026-12-23 ~ The Documents Gallery scans
+
+From the 76 scans in the [Documents Gallery](https://koudacheff.github.io/#WordPress-Posts/Documents-Gallery/README.md) of the old family web site, read on this date. Each line names its scan. Nothing above has been changed.
+
+* **Ikonnikov.** Under her husband, no. 91: Countess Vera, born 23 July 1874, died 26 January 1920, buried at Père Lachaise in Paris; daughter of Count Maximilien Evstafievitch Nieroth and Anastasia Fedorovna Trepov; a maid of honour ([scan 0016](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0016.jpg)). Ikonnikov, *La Noblesse de Russie*, 2nd ed., tome H.1 (Paris, 1959), "Les princes Koudachev"
+* **The court almanac.** *Almanach de St-Pétersbourg* 1913/14, p. 298: Véra Maximilianovna, born Countess Nieroth, former maid of honour to Their Majesties the Empresses; for her parents and brothers it points to the entry of Count Maximilian Nieroth ([scan 0005](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0005.jpg))

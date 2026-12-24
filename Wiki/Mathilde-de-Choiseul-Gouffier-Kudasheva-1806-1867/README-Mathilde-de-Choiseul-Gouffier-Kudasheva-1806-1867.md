@@ -69,4 +69,16 @@ From posts on the family web site koudachev.wordpress.com, copied in this repo u
 * **Her parents' divorce.** It says they divorced in 1821, and that Viktoria then married Alexis Bakhmetev (1774 – 15 September 1841)
 * **The Branicki connection.** Viktoria's sister Roza (15 August 1782 – 1843) married Wladislaw Branicki. Marion links this to Berdyaev's holidays on the estate of Countess Branicka at Belaya Tserkov
 * **Her birth.** Marion's account of 2009 says she was born in Russia ([The Princes Kudachev](https://koudacheff.github.io/#WordPress-Posts/2009/2009-02-09-the-princes-kudachev-koudacheff.md))
+
+### 2026-12-23 ~ The Documents Gallery scans
+
+From the 76 scans in the [Documents Gallery](https://koudacheff.github.io/#WordPress-Posts/Documents-Gallery/README.md) of the old family web site, read on this date. Each line names its scan. Nothing above has been changed.
+
+* **Lowrie's chapter, now read.** Donald A. Lowrie, *Rebellious Prophet: A Life of Nicolai Berdyaev* (New York: Harper, 1960), chapter 2, pp. 7–13. She is Josephine-Mathilda, the only daughter of Count Octave de Choiseul-Gouffier and Countess Victoria Potocki. Octave came to Russia with his father at twenty, served under Suvorov, became a chamberlain in 1812, was struck off the list of chamberlains by Nicholas I in 1827, and died in Florence in 1840 ([scan 0067](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0067.jpg))
+* **Dates that differ.** Lowrie's chart gives her 1806–1862, where this page has 1867. The chart gives her parents' marriage as 1801, his text as 1805 ([scan 0065](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0065.jpg))
+* **How they met.** Lowrie has a family tradition that she met Prince Kudasheff in Paris at a court ball of Napoleon III. That cannot be right as it stands: Napoleon III reigned from 1852, and their children were born from 1825
+* **Ikonnikov.** Mathilde Joséphine, 1806–1867, daughter of Count Octave Mavrikievitch de Choiseul-Gouffier, colonel in the Chevalier Guards and peer of France, and of Victoria Stanislavovna Pototzky ([scan 0011](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0011.jpg))
+* **The family in a French armorial.** A page on "de Choiseul-Gouffier, Comtes": the peerage of 1817, Antoine-Louis-Octave's patent of 1819, the Russian recognitions of 1836 and 1855, and the arms ([scan 0024](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0024.jpg))
+* **Her husband's cross.** The pedestal of his cross at the Lavra is signed "Его скорбящая вдова", his grieving widow ([scan 0094](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0094.jpg))
+
 ## My Comments

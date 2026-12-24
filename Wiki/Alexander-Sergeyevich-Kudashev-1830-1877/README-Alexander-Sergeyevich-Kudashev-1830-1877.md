@@ -75,4 +75,13 @@ Geni names six sons:[4]
 * The records of the Kiev Land Bank and the Kiev Private Commercial Bank, and the Kiev address calendars of the 1870s.
 * His formulary service record, for his birth date and rank.
 
+## Research Notes
+
+### 2026-12-23 ~ The Documents Gallery scans
+
+From the 76 scans in the [Documents Gallery](https://koudacheff.github.io/#WordPress-Posts/Documents-Gallery/README.md) of the old family web site, read on this date. Each line names its scan. Nothing above has been changed.
+
+* **Ikonnikov.** No. 62: born 21 November 1830, died 1877, director of the cadet corps at Kiev. In 1860 he had 90 serfs on 3,070 hectares at Kniaj-Ivanovskaïa and 113 serfs on 3,800 hectares at Kritchevata. Married to Sophia Ivanovna Orlov, born 1832, died in Kiev on 4 November 1895 ([scan 0013](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0013.jpg)). Ikonnikov, *La Noblesse de Russie*, 2nd ed., tome H.1 (Paris, 1959), "Les princes Koudachev"
+* **The typed family list.** It calls him "Presidant du Bank Commercial a Kiev" ([scan 0027](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0027.jpg)). The two sources give him different posts
+
 ## My Comments

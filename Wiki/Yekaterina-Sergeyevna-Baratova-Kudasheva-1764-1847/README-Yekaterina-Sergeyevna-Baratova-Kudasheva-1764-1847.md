@@ -81,4 +81,15 @@ The Ancestry trees give the same date of death, 17 April 1847, and the place as 
 * The records of Kiev convents in the 1830s and 1840s, for an abbess Evrosinia (Евфросиния).
 * Georgian and Russian genealogies of the Baratov (Baratashvili) princes, for her father.
 
+## Research Notes
+
+### 2026-12-23 ~ The Documents Gallery scans
+
+From the 76 scans in the [Documents Gallery](https://koudacheff.github.io/#WordPress-Posts/Documents-Gallery/README.md) of the old family web site, read on this date. Each line names its scan. Nothing above has been changed.
+
+* **Her plaque at the Lavra.** Photographs show a dark plaque on the wall of the church of the Exaltation of the Cross, a few steps from her son Sergei's cross ([scan 0093](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0093.jpg), [scan 0089](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0089.jpg)). A printed guide to the Lavra burials gives its wording: "Под сим камнем почивает прах Княгини Екатерины Кудашевой, в монашестве Ефросинии. Родилась 1762 г. Июня 17 дня. Скончалась 1847 г. Апреля 17 дня" ([scan 0056](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0056.jpg)). What can be made out on the photographs agrees
+* **Born 1762 on the stone.** The stone gives 17 June 1762, where this page has 1764 first. Ikonnikov has "née 1764" ([scan 0010](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0010.jpg))
+* **A nun.** The stone and the guide call her Efrosinia in religion. A handwritten note beside the photograph calls her "mother superior of a convent"; only that note says so
+* **Her portrait as a nun.** Lowrie says Berdyaev's Kudashev great-grandmother took the veil after her husband's death, and that her portrait as a nun, "very severe", hung in the Berdyaev home in Moscow until 1922 ([scan 0073](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0073.jpg)). Donald A. Lowrie, *Rebellious Prophet: A Life of Nicolai Berdyaev* (New York: Harper, 1960), p. 13
+
 ## My Comments

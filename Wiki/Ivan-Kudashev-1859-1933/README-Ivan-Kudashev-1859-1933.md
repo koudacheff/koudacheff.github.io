@@ -41,7 +41,7 @@ All of it as recorded in `GEDCOM-files/kudashev-ferrand.ged`.
 
 ## Links
 
-* [Kudashev family folder](https://theo-armour.github.io/genealogy/#Kudashev/README-Kudashev.md)
+* [Kudashev family folder](https://koudacheff.github.io/#documents/README-Kudashev.md)
 * Geni: https://www.geni.com/profile/index/4156387258340083102
 
 ## Research Notes
@@ -66,4 +66,13 @@ From posts on the family web site koudachev.wordpress.com, copied in this repo u
 * **Wife.** Marion Scheinberger-Koudacheff's account of 2009 names her as Countess Olga Carlovna Tholl, born 1861 ([The Princes Kudachev](https://koudacheff.github.io/#WordPress-Posts/2009/2009-02-09-the-princes-kudachev-koudacheff.md)). Geni has Toll, 1863–1916
 * **Postings, as that account gives them.** Minister resident in Darmstadt, 1901–1906; minister in Denmark, 1906–1910; ambassador in Belgium, 1910–1916; ambassador in Spain, 1916–1918
 * **A nephew.** It calls him the uncle of Vladimir Vladimirovich Kudashev (1891–1957), to whom he dedicated a photograph
+
+### 2026-12-23 ~ The Documents Gallery scans
+
+From the 76 scans in the [Documents Gallery](https://koudacheff.github.io/#WordPress-Posts/Documents-Gallery/README.md) of the old family web site, read on this date. Each line names its scan. Nothing above has been changed.
+
+* **Ikonnikov.** No. 85, Ivan Alexandrovitch: born 6 June 1859, died 5 July 1933 (a notice in *Vozrojdenié*, Paris). A page of the court in 1879; second lieutenant in the Horse Guards, to the Guards cavalry reserve in 1882; in 1896 first secretary of the mission at Copenhagen; in 1914 actual state councillor and minister plenipotentiary at Brussels. Married from 22 September 1885 to Countess Olga von Toll, born 11 July 1863, died in Paris on 7 February 1916. Ikonnikov says the Kudashev line in Lobanov-Rostovsky's book was drawn up by him ([scan 0015](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0015.jpg), [scan 0008](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0008.jpg)). Ikonnikov, *La Noblesse de Russie*, 2nd ed., tome H.1 (Paris, 1959), "Les princes Koudachev"
+* **His posts in the typed family list.** Minister resident at Darmstadt 1901–1906, minister to Denmark 1906–1910, to Belgium 1910–1916, to Spain 1916–1918 ([scan 0027](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0027.jpg))
+* **A signed photograph.** A studio photograph of an older man with a small dog is signed at the foot. I read it as "И. Кудашев" with a date in 1930 ([scan 0098](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0098.jpg)). If that reading is right it may be him, but nothing on the scan says so
+
 ## My Comments

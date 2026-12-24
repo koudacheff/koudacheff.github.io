@@ -2,6 +2,11 @@
 
 ## 2026-12-23
 
+* **The rest of the Kudashev folder arrived** — the family overview, the lineage chart, the notes on the von Nieroths and Trepovs, the research notes, the family chart and four images moved from the genealogy repo into [documents](documents/README.md). 101 wiki pages that linked to the old family folder now link to [README-Kudashev.md](documents/README-Kudashev.md) here; the links to the descendant chart and to Princess Paley's memoir are fixed too
+* **Documents Gallery captioned and read** — the 76 scans of the old site's [Documents Gallery](WordPress-Posts/Documents-Gallery/README.md) had no captions. Each now has one in a "What it is" column: a 1957 New York obituary, the court almanac of 1913/14, Ikonnikov's chapter on the Koudachevs (1959), a typed family list, a Soviet archive certificate, the patent of arms of Sergei Danilovich, two newspaper articles, a page from a guide to the Lavra burials, Lowrie's chapter on Berdyaev's family, pages of Mikhailovsky-Danilevsky on 1813, photographs of the graves at the Kiev-Pechersk Lavra, and six portraits. 24 wiki pages have a new Research Notes entry, "The Documents Gallery scans", each line naming its scan
+* **What the scans settle** — the photographs show Sergei Danilovich's marble cross and his mother's plaque at the church of the Exaltation of the Cross, so his burial at the Lavra is now seen and no longer only reported. Lowrie's chapter is read
+* **Left open** — the six portraits have no names; the patent is read only at its opening, its arms and its last page; Ikonnikov's page h 134 is not among the scans; living people named in the scans were left out of the Wiki; whether scans of books of 1959 and 1960 should stay on a public site is still to decide
+
 * **The old web site read against the Wiki** — 16 pages have a new Research Notes entry, "The family web site of 2007–2010", with what the WordPress posts add or dispute, each line attributed and linked to its post. Most of it is from Marion Scheinberger-Koudacheff's 2009 account and 2007 email. Fullest on Vladimir Vladimirovich (1866–1922): his wife, three sons and the son who died in 1957, which probably explains the forum's "Vladimir, died 1957". Nothing in the main text was changed
 * **File list** — the 18 HTML copies of the posts are hidden by name in the TooToo settings; the Markdown copies show
 

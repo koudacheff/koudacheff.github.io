@@ -77,3 +77,11 @@ Biographical databases occasionally confuse Princess Maria (Myra) Sergeyevna Kud
 From posts on the family web site koudachev.wordpress.com, copied in this repo under [WordPress-Posts](https://koudacheff.github.io/#WordPress-Posts/README.md). They are family accounts and name no sources. Nothing above has been changed.
 
 * **The 1921 drawing.** A 2010 post shows her portrait with the caption "Drawing by Olive Sewall in 1921" ([Princess Myra Koudachev](https://koudacheff.github.io/#WordPress-Posts/2010/2010-07-21-princess-myra-koudachev.md)). The copy of the image in this folder is named for Olive Snell. Which name is right has not been checked
+
+### 2026-12-23 ~ The Documents Gallery scans
+
+From the 76 scans in the [Documents Gallery](https://koudacheff.github.io/#WordPress-Posts/Documents-Gallery/README.md) of the old family web site, read on this date. Each line names its scan. Nothing above has been changed.
+
+* **Ikonnikov.** No. 119-a: born in St. Petersburg on 7 April 1895, "communicated by Count A. Kreutz"; married in 1918, at Stockholm, to Norman Armour, ambassador of the United States ([scan 0019](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0019.jpg)). This page has the marriage in 1919. Ikonnikov, *La Noblesse de Russie*, 2nd ed., tome H.1 (Paris, 1959), "Les princes Koudachev"
+* **The court almanac.** *Almanach de St-Pétersbourg* 1913/14 has "Pcesse Marie Serguéievna, * 1896" ([scan 0005](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0005.jpg)). So the two birth years on this page each have a printed source
+* **The typed family list.** "Princess Myra Sergeevna, n. 19__, marie Norman Armur", with the year left blank ([scan 0028](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0028.jpg))
