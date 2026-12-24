@@ -26,7 +26,7 @@ The [lineage chart](documents/kudashev-lineage-chart.html) shows my grandmother'
 
 ## Where things are
 
-- [Wiki](Wiki/README.md) — one page per person: 164 Kudashevs, the families they married into, and their descendants.
+- [Wiki](Wiki/README.md) — one page per person: 165 Kudashevs, the families they married into, and their descendants.
 - [Documents](documents/README.md) — the [family overview](documents/README-Kudashev.md), Ferrand's chapter on the family, Tomazov's genealogy of the Counts Nirod with an English guide, and correspondence.
 - [GEDCOM files](GEDCOM-files/README.md) — the Kudashev tree from Ferrand, 134 people, as a file to import into Geni, Ancestry or MyHeritage.
 - [WordPress Posts](WordPress-Posts/README.md) — the family web site of 2007–2010. Its [Documents Gallery](WordPress-Posts/Documents-Gallery/README.md) has the patent of arms, photographs of the graves at the Lavra and Ikonnikov's chapter on the family.

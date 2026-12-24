@@ -92,4 +92,10 @@ From the 76 scans in the [Documents Gallery](https://koudacheff.github.io/#WordP
 From the Russian Wikipedia articles on the Nirod and Kudashev families, read on this date, set against the notes in the [documents](https://koudacheff.github.io/#documents/README.md) folder. Wikipedia is not an original record. Nothing above has been changed.
 
 * **Her elder son has an article.** The family tree in [Кудашевы](https://ru.wikipedia.org/wiki/Кудашевы) links [Бердяев, Сергей Александрович (поэт)](https://ru.wikipedia.org/wiki/Бердяев,_Сергей_Александрович_%28поэт%29), 1860–1914. The tree does not show how he is related; the Lavra guide and Lowrie, in the note above, both give her a son Sergei
+
+### 2026-12-23 ~ Leads followed
+
+The Wikipedia articles and the database entry that earlier notes on this page pointed to, read with Claude on this date through summaries of the pages. Not checked against original records. Nothing above has been changed.
+
+* **Sergei Berdyaev's article confirms her.** [Бердяев, Сергей Александрович (поэт)](https://ru.wikipedia.org/wiki/Бердяев,_Сергей_Александрович_%28поэт%29) calls him the son of Alexander Mikhailovich Berdyaev, marshal of the nobility, and of Alexandra Sergeyevna, born Princess Kudasheva. Born 20 January 1860 Old Style, at Kiev or on the Obukhovo estate (the article gives both); died in Kiev on 6 November 1914 Old Style. A poet, publicist and translator, who studied medicine; husband of the writer Elena Berdyaeva (Grodskaya). The philosopher Nikolai was his younger brother
 ## My Comments

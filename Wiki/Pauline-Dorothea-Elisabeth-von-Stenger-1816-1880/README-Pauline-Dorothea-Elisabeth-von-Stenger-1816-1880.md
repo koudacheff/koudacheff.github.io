@@ -1,5 +1,7 @@
 # Pauline Dorothea Elisabeth von Stenger (1816–1880) ~ Паулина Фёдоровна Штенгер
 
+🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Pauline-Dorothea-Elisabeth-von-Stenger-1816-1880)
+
 > 🚧 **Placeholder.** Little is recorded about her. Everything here comes from the three sources below, and none of it has been checked against original records.
 
 **Pauline Dorothea Elisabeth von Stenger**, in Russian Paulina Fyodorovna Shtenger (born in Reval, 1816 or 1817–1818; died in St. Petersburg on 29 September 1880), was the wife of [Count Gustav Reinhold Johann von Nieroth](https://koudacheff.github.io/#Wiki/Gustav-Reinhold-Johann-von-Nieroth-1799-1881/README-Gustav-Reinhold-Johann-von-Nieroth-1799-1881.md) and the mother of [Count Maximilian von Nieroth](https://koudacheff.github.io/#Wiki/Maximilian-Carl-Benedict-von-Nieroth-1846-1914/README-Maximilian-Carl-Benedict-von-Nieroth-1846-1914.md). She was my 3x-great-grandmother.
@@ -52,4 +54,11 @@ Found on the web with Claude, to learn whether the Stenger who was the mother of
 * **Her brothers and sister.** Kislov lists five children: Pauline (born at Reval, 1816–1880), Sophia (1818–1905), Vasily, Alexander and Yuly ([V. Kislov on Stenger](http://kraeved-gatchina.de/ocherki/vydayushchiesya-zhiteli/shtenger-fedor/))
 * **Fyodor Trepov grew up in her father's house.** Kislov says Trepov was officially a foundling taken in by Stenger, and that some researchers, whom he does not name, think him Stenger's natural son, which would make him her half-brother. A memoir by Anton Shtukenberg, which I know only through Kislov, calls the boy "Fritz", a ward of the household ([Kislov on Trepov](https://kraeved-gatchina.de/ocherki/vydayushchiesya-zhiteli/trepov-fyodor/)). Russian Wikipedia states it as fact: the natural son of F. A. Shtenger, director of Pavlovsk and Gatchina
 * **So her sons may have married their cousins.** Maximilian and Mikhail Nirod married two of Trepov's daughters. Kislov raises the possibility that Anastasia Trepova was Maximilian's cousin through his mother ([Kislov, second part](https://kraeved-gatchina.de/ocherki/vydayushchiesya-zhiteli/shtenger-2/)). If Trepov was Stenger's son, they were half first cousins. It is a possibility and no more: nothing I found names Trepov's mother or proves who his father was
+
+### 2026-12-23 ~ Leads followed
+
+The Wikipedia articles and the database entry that earlier notes on this page pointed to, read with Claude on this date through summaries of the pages. Not checked against original records. Nothing above has been changed.
+
+* **Her birth.** The [Erik Amburger database](https://amburger.ios-regensburg.de/index.php?id=73678), in her husband's entry, gives 15 November 1818 Old Style (27 November New Style) at Reval. That agrees with Tomazov's later year, against the 1816 of the lexicon and Wikipedia
+* **Marriage and death.** The same entry: married 7 August 1835 Old Style at Gatchina; died 29 September 1880 Old Style in St. Petersburg; buried at Tsarskoye Selo
 ## My Comments

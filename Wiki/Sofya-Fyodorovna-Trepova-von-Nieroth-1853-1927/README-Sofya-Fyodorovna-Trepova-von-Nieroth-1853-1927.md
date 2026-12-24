@@ -69,4 +69,10 @@ Found on the web with Claude. Each line names where it was read. None of it has 
 From the Russian Wikipedia articles on the Nirod and Kudashev families, read on this date, set against the notes in the [documents](https://koudacheff.github.io/#documents/README.md) folder. Wikipedia is not an original record. Nothing above has been changed.
 
 * **The family article.** [Нироды](https://ru.wikipedia.org/wiki/Нироды) lists her husband as Mavriky (Mikhail) Evstafyevich, 1852–1930, assistant minister of the Imperial Court, and, without articles of their own, Fyodor Mikhailovich (1878–1913), Alexei Mikhailovich (1882–1904, midshipman on the *Varyag*) and Georgy Mikhailovich (1884–1905, midshipman on the *Svetlana*, killed at Tsushima). The family tree there also has a Mikhail Fyodorovich Nirod (1899–1944)
+
+### 2026-12-23 ~ Leads followed
+
+The Wikipedia articles and the database entry that earlier notes on this page pointed to, read with Claude on this date through summaries of the pages. Not checked against original records. Nothing above has been changed.
+
+* **Her son Fyodor Mikhailovich.** The article on her grandson, the theatre designer [Fyodor Fyodorovich Nirod](https://ru.wikipedia.org/wiki/Нирод,_Фёдор_Фёдорович) (St. Petersburg 1907 – Kiev 1996, buried at the Vydubychi Monastery), names his parents as the aide-de-camp Fyodor Mikhailovich Nirod (1878–1913) and Maria Dmitrievna, born Mukhanova (1879–1965)
 ## My Comments

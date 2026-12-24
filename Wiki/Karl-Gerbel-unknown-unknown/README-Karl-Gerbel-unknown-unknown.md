@@ -46,4 +46,9 @@ Found on the web with Claude. Each line names where it was read. None of it has 
 
 * **Probably** Major-General K. G. Gerbel, 1794–1869, buried in St Petersburg: [an article by A. Reznik on the Kudashevs at Beletskovka](https://kremenhistory.org.ua/knjaz-d-i-kudashev-i-ego-semja-v-istorii-beleckovki/) (2018), which gives no sources except a parish register for the births at Beletskovka. Rodovid is said to give 1788–1852 (search result only)
 
+### 2026-12-23 ~ Leads followed
+
+The Wikipedia articles and the database entry that earlier notes on this page pointed to, read with Claude on this date through summaries of the pages. Not checked against original records. Nothing above has been changed.
+
+* **A son's article.** Russian Wikipedia has [Гербель, Даниил Карлович](https://ru.wikipedia.org/wiki/Гербель,_Даниил_Карлович) (1819–1873), "son of Lieutenant General Karl Gustavovich Gerbel"; the family tree attached to it dates the father 1788–1852 and lists Марфа Даниловна Кудашева (1794–1870). That fits Geni's Karl Gustavovich, 1788–1852, and not the K. G. Gerbel of 1794–1869 in the note above
 ## My Comments

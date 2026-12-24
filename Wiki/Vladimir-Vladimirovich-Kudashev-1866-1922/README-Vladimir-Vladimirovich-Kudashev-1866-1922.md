@@ -73,4 +73,9 @@ From the 76 scans in the [Documents Gallery](https://koudacheff.github.io/#WordP
 * **The son's obituary.** A New York clipping, "Prince Koudacheff Is Dead; Noted Horseman of Europe": Prince Vladimir V. Koudacheff, sixty-five, died on a Friday at his home, 435 East 57th Street. Born at "Giromir, near Kieff"; an officer in the Czarina's Imperial Lancers; wounded several times in the war; after the revolution in Odessa, Constantinople and Paris; came to the United States in 1925 and made cosmetics; two marriages ended in divorce; survived by his wife, the former Mrs. Lucy Marsh Leggett, and two daughters ([scan 0004](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0004.jpg)). 22 February 1957 was a Friday, which fits Ikonnikov's date; this page has 23 February
 * **His widow.** The same scan has the death notice of Princess Lucy Marsh Koudacheff, 24 February 1962, marked "NY Times Feb. 25 62"
 
+### 2026-12-23 ~ Portraits in the Documents Gallery
+
+* **Six uncaptioned portraits.** Scans 0098 to 0108 in the [Documents Gallery](https://koudacheff.github.io/#WordPress-Posts/Documents-Gallery/README.md) have no captions. Theo believes they are probably of his son Vladimir (1891–1957), Marion Scheinberger-Koudacheff's grandfather. A young officer in a lancer's tunic ([scan 0108](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0108.jpg)) fits the son, who served in the Empress's Guards Lancers
+* **Perhaps one of him.** A grey-haired man with a small dog ([scan 0098](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0098.jpg)) is signed at the foot. The signature may read "Вл. Кудашев", and the date 5/I 1930 or 1920. He looks about sixty. If the year is 1920 it could be this Vladimir Vladimirovich; in 1930 he was dead and his son was under forty. Not settled
+
 ## My Comments

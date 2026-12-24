@@ -59,4 +59,10 @@ Found on the web with Claude. Each line names where it was read. None of it has 
 From the Russian Wikipedia articles on the Nirod and Kudashev families, read on this date, set against the notes in the [documents](https://koudacheff.github.io/#documents/README.md) folder. Wikipedia is not an original record. Nothing above has been changed.
 
 * **A possible son with an article.** The family tree in [Кудашевы](https://ru.wikipedia.org/wiki/Кудашевы) has Марфа Даниловна Кудашева, 1794–1870, and links [Гербель, Даниил Карлович](https://ru.wikipedia.org/wiki/Гербель,_Даниил_Карлович), 1819–1873. It also names Maria Karlovna (1820–1895), Alexandra Karlovna (1823–1853) and Nikolai Karlovich Gerbel (1837–1927). The tree does not show how they are related to her; the patronymic fits a husband named Karl. I have not read the article
+
+### 2026-12-23 ~ Leads followed
+
+The Wikipedia articles and the database entry that earlier notes on this page pointed to, read with Claude on this date through summaries of the pages. Not checked against original records. Nothing above has been changed.
+
+* **Daniil Gerbel's article.** [Гербель, Даниил Карлович](https://ru.wikipedia.org/wiki/Гербель,_Даниил_Карлович): born in St. Petersburg on 26 August 1819, died there on 30 November 1873; son of Lieutenant General Karl Gustavovich Gerbel; lieutenant general himself (1867); married Ekaterina Nikolaevna Dokhturova, a maid of honour. The text does not name his mother. The family tree attached to the article lists Марфа Даниловна Кудашева (1794–1870) and Данила Иванович Кудашев (1760–1845) where a mother and her father would stand. So he is very likely her son, on the tree's word and not the article's
 ## My Comments
