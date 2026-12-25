@@ -48,7 +48,7 @@ Princess Paley's page gives his death on 17 April 1891.[2]
 
 ## References
 
-1. Geni GEDCOM export, record for Valerian Gavrilovich Karnovich (geni:6000000000307287341), with notes quoting the Malorossiysky rodoslovnik (histpol.pl.ua, no. 12189), Moscow parish and confession registers (TsGA Moskvy, f. 2126 and f. 203), Lobanov-Rostovsky, *Russkaya rodoslovnaya kniga* (1895), vol. 1, p. 249, *Provintsialny nekropol*, and the State Archive of Yaroslavl Oblast (f. 213, op. 1, d. 1570–1571). Also the records of his parents, wife and children. [export-BloodTree.ged](../Olga-Ericovna-von-Pistohlkors-1888-1963/export-geni/export-BloodTree.ged)
+1. Geni GEDCOM export, record for Valerian Gavrilovich Karnovich (geni:6000000000307287341), with notes quoting the Malorossiysky rodoslovnik (histpol.pl.ua, no. 12189), Moscow parish and confession registers (TsGA Moskvy, f. 2126 and f. 203), Lobanov-Rostovsky, *Russkaya rodoslovnaya kniga* (1895), vol. 1, p. 249, *Provintsialny nekropol*, and the State Archive of Yaroslavl Oblast (f. 213, op. 1, d. 1570–1571). Also the records of his parents, wife and children. `Wiki/Olga-Ericovna-von-Pistohlkors-1888-1963/export-geni/export-BloodTree.ged` (kept privately)
 2. "Princess Olga Valerianovna Paley". Biography in this repository. [README-Olga-Valerianovna-Paley-1865-1929.md](https://koudacheff.github.io/#Wiki/Olga-Valerianovna-Paley-1865-1929/README-Olga-Valerianovna-Paley-1865-1929.md)
 
 ## Further research

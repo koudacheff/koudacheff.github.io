@@ -1,5 +1,7 @@
 # Marion Scheinberger-Koudacheff (?–?)
 
+🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Marion-Scheinberger-Koudacheff-unknown-unknown)
+
 > 🚧 **Placeholder.** A short page from her own posts on the old family web site and from Theo Armour's recollection. Her dates are his recollection and have not been checked against any record.
 
 **Marion Scheinberger-Koudacheff** was a granddaughter of Prince Vladimir Vladimirovich Kudashev (1891–1957) and the keeper of his family papers. With Theo Armour she started the family web site of 2007–2010, and most of what this wiki knows about her grandfather's branch comes from her.
@@ -33,7 +35,7 @@ She held a copy of the patent of arms of Prince Sergei Danilovich Kudashev, whic
 
 1. [The first post of the web site](https://koudacheff.github.io/#WordPress-Posts/2007/2007-08-04-hello-world-2.md), 4 August 2007, with text she provided on how the site began; and her [email of October 2007](https://koudacheff.github.io/#WordPress-Posts/2007/2007-10-08-email-from-marion-berdyaev-koudacheff-rolland-updates.md).
 2. Obituary of Prince Vladimir V. Koudacheff, New York, 1957: [scan 0004](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0004.jpg).
-3. Typed family list, "Koudachev (Koudascheff) Princes tatars": [scan 0028](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0028.jpg).
+3. Typed family list, "Koudachev (Koudascheff) Princes tatars": [scan 0027](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0027.jpg).
 4. [The Princes Kudachev](https://koudacheff.github.io/#WordPress-Posts/2009/2009-02-09-the-princes-kudachev-koudacheff.md), post of 9 February 2009.
 5. [Nobility Patent: Prince Sergei Danilovitch Kudashev](https://koudacheff.github.io/#WordPress-Posts/2010/2010-08-05-nobility-patent-prince-sergei-danilovitch-kudashev.md), post of 5 August 2010.
 

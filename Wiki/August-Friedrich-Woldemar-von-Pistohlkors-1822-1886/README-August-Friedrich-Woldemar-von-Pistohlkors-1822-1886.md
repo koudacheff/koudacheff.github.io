@@ -43,7 +43,7 @@ On 25 April 1850 he married Emilie Natalie von Harder in St. Petersburg. They ha
 
 ## References
 
-1. Geni GEDCOM export, records for August Friedrich Woldemar von Pistohlkors (geni:6000000014913582345), his parents, his wife and his children. Geni cites Adelsvapen, "Pistolekors nr 321", table 22; the Bavarian State Library's digital collections; and the Amburger database of foreigners in pre-revolutionary Russia, no. 74656. [export-BloodTree.ged](../Olga-Ericovna-von-Pistohlkors-1888-1963/export-geni/export-BloodTree.ged)
+1. Geni GEDCOM export, records for August Friedrich Woldemar von Pistohlkors (geni:6000000014913582345), his parents, his wife and his children. Geni cites Adelsvapen, "Pistolekors nr 321", table 22; the Bavarian State Library's digital collections; and the Amburger database of foreigners in pre-revolutionary Russia, no. 74656. `Wiki/Olga-Ericovna-von-Pistohlkors-1888-1963/export-geni/export-BloodTree.ged` (kept privately)
 
 ## Further research
 

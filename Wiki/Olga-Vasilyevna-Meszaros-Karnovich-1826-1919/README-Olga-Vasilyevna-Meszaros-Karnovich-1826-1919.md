@@ -49,7 +49,7 @@ The surname Paley, which Nicholas II granted to her daughter in 1915, matches he
 
 ## References
 
-1. Geni GEDCOM export, record for Olga Vasilyevna Mészáros (geni:6000000006796046558), with notes quoting the State A. S. Pushkin Museum catalogue (goskatalog.ru) and the Russian Genealogical Foundation (rgfond.ru, no. 78490); and the record of her husband, which quotes the 1848 Moscow confession register. [export-BloodTree.ged](../Olga-Ericovna-von-Pistohlkors-1888-1963/export-geni/export-BloodTree.ged)
+1. Geni GEDCOM export, record for Olga Vasilyevna Mészáros (geni:6000000006796046558), with notes quoting the State A. S. Pushkin Museum catalogue (goskatalog.ru) and the Russian Genealogical Foundation (rgfond.ru, no. 78490); and the record of her husband, which quotes the 1848 Moscow confession register. `Wiki/Olga-Ericovna-von-Pistohlkors-1888-1963/export-geni/export-BloodTree.ged` (kept privately)
 2. "Princess Olga Valerianovna Paley". Biography in this repository. [README-Olga-Valerianovna-Paley-1865-1929.md](https://koudacheff.github.io/#Wiki/Olga-Valerianovna-Paley-1865-1929/README-Olga-Valerianovna-Paley-1865-1929.md)
 
 ## Further research

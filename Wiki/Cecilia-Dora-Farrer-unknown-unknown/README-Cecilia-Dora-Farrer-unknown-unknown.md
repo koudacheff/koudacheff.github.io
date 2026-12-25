@@ -2,7 +2,7 @@
 
 🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Cecilia-Dora-Farrer-unknown-unknown)
 
-> 🚧 **Placeholder.** This page holds only what Jacques Ferrand's chapter on the Koudachev family records about her. Nothing here has been checked against other sources yet.
+> 🚧 **Placeholder.** The main part of this page holds only what Jacques Ferrand's chapter on the Koudachev family records about her. Leads from a web search on 24 December 2026, each with its source, are under Research Notes below. Nothing has been checked against original records yet.
 
 **Cecilia Dora Farrer** was the wife of [Edward Hunter Blair](https://koudacheff.github.io/#Wiki/Edward-Hunter-Blair-unknown-unknown/README-Edward-Hunter-Blair-unknown-unknown.md).
 
@@ -40,5 +40,16 @@ All of it as recorded in `GEDCOM-files/kudashev-genealogy.ged`.
 ## Links
 
 * [Kudashev family folder](https://koudacheff.github.io/#documents/README-Kudashev.md)
+
+## Research Notes
+
+### 2026-12-24 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Death.** 21 October 1951 ([thepeerage.com](https://mail.thepeerage.com/p48247.htm)). That agrees with the year on Geni's form. No date of birth found
+* **Marriage.** 6 July 1886, to Edward Hunter Blair, later 6th Baronet ([thepeerage.com](https://mail.thepeerage.com/p48247.htm))
+* **Parents.** Sir William James Farrer (1822–1911) and Anna Maria Shaw-Lefevre. Her father lived at Sandhurst Lodge, Berkshire, which explains Ferrand's "of Sandhurst Lodge" ([thepeerage.com](https://mail.thepeerage.com/p71671.htm))
+* **Folder name.** With this date the folder would be `Cecilia-Dora-Farrer-unknown-1951`. Not renamed yet
 
 ## My Comments

@@ -42,7 +42,7 @@ On 25 April 1850, at 21, she married August Friedrich Woldemar von Pistohlkors i
 
 ## References
 
-1. Geni GEDCOM export, records for Emilie Natalie von Harder (geni:6000000010695252921), her parents, her husband and her children. [export-BloodTree.ged](../Olga-Ericovna-von-Pistohlkors-1888-1963/export-geni/export-BloodTree.ged)
+1. Geni GEDCOM export, records for Emilie Natalie von Harder (geni:6000000010695252921), her parents, her husband and her children. `Wiki/Olga-Ericovna-von-Pistohlkors-1888-1963/export-geni/export-BloodTree.ged` (kept privately)
 
 ## Further research
 

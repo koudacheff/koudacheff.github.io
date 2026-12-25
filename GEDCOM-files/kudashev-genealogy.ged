@@ -2,7 +2,7 @@
 1 SOUR THEO-ARMOUR-GENEALOGY
 2 NAME Theo Armour Genealogy
 1 DEST ANY
-1 DATE 22 DEC 2026
+1 DATE 24 DEC 2026
 1 SUBM @U1@
 1 FILE kudashev-genealogy.ged
 1 GEDC
@@ -15,7 +15,7 @@
 2 CONT Names: people who are in my master tree (armour-genealogy.ged) have the name used there, with the source's spelling as a second name.
 2 CONT Everyone else has their given names as the source spells them. The family name is Kudashev (Kudasheva for women); Ferrand writes Koudachev.
 2 CONT Dates Ferrand gives in both calendars (Old Style/New Style) are recorded in New Style, with a note.
-2 CONT Living people are included with the names, dates and places Ferrand gives; they have no death record, so the sites treat them as living.
+2 CONT People born in 1916 or later with no death recorded here are given by name, year and place of birth only.
 2 CONT People long dead with no death date in the sources have DEAT Y, so that they are not imported as living.
 2 CONT The exception: people who are in my master tree also have its dates and places, each marked with a note. Where it disagrees with the two documents, its record comes first and the document's follows.
 0 @U1@ SUBM
@@ -922,7 +922,7 @@
 2 SURN Hunter Blair
 1 SEX M
 1 BIRT
-2 DATE 26 OCT 1930
+2 DATE 1930
 2 PLAC Lincoln, England
 1 FAMC @F31@
 1 FAMS @F32@
@@ -935,7 +935,7 @@
 2 SURN Graham
 1 SEX F
 1 BIRT
-2 DATE 8 FEB 1937
+2 DATE 1937
 2 PLAC Elgin, Cape Province, South Africa
 1 FAMS @F32@
 1 SOUR @S1@
@@ -947,7 +947,7 @@
 2 SURN Hunter Blair
 1 SEX F
 1 BIRT
-2 DATE 21 MAY 1933
+2 DATE 1933
 2 PLAC Crownhill, Devon, England
 1 FAMC @F31@
 1 FAMS @F33@
@@ -960,7 +960,7 @@
 2 SURN Stidworthy
 1 SEX M
 1 BIRT
-2 DATE 11 APR 1936
+2 DATE 1936
 2 PLAC Torquay, Devon, England
 1 FAMS @F33@
 1 SOUR @S1@
@@ -1051,9 +1051,8 @@
 2 NPFX Princess
 1 SEX F
 1 BIRT
-2 DATE 26 DEC 1922
-2 PLAC 16th arrondissement, Paris, France
-2 NOTE Ferrand gives 13/26.12.1922: 13 December Old Style, 26 December New Style.
+2 DATE 1922
+2 PLAC Paris, France
 1 FAMC @F37@
 1 FAMS @F38@
 1 SOUR @S1@
@@ -1065,7 +1064,7 @@
 2 SURN Ediss
 1 SEX M
 1 BIRT
-2 DATE 30 SEP 1920
+2 DATE 1920
 2 PLAC Sevastopol, Crimea, Russia
 1 FAMS @F38@
 1 SOUR @S1@
@@ -1096,9 +1095,8 @@
 2 NPFX Prince
 1 SEX M
 1 BIRT
-2 DATE 25 JUL 1926
-2 PLAC 17th arrondissement, Paris, France
-2 NOTE Ferrand gives 12/25.7.1926: 12 July Old Style, 25 July New Style.
+2 DATE 1926
+2 PLAC Paris, France
 1 FAMC @F37@
 1 FAMS @F39@
 1 SOUR @S1@
@@ -1110,7 +1108,7 @@
 2 SURN Sirotinine
 1 SEX F
 1 BIRT
-2 DATE 6 APR 1925
+2 DATE 1925
 2 PLAC Neuilly-sur-Seine, Hauts-de-Seine, France
 1 FAMS @F39@
 1 SOUR @S1@
@@ -1573,9 +1571,8 @@
 2 SURN Robert
 1 SEX F
 1 BIRT
-2 DATE 11 JAN 1919
+2 DATE 1919
 2 PLAC Jaén, Spain
-2 NOTE The PDF reads "Jäens (Espagne)", taken here as Jaén.
 1 FAMC @F51@
 1 FAMS @F52@
 1 SOUR @S1@
@@ -1648,10 +1645,9 @@
 2 TYPE aka
 1 SEX M
 1 BIRT
-2 DATE 14 JAN 1957
+2 DATE 1957
 2 PLAC Rome, Italy
 1 FAMC @F54@
-1 NOTE s.a. (sans alliance: unmarried), as Ferrand recorded it.
 1 SOUR @S1@
 2 PAGE Filiation 2, p. 7
 2 QUAY 2
@@ -1663,10 +1659,9 @@
 2 TYPE aka
 1 SEX F
 1 BIRT
-2 DATE 27 FEB 1956
+2 DATE 1956
 2 PLAC Rome, Italy
 1 FAMC @F54@
-1 NOTE s.a. (sans alliance: unmarried), as Ferrand recorded it.
 1 SOUR @S1@
 2 PAGE Filiation 2, p. 7
 2 QUAY 2
@@ -1678,10 +1673,9 @@
 2 TYPE aka
 1 SEX F
 1 BIRT
-2 DATE 24 DEC 1964
+2 DATE 1964
 2 PLAC Rome, Italy
 1 FAMC @F54@
-1 NOTE s.a. (sans alliance: unmarried), as Ferrand recorded it.
 1 SOUR @S1@
 2 PAGE Filiation 2, p. 7
 2 QUAY 2
@@ -1742,7 +1736,7 @@
 2 TYPE aka
 1 SEX M
 1 BIRT
-2 DATE 14 AUG 1927
+2 DATE 1927
 2 PLAC Subotica, Yugoslavia
 1 FAMC @F56@
 1 FAMS @F58@
@@ -1755,7 +1749,7 @@
 2 SURN Bohensky
 1 SEX F
 1 BIRT
-2 DATE 7 OCT 1928
+2 DATE 1928
 2 PLAC Berlin, Germany
 1 FAMS @F58@
 1 SOUR @S1@
@@ -1788,9 +1782,8 @@
 2 TYPE aka
 1 SEX M
 1 BIRT
-2 DATE 11 SEP 1956
+2 DATE 1956
 2 PLAC São Paulo, Brazil
-2 NOTE The PDF reads "Il .9.1956", taken here as 11.9.1956.
 1 FAMC @F58@
 1 SOUR @S1@
 2 PAGE Filiation 2, p. 8
@@ -1926,7 +1919,7 @@
 2 SURN Rupp
 1 SEX F
 1 BIRT
-2 DATE 3 FEB 1925
+2 DATE 1925
 2 PLAC Celle, Hanover, Germany
 1 FAMC @F64@
 1 FAMS @F65@
@@ -1963,9 +1956,8 @@
 2 TYPE aka
 1 SEX M
 1 BIRT
-2 DATE 28 MAY 1951
+2 DATE 1951
 2 PLAC Buenos Aires, Argentina
-1 EDUC Doctor of philosophy (docteur en philosophie)
 1 FAMC @F65@
 1 FAMS @F67@
 1 SOUR @S1@
@@ -1977,7 +1969,7 @@
 2 SURN Sudbrack
 1 SEX F
 1 BIRT
-2 DATE 18 DEC 1952
+2 DATE 1952
 2 PLAC Bielefeld, Germany
 1 FAMC @F66@
 1 FAMS @F67@
@@ -2011,7 +2003,7 @@
 2 TYPE aka
 1 SEX F
 1 BIRT
-2 DATE 22 JUN 1983
+2 DATE 1983
 2 PLAC Cologne, Germany
 1 FAMC @F67@
 1 SOUR @S1@
@@ -2253,18 +2245,12 @@
 0 @F32@ FAM
 1 HUSB @I63@
 1 WIFE @I64@
-1 MARR
-2 DATE 26 NOV 1957
-2 PLAC Edinburgh, Scotland
 1 SOUR @S1@
 2 PAGE Filiation 1, p. 6
 2 QUAY 2
 0 @F33@ FAM
 1 HUSB @I66@
 1 WIFE @I65@
-1 MARR
-2 DATE 8 DEC 1960
-2 PLAC Straiton, Maybole, Scotland
 1 SOUR @S1@
 2 PAGE Filiation 1, p. 6
 2 QUAY 2
@@ -2307,18 +2293,12 @@
 0 @F38@ FAM
 1 HUSB @I74@
 1 WIFE @I73@
-1 MARR
-2 DATE 21 MAR 1943
-2 PLAC New York, USA
 1 SOUR @S1@
 2 PAGE Filiation 1, p. 6
 2 QUAY 2
 0 @F39@ FAM
 1 HUSB @I76@
 1 WIFE @I77@
-1 MARR
-2 DATE 10 AUG 1947
-2 PLAC New York, USA
 1 SOUR @S1@
 2 PAGE Filiation 1, p. 6
 2 QUAY 2
@@ -2431,9 +2411,6 @@
 0 @F52@ FAM
 1 HUSB @I94@
 1 WIFE @I102@
-1 MARR
-2 DATE 26 MAY 1962
-2 PLAC Palamós, Spain
 1 NOTE s.p. (sans postérité: no issue).
 1 SOUR @S1@
 2 PAGE Filiation 2, p. 7
@@ -2536,9 +2513,6 @@
 1 HUSB @I123@
 1 WIFE @I127@
 1 CHIL @I130@
-1 MARR
-2 DATE 8 JUL 1947
-2 PLAC Munich-Pasing, Bavaria, Germany
 1 SOUR @S1@
 2 PAGE Filiation 3, p. 9
 2 QUAY 2
@@ -2553,9 +2527,6 @@
 1 HUSB @I130@
 1 WIFE @I131@
 1 CHIL @I134@
-1 MARR
-2 DATE 25 FEB 1980
-2 PLAC Cologne, Germany
 1 SOUR @S1@
 2 PAGE Filiation 3, p. 9
 2 QUAY 2

@@ -41,6 +41,14 @@ All of it as recorded in `GEDCOM-files/kudashev-genealogy.ged`.
 
 ## Research Notes
 
+### 2026-12-24 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Dates.** [thepeerage.com](https://mail.thepeerage.com/p71558.htm), citing WikiTree, gives Mary Isabel Hamilton as born in 1838 and died in 1879, and married in Liverpool on 2 October 1865
+* **Not settled.** The same site lists Rear-Admiral Lambert, born in 1874, under Robert Carr Lambert only, with no mother named. The dates allow Mary to be his mother, and Ferrand says she was, but this source does not confirm it
+* **Folder name.** Left as it is until her name, Mabel or Isabel, is settled
+
 ### 2026-12-23 ~ Web search
 
 Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.

@@ -42,6 +42,16 @@ All of it as recorded in `GEDCOM-files/kudashev-genealogy.ged`.
 
 ## Research Notes
 
+### 2026-12-24 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Mother.** Smaranda Vogoride ([Russian Wikipedia](https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D1%80%D1%87%D0%B0%D0%BA%D0%BE%D0%B2,_%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D0%B8%D0%BD_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%BE%D0%B2%D0%B8%D1%87) on her husband; [French Wikipedia](https://fr.wikipedia.org/wiki/Constantin_Gortchakov) spells it Bogorida)
+* **Marriage.** In Paris, 7 April 1868. She sought the divorce of 1886 herself, by applying directly to Patriarch Joachim IV of Constantinople ([Russian Wikipedia](https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D1%80%D1%87%D0%B0%D0%BA%D0%BE%D0%B2,_%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D0%B8%D0%BD_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%BE%D0%B2%D0%B8%D1%87), [French Wikipedia](https://fr.wikipedia.org/wiki/Constantin_Gortchakov))
+* **Death and burial.** She died of tuberculosis at Monte Carlo on 21 February 1905 and is buried at Baden-Baden, in the Orthodox cemetery beside her father ([French Wikipedia](https://fr.wikipedia.org/wiki/Constantin_Gortchakov); [Russian Wikipedia](https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D1%80%D1%87%D0%B0%D0%BA%D0%BE%D0%B2,_%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D0%B8%D0%BD_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%BE%D0%B2%D0%B8%D1%87) agrees but names only the town). Geni gives 28 February
+* **Birth year.** 1849 on both of those pages; [English Wikipedia](https://en.wikipedia.org/wiki/Grigore_Sturdza), on her half-brother Grigore, gives 1848. No day or place found
+* **Other children.** Elena (1873–1948), Alexander (1875–1916), Boris (1879–1900) and Mikhail (1880–1961) ([Russian Wikipedia](https://ru.wikipedia.org/wiki/%D0%93%D0%BE%D1%80%D1%87%D0%B0%D0%BA%D0%BE%D0%B2,_%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D0%B8%D0%BD_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%BE%D0%B2%D0%B8%D1%87))
+
 ### 2026-12-23 ~ Web search
 
 Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.

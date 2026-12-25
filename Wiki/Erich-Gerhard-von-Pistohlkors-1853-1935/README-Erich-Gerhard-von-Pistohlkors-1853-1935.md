@@ -51,7 +51,7 @@ Geni records a second marriage, in 1922, to Maria Golowinski, and gives his deat
 
 ## References
 
-1. Geni GEDCOM export, records for Erich Gerhard von Pistohlkors (geni:6000000011060757551), his parents, his marriages and his children. Geni cites Adelsvapen, "Pistolekors nr 321", and the Bavarian State Library's digital collections. [export-BloodTree.ged](../Olga-Ericovna-von-Pistohlkors-1888-1963/export-geni/export-BloodTree.ged)
+1. Geni GEDCOM export, records for Erich Gerhard von Pistohlkors (geni:6000000011060757551), his parents, his marriages and his children. Geni cites Adelsvapen, "Pistolekors nr 321", and the Bavarian State Library's digital collections. `Wiki/Olga-Ericovna-von-Pistohlkors-1888-1963/export-geni/export-BloodTree.ged` (kept privately)
 2. "Princess Olga Valerianovna Paley". Biography in this repository, citing Wikipedia in English, Russian and French. [README-Olga-Valerianovna-Paley-1865-1929.md](https://koudacheff.github.io/#Wiki/Olga-Valerianovna-Paley-1865-1929/README-Olga-Valerianovna-Paley-1865-1929.md)
 3. "Olga Erikovna von Pistohlkors". Biography in this repository. [README-Olga-Ericovna-von-Pistohlkors-1888-1963.md](https://koudacheff.github.io/#Wiki/Olga-Ericovna-von-Pistohlkors-1888-1963/README-Olga-Ericovna-von-Pistohlkors-1888-1963.md)
 

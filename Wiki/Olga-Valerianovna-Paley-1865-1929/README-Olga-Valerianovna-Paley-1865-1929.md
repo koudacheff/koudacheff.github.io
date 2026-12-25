@@ -168,7 +168,7 @@ All from Wikimedia Commons. The dates and names are those given there and have n
 
 ## References
 
-1. Geni.com family tree, GEDCOM export of 26 October 2026, including the diary of A. A. Polovtsov as quoted there. Theo Armour Genealogy. [export-BloodTree.ged](../Olga-Ericovna-von-Pistohlkors-1888-1963/export-geni/export-BloodTree.ged)
+1. Geni.com family tree, GEDCOM export of 26 October 2026, including the diary of A. A. Polovtsov as quoted there. Theo Armour Genealogy. `Wiki/Olga-Ericovna-von-Pistohlkors-1888-1963/export-geni/export-BloodTree.ged` (kept privately)
 2. "Princess Olga Paley". *Wikipedia*. <https://en.wikipedia.org/wiki/Princess_Olga_Paley> (read November 2026). Cites Perry, John Curtis, and Pleshakov, Constantine, *The Flight of the Romanovs*.
 3. "Палей, Ольга Валериановна". *Russian Wikipedia*. <https://ru.wikipedia.org/wiki/Палей,_Ольга_Валериановна> (read November 2026). Cites Pchelov, E. V. (2004), *Романовы. История династии*; Semyonova, G. (2009), "Дворец княгини Палей", *Адреса Петербурга* no. 20.
 4. "Olga Karnovitch Paley". *French Wikipedia*. <https://fr.wikipedia.org/wiki/Olga_Karnovitch_Paley> (read November 2026). The article carries a notice that it does not cite enough sources. Bibliography: Zeisler, Wilfried (2018), *Vivre la Belle Époque à Paris: Olga Paley et Paul de Russie*, Paris: Mare et Martin.

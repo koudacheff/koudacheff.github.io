@@ -46,6 +46,14 @@ All of it as recorded in `GEDCOM-files/kudashev-genealogy.ged`.
 
 ## Research Notes
 
+### 2026-12-24 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Birth.** 2 January 1861, Vyshny Volochyok, Tver province ([Russian Wikipedia](https://ru.wikipedia.org/wiki/%d0%9f%d1%83%d1%82%d1%8f%d1%82%d0%b8%d0%bd%2c%5f%d0%9c%d0%b8%d1%85%d0%b0%d0%b8%d0%bb%5f%d0%a1%d0%b5%d1%80%d0%b3%d0%b5%d0%b5%d0%b2%d0%b8%d1%87))
+* **Death.** Paris, 24 May 1938 ([Russian Wikipedia](https://ru.wikipedia.org/wiki/%d0%9f%d1%83%d1%82%d1%8f%d1%82%d0%b8%d0%bd%2c%5f%d0%9c%d0%b8%d1%85%d0%b0%d0%b8%d0%bb%5f%d0%a1%d0%b5%d1%80%d0%b3%d0%b5%d0%b5%d0%b2%d0%b8%d1%87), and Geni); [two](https://cadethistory.ru/putyatin-aleksandr-pavlovich) [others](https://shkola-truzhenik.ru/novosti/160-letie-so-dnya-rozhdeniya-knyazya-mixaila-sergeevicha-putyatina.html) say 27 May. Buried at Clamart
+* **Career.** Head of the palace administration at Tsarskoe Selo from 1 January 1911; lieutenant general ([Russian Wikipedia](https://ru.wikipedia.org/wiki/%d0%9f%d1%83%d1%82%d1%8f%d1%82%d0%b8%d0%bd%2c%5f%d0%9c%d0%b8%d1%85%d0%b0%d0%b8%d0%bb%5f%d0%a1%d0%b5%d1%80%d0%b3%d0%b5%d0%b5%d0%b2%d0%b8%d1%87))
+
 ### 2026-12-23 ~ Web search
 
 Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.

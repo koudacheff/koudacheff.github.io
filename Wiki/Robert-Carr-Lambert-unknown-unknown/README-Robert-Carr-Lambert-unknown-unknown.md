@@ -43,6 +43,13 @@ All of it as recorded in `GEDCOM-files/kudashev-genealogy.ged`.
 
 ## Research Notes
 
+### 2026-12-24 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Fuller dates.** [thepeerage.com](https://www.thepeerage.com/p54187.htm), citing WikiTree, has him born in Ireland in 1836, married in Liverpool on 2 October 1865, and died on 24 March 1909 at "Kingsclere", St John's Road, Eastbourne, Sussex
+* **Another son.** Major John Hamilton Lambert (25 January 1867 – March 1925) ([thepeerage.com](https://mail.thepeerage.com/p71558.htm))
+
 ### 2026-12-23 ~ Web search
 
 Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.

@@ -2,7 +2,7 @@
 
 🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Alexander-Nikolaevich-Horvat-1828-unknown)
 
-> 🚧 **Placeholder.** This page holds only what Geni records about him, from the Geni export of August 2025. Nothing here has been checked against other sources yet.
+> 🚧 **Placeholder.** The main part of this page holds only what Geni records about him, from the Geni export of August 2025. Leads from a web search on 24 December 2026, each with its source, are under Research Notes below. Nothing has been checked against original records yet.
 
 **Alexander Nikolaevich Horvat** (1828–?) was a son of [Nikolai Antonovich Horvat](https://koudacheff.github.io/#Wiki/Nikolai-Antonovich-Horvat-1797-unknown/README-Nikolai-Antonovich-Horvat-1797-unknown.md) and [Lubov Alexandrovna Pishchevich](https://koudacheff.github.io/#Wiki/Lubov-Alexandrovna-Pishchevich-Horvat-1800-1849/README-Lubov-Alexandrovna-Pishchevich-Horvat-1800-1849.md), and a brother of [Olga Nikolaevna Horvat](https://koudacheff.github.io/#Wiki/Olga-Nikolaevna-Kudasheva-1840-1907/README-Olga-Nikolaevna-Kudasheva-1840-1907.md), Theo Armour's great-great-grandmother. That makes him Theo's great-great-great-uncle.[1]
 
@@ -39,5 +39,15 @@
 ## Links
 
 * Geni: https://www.geni.com/profile/index/6000000122282439821
+
+## Research Notes
+
+### 2026-12-24 ~ Web search
+
+Found on the web with Claude. Each line names where it was read. None of it has been checked against original records, and nothing above has been changed.
+
+* **Birth.** [rgfond.ru](https://www.rgfond.ru/person/212621), on his brother Leonid's page, also gives 15 February 1828, with no date of death
+* **Not in the family pedigree.** V. N. Yastrebov's ["Pedigree of the Horvats"](https://archive.org/details/trudy_04_1889/page/n91/mode/1up) (1889) lists seven children of Nikolai Antonovich. He is not among them, and neither are Viktor, Lev and Fyodor. The table does not say why, so it is no evidence of when he died
+* **Death.** Nothing found
 
 ## My Comments

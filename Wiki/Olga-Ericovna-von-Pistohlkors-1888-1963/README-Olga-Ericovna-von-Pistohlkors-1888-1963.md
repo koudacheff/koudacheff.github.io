@@ -135,7 +135,7 @@ In July 2026 the State Archives of Florence told the provenance researcher Erik 
 
 ## References
 
-1. Geni.com family tree for Olga Ericovna von Pistohlkors, GEDCOM export of 26 October 2026. Theo Armour Genealogy. [export-geni/export-BloodTree.ged](export-geni/export-BloodTree.ged). Geni in turn cites the *Genealogisches Handbuch der baltischen Ritterschaften* (Pistohlkors, VII.6.3) and Geneall.
+1. Geni.com family tree for Olga Ericovna von Pistohlkors, GEDCOM export of 26 October 2026. Theo Armour Genealogy. `Wiki/Olga-Ericovna-von-Pistohlkors-1888-1963/export-geni/export-BloodTree.ged` (kept privately). Geni in turn cites the *Genealogisches Handbuch der baltischen Ritterschaften* (Pistohlkors, VII.6.3) and Geneall.
 2. "Princess Olga Paley". *Wikipedia*. <https://en.wikipedia.org/wiki/Princess_Olga_Paley> (read November 2026).
 3. Ferrand, Jacques (1997). *Les familles princières de l'ancien Empire de Russie* (2nd ed.). Kudashev chapter, as reported in a research note in this repository; not checked against the book. <https://koudachev.wordpress.com/wp-content/uploads/2010/07/koudachev-geneology.pdf>
 4. "Marianne Pistohlkors". *Wikipedia*. <https://en.wikipedia.org/wiki/Marianne_Pistohlkors> (read November 2026).
