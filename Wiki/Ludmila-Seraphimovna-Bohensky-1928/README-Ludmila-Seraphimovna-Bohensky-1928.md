@@ -2,40 +2,12 @@
 
 🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Ludmila-Seraphimovna-Bohensky-1928)
 
-> 🚧 **Placeholder.** This page holds only what Jacques Ferrand's chapter on the Koudachev family records about her. Nothing here has been checked against other sources yet.
-
-**Ludmila Seraphimovna Bohensky** (born 1928) is the wife of [Alexis Nicolaiévitch Kudashev](https://koudacheff.github.io/#Wiki/Alexis-Nicolaievitch-Kudashev-1927-1985/README-Alexis-Nicolaievitch-Kudashev-1927-1985.md).
+> 🔒 **Kept short on purpose.** This person may be living, so the page gives only a name, a year of birth and a birthplace. See [what I publish about living people](https://theo-armour.github.io/genealogy/#Terms-and-Removal.md), and how to ask for a change or removal.
 
 | **Ludmila Seraphimovna Bohensky** | |
 | :--- | :--- |
-| **Born** | 7 October 1928, Berlin, Germany |
-| **Spouse** | [Alexis Nicolaiévitch Kudashev](https://koudacheff.github.io/#Wiki/Alexis-Nicolaievitch-Kudashev-1927-1985/README-Alexis-Nicolaievitch-Kudashev-1927-1985.md) (1927–1985) |
-| **Children** | [Tamara Alexéievna Kudasheva](https://koudacheff.github.io/#Wiki/Tamara-Alexeievna-Kudasheva-1953-1973/README-Tamara-Alexeievna-Kudasheva-1953-1973.md) (1953–1973)<br>[Nicolas Alexéiévitch Kudashev](https://koudacheff.github.io/#Wiki/Nicolas-Alexeievitch-Kudashev-1956/README-Nicolas-Alexeievitch-Kudashev-1956.md) (born 1956) |
+| **Born** | 1928, Berlin, Germany |
 
-## Genealogy
+## Reference
 
-* Birth: 7 October 1928, Berlin, Germany
-* Marriage: [Alexis Nicolaiévitch Kudashev](https://koudacheff.github.io/#Wiki/Alexis-Nicolaievitch-Kudashev-1927-1985/README-Alexis-Nicolaievitch-Kudashev-1927-1985.md) (1927–1985)
-* Children with [Alexis Nicolaiévitch Kudashev](https://koudacheff.github.io/#Wiki/Alexis-Nicolaievitch-Kudashev-1927-1985/README-Alexis-Nicolaievitch-Kudashev-1927-1985.md): [Tamara Alexéievna Kudasheva](https://koudacheff.github.io/#Wiki/Tamara-Alexeievna-Kudasheva-1953-1973/README-Tamara-Alexeievna-Kudasheva-1953-1973.md) and [Nicolas Alexéiévitch Kudashev](https://koudacheff.github.io/#Wiki/Nicolas-Alexeievitch-Kudashev-1956/README-Nicolas-Alexeievitch-Kudashev-1956.md)
-
-## Names and Spellings
-
-* Used here: Ludmila Seraphimovna Bohensky
-
-## Life
-
-## Open questions
-
-* **Everything here.** It all comes from Jacques Ferrand's chapter on the Koudachev family. Which records confirm it?
-
-## References
-
-1. Jacques Ferrand, *Les familles princières de l'ancien Empire de Russie*, 2ème édition: Koudachev (Paris, 1997, first edition), Filiation 2, p. 8. Read in "The Koudachev Family", Revision 1.0, 11 September 2000, a scan of the chapter, left in French: [koudachev-geneology.pdf](https://koudacheff.github.io/documents/koudachev-geneology.pdf). Page numbers are those of the PDF.
-
-All of it as recorded in `GEDCOM-files/kudashev-genealogy.ged`.
-
-## Links
-
-* [Kudashev family folder](https://koudacheff.github.io/#documents/README-Kudashev.md)
-
-## My Comments
+1. Jacques Ferrand, *Les familles princières de l'ancien Empire de Russie*, 2ème édition: Koudachev (Paris, 1997, first edition), Filiation 2, p. 8.

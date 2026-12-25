@@ -2,44 +2,12 @@
 
 🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Nicolas-Alexeievitch-Kudashev-1956)
 
-> 🚧 **Placeholder.** This page holds only what Jacques Ferrand's chapter on the Koudachev family records about him. Nothing here has been checked against other sources yet.
-
-**Nicolas Alexéiévitch Kudashev** (born 1956) is a son of [Alexis Nicolaiévitch Kudashev](https://koudacheff.github.io/#Wiki/Alexis-Nicolaievitch-Kudashev-1927-1985/README-Alexis-Nicolaievitch-Kudashev-1927-1985.md) and [Ludmila Seraphimovna Bohensky](https://koudacheff.github.io/#Wiki/Ludmila-Seraphimovna-Bohensky-1928/README-Ludmila-Seraphimovna-Bohensky-1928.md).
+> 🔒 **Kept short on purpose.** This person may be living, so the page gives only a name, a year of birth and a birthplace. See [what I publish about living people](https://theo-armour.github.io/genealogy/#Terms-and-Removal.md), and how to ask for a change or removal.
 
 | **Nicolas Alexéiévitch Kudashev** | |
 | :--- | :--- |
-| **Title** | Prince |
-| **Born** | 11 September 1956, São Paulo, Brazil |
-| **Also written** | Nicolas Alexéiévitch Koudachev |
-| **Parents** | [Alexis Nicolaiévitch Kudashev](https://koudacheff.github.io/#Wiki/Alexis-Nicolaievitch-Kudashev-1927-1985/README-Alexis-Nicolaievitch-Kudashev-1927-1985.md) (1927–1985) and [Ludmila Seraphimovna Bohensky](https://koudacheff.github.io/#Wiki/Ludmila-Seraphimovna-Bohensky-1928/README-Ludmila-Seraphimovna-Bohensky-1928.md) (born 1928) |
-| **Siblings** | [Tamara Alexéievna Kudasheva](https://koudacheff.github.io/#Wiki/Tamara-Alexeievna-Kudasheva-1953-1973/README-Tamara-Alexeievna-Kudasheva-1953-1973.md) (1953–1973) |
+| **Born** | 1956, São Paulo, Brazil |
 
-## Genealogy
+## Reference
 
-* Birth: 11 September 1956, São Paulo, Brazil. The PDF reads "Il .9.1956", taken here as 11.9.1956.
-* Parents: [Alexis Nicolaiévitch Kudashev](https://koudacheff.github.io/#Wiki/Alexis-Nicolaievitch-Kudashev-1927-1985/README-Alexis-Nicolaievitch-Kudashev-1927-1985.md) and [Ludmila Seraphimovna Bohensky](https://koudacheff.github.io/#Wiki/Ludmila-Seraphimovna-Bohensky-1928/README-Ludmila-Seraphimovna-Bohensky-1928.md)
-
-## Names and Spellings
-
-* Used here: Nicolas Alexéiévitch Kudashev
-* Also written: Nicolas Alexéiévitch Koudachev
-* Title: Prince
-* Ferrand writes the family name Koudachev
-
-## Life
-
-## Open questions
-
-* **Everything here.** It all comes from Jacques Ferrand's chapter on the Koudachev family. Which records confirm it?
-
-## References
-
-1. Jacques Ferrand, *Les familles princières de l'ancien Empire de Russie*, 2ème édition: Koudachev (Paris, 1997, first edition), Filiation 2, p. 8. Read in "The Koudachev Family", Revision 1.0, 11 September 2000, a scan of the chapter, left in French: [koudachev-geneology.pdf](https://koudacheff.github.io/documents/koudachev-geneology.pdf). Page numbers are those of the PDF.
-
-All of it as recorded in `GEDCOM-files/kudashev-genealogy.ged`.
-
-## Links
-
-* [Kudashev family folder](https://koudacheff.github.io/#documents/README-Kudashev.md)
-
-## My Comments
+1. Jacques Ferrand, *Les familles princières de l'ancien Empire de Russie*, 2ème édition: Koudachev (Paris, 1997, first edition), Filiation 2, p. 8.

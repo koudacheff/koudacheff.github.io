@@ -47,7 +47,7 @@ My notes record him, with a Rosanna Pelà, as the translator of Eddy Bauer's *Hi
 ## References
 
 1. Geni GEDCOM export, records for Achille Pela (geni:3967018815730030193), Olga Koudachev, Mrs Pela (geni:3967013963140078758), and their children. `GEDCOM-files/2025/2025-08-18-export-geni/export-BloodTree.ged`
-2. Armour, Theo. Notes on Sergio Pelà, September–October 2026. [serge-pela.md](https://koudacheff.github.io/#Wiki/Sergio-Pela-1957/serge-pela.md)
+2. Armour, Theo. Notes on Sergio Pelà, September–October 2026. Kept privately.
 3. "Sergio Pelà". Biography in this repository. [README-Sergio-Pela-1957.md](https://koudacheff.github.io/#Wiki/Sergio-Pela-1957/README-Sergio-Pela-1957.md)
 4. "Additional notes not in README", Prince Sergei Vladimirovich Kudashev. [additional-notes-not-in-README.md](https://koudacheff.github.io/#Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/additional-notes-not-in-README.md)
 5. Jacques Ferrand, *Les familles princières de l'ancien Empire de Russie*, 2ème édition: Koudachev (Paris, 1997, first edition), Filiation 2, p. 7. Read in "The Koudachev Family", Revision 1.0, 11 September 2000, a scan of the chapter, left in French: [koudachev-geneology.pdf](https://koudacheff.github.io/documents/koudachev-geneology.pdf). Page numbers are those of the PDF.

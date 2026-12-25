@@ -56,7 +56,7 @@ Her son Sergio holds family papers and photographs that came down from her fathe
 1. Geni GEDCOM export, records for Olga Koudachev, Mrs Pela (geni:3967013963140078758), Achille Pela, and their children. `GEDCOM-files/2025/2025-08-18-export-geni/export-BloodTree.ged`
 2. "Olga Erikovna von Pistohlkors". Biography in this repository. [README-Olga-Ericovna-von-Pistohlkors-1888-1963.md](https://koudacheff.github.io/#Wiki/Olga-Ericovna-von-Pistohlkors-1888-1963/README-Olga-Ericovna-von-Pistohlkors-1888-1963.md)
 3. "Sergio Pelà". Biography in this repository. [README-Sergio-Pela-1957.md](https://koudacheff.github.io/#Wiki/Sergio-Pela-1957/README-Sergio-Pela-1957.md)
-4. Armour, Theo. Notes on Sergio Pelà, September–October 2026. [serge-pela.md](https://koudacheff.github.io/#Wiki/Sergio-Pela-1957/serge-pela.md)
+4. Armour, Theo. Notes on Sergio Pelà, September–October 2026. Kept privately.
 
 ## Further research
 
