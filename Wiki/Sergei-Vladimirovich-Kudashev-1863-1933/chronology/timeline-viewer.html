@@ -6,7 +6,7 @@
 <title>Timeline Viewer</title>
 <link rel="icon" type="image/png" href="../../../favicon.png">
 <!--
-  Timeline Viewer — 2026-12-25 18:43 (Pacific)
+  Timeline Viewer — 2026-12-25 19:16 (Pacific)
   Three views, all with the same events:
     People - time runs across, one row for each person or timeline
     Topics - time runs across, one row for each group of events
@@ -95,8 +95,13 @@ body.compact .row { margin-bottom: 0.5rem; }
 
 /* ---------- swim lanes ---------- */
 .views button[aria-pressed="true"] { background: var(--ink); color: var(--card); }
-.lanes { scroll-margin-top: 4rem; overflow-x: auto; margin: 1.2rem 0 4rem; background: var(--card); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.lanes { scroll-margin-top: 4rem; overflow-x: auto; scrollbar-width: none; margin: 1.2rem 0 0; background: var(--card); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .lanes-inner { position: relative; }
+/* The lanes' own scroll bar sits at their far bottom, so it is hidden. This one stays at the bottom of the window. */
+.lanes-bar { position: sticky; bottom: 0; z-index: 4; overflow-x: scroll; margin-bottom: 4rem; background: var(--paper); border-top: 1px solid var(--line); }
+.lanes-bar div { height: 1px; }
+.lanes-bar::-webkit-scrollbar { height: 18px; }
+.lanes-bar::-webkit-scrollbar-thumb { background: var(--ink-soft); border: 4px solid var(--paper); border-radius: 9px; }
 .era-band { position: absolute; top: 0; bottom: 0; overflow: hidden; border-left: 1px solid var(--gold); }
 .era-band.tint0 { background: rgba(168, 132, 44, 0.10); }
 .era-band.tint1 { background: rgba(30, 107, 82, 0.07); }
@@ -115,7 +120,7 @@ body.compact .row { margin-bottom: 0.5rem; }
 .ev .dot { flex: none; width: 9px; height: 9px; border-radius: 50%; background: var(--tl); }
 .ev .bar { position: absolute; left: 4px; top: 2px; bottom: 2px; background: var(--tl); opacity: 0.2; border-radius: 3px; pointer-events: none; }
 .ev .label { position: relative; overflow: hidden; text-overflow: ellipsis; }
-#detail { position: fixed; right: 1rem; bottom: 1rem; z-index: 6; width: min(27rem, calc(100vw - 2rem)); max-height: 70vh; overflow: auto; box-shadow: 0 8px 30px rgba(22, 36, 31, 0.3); }
+#detail { position: fixed; right: 1rem; bottom: 2.2rem; z-index: 6; width: min(27rem, calc(100vw - 2rem)); max-height: 70vh; overflow: auto; box-shadow: 0 8px 30px rgba(22, 36, 31, 0.3); }
 #detail .close { float: right; margin: 0.5rem; position: relative; z-index: 1; }
 
 /* ---------- empty state, dialog, footer ---------- */
@@ -139,7 +144,7 @@ footer p { margin: 0.3rem 0; }
   .year, .era { text-align: left; padding-left: var(--spine); }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-@media print { .toolbar, .chips, .decades, #detail { display: none; } .row { break-inside: avoid; } }
+@media print { .toolbar, .chips, .decades, .lanes-bar, #detail { display: none; } .row { break-inside: avoid; } }
 </style>
 </head>
 <body>
@@ -169,6 +174,7 @@ footer p { margin: 0.3rem 0; }
   <nav class="decades" id="decades" aria-label="Jump to decade"></nav>
   <div class="scroll" id="scroll" hidden></div>
   <div class="lanes" id="lanes" hidden></div>
+  <div class="lanes-bar" id="lanesBar" hidden><div></div></div>
   <aside id="detail" hidden></aside>
   <div class="empty" id="empty">
     <p><strong>No timelines loaded yet.</strong></p>
@@ -666,6 +672,7 @@ const renderLanes = () => {
   const allEvents = visible.flatMap(shown);
   lanes.replaceChildren();
   lanes.hidden = !allEvents.length;
+  document.getElementById("lanesBar").hidden = lanes.hidden;
   if (!allEvents.length) return;
 
   const pixelsPerYear = Number(state.settings.zoom);
@@ -722,6 +729,7 @@ const renderLanes = () => {
   });
 
   lanes.append(inner);
+  document.querySelector("#lanesBar div").style.width = inner.style.width;   // same width, so both scroll the same distance
 };
 
 const allLanesCollapsed = () =>
@@ -826,6 +834,7 @@ const render = () => {
     renderLanes();
   } else {
     document.getElementById("lanes").hidden = true;
+    document.getElementById("lanesBar").hidden = true;
     renderScroll();
   }
   renderNotes();
@@ -880,6 +889,10 @@ const onLaneClick = (event) => {
   const timeline = state.timelines[button.dataset.timeline];
   showDetail(timeline.data.events[button.dataset.event], timeline);
 };
+
+// Keep the lanes and the scroll bar at the bottom of the window in step.
+const onLanesScroll = () => { document.getElementById("lanesBar").scrollLeft = document.getElementById("lanes").scrollLeft; };
+const onLanesBarScroll = () => { document.getElementById("lanes").scrollLeft = document.getElementById("lanesBar").scrollLeft; };
 
 const onCollapseAllClick = () => {
   const lanes = document.getElementById("lanes");
@@ -947,6 +960,8 @@ document.getElementById("compactBox").addEventListener("change", onCompactChange
 document.getElementById("views").addEventListener("click", onViewClick);
 document.getElementById("zoomRange").addEventListener("input", onZoomInput);
 document.getElementById("lanes").addEventListener("click", onLaneClick);
+document.getElementById("lanes").addEventListener("scroll", onLanesScroll);
+document.getElementById("lanesBar").addEventListener("scroll", onLanesBarScroll);
 document.getElementById("collapseAllButton").addEventListener("click", onCollapseAllClick);
 document.getElementById("detail").addEventListener("click", onDetailClick);
 document.getElementById("legend").addEventListener("change", onLegendChange);

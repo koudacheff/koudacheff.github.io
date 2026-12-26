@@ -66,7 +66,7 @@ In the winter of 1916–1917, her uncle Alexander Trepov briefly served as Prime
 
 Following the October Revolution of 1917 and the Bolshevik nationalization of private banks and property in December 1917, the Kudashev family's court ranks and administrative connections placed them at risk of arrest.[10] With the assistance of **[Norman Armour](https://theo-armour.github.io/genealogy/#Wiki/Norman-Armour-Sr-1887-1982/README-Norman-Armour-Sr-1887-1982.md)** (1887–1982), then Second Secretary at the United States Embassy in Petrograd—who obtained false travel documents for the family and was briefly detained by Bolshevik authorities for aiding their departure—Princess Vera, Prince Sergei, and their two children crossed the Finnish border during the winter of 1917–1918 and traveled to neutral Sweden.[10]
 
-In Sweden, the family resided at **Villa Skärtofta** in Saltsjöbaden near Stockholm, where their home became a meeting point for exiled Russian aristocrats and diplomats.[10] Following the marriage of her daughter Maria to Norman Armour in Brussels in February 1919, Princess Vera relocated to France, where her widowed mother Anastasia Fyodorovna and brother Count Fyodor von Nieroth had also settled in exile.[1][2]
+In Sweden, the family resided at **Villa Skärtofta** in Saltsjöbaden near Stockholm, where their home became a meeting point for exiled Russian aristocrats and diplomats.[10] Following the marriage of her daughter Maria to Norman Armour in Stockholm in February 1919, Princess Vera relocated to France, where her widowed mother Anastasia Fyodorovna and brother Count Fyodor von Nieroth had also settled in exile.[1][2]
 
 Princess Vera Maximilianovna Kudasheva died in Paris on 26 January 1920 at the age of 45.[1][15]
 

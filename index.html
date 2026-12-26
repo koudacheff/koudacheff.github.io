@@ -273,6 +273,7 @@ button.primary, .button.primary { color: var(--color-on-accent); background: var
 .markdown-body pre, .code-view { padding: 0.75em; overflow: auto; background: var(--color-panel); border-radius: var(--radius); }
 .markdown-body :not(pre) > code { padding: 0.1em 0.3em; background: var(--color-panel); border-radius: var(--radius); }
 .markdown-body blockquote { margin-left: 0; padding-left: 1em; color: var(--color-muted); border-left: 3px solid var(--color-border); }
+.markdown-body [id^="cited-"], .markdown-body [id^="reference-"] { scroll-margin-top: 7em; }   /* clear of the sticky file header */
 .markdown-body table, .table-view table { border-collapse: collapse; }
 .markdown-body th, .markdown-body td, .table-view th, .table-view td { padding: 0.25em 0.6em; border: 1px solid var(--color-border); text-align: left; }
 .table-view { overflow: auto; margin-top: var(--space); }
@@ -1080,6 +1081,56 @@ const MarkdownLoader = {
     }
   },
 
+  // [10] in the text links to item 10 of the numbered list under the 'References' heading,
+  // and a ↩ after that item leads back. A number with no item in the list stays plain text,
+  // and so does the second day in a double date such as '2 [14] December'.
+  linkReferences: ( box, file ) => {
+    const heading = box.querySelector( '#references' );
+    let list = heading && heading.nextElementSibling;
+    while ( list && ! list.matches( 'ol, h1, h2' ) ) { list = list.nextElementSibling; }
+    if ( ! list || ! list.matches( 'ol' ) ) { return; }
+    const items = new Map( [ ...list.children ].map( ( item, i ) => [ String( list.start + i ), item ] ) );
+    const makeLink = ( text, id ) => {
+      const link = document.createElement( 'a' );
+      link.textContent = text;
+      link.href = `#${ Router.encodePath( file.path ) }#${ id }`;
+      return link;
+    };
+
+    const walker = document.createTreeWalker( box, NodeFilter.SHOW_TEXT );
+    const texts = [];
+    while ( walker.nextNode() ) { texts.push( walker.currentNode ); }
+    const backLinks = new Map();
+    let count = 0;
+    for ( const text of texts ) {
+      if ( list.contains( text ) || text.parentElement?.closest( 'a, code, pre' ) ) { continue; }
+      const parts = text.data.split( /(?<!\b\d{1,2}\s)(\[\d+\])/ ).map( ( part ) => {
+        const number = part.slice( 1, -1 );
+        if ( ! /^\[\d+\]$/.test( part ) || ! items.has( number ) ) { return part; }
+        count += 1;
+        const link = makeLink( part, `reference-${ number }` );
+        link.id = `cited-${ count }`;
+        if ( ! backLinks.has( number ) ) {
+          const back = makeLink( '↩', link.id );
+          back.title = 'Back to the text';
+          backLinks.set( number, back );
+        }
+        // Remember the spot that was clicked, for the ↩ and for the browser's Back button.
+        link.addEventListener( 'click', () => {
+          backLinks.get( number ).href = `#${ Router.encodePath( file.path ) }#${ link.id }`;
+          Content.syncHash( file.path, link.id );
+        } );
+        return link;
+      } );
+      if ( parts.length > 1 ) { text.replaceWith( ...parts ); }
+    }
+    for ( const [ number, back ] of backLinks ) {
+      const item = items.get( number );
+      item.id = `reference-${ number }`;
+      item.append( ' ', back );
+    }
+  },
+
   // Relative images, video and audio (and a <video>'s <source>) load through the source.
   fixMedia: ( box, file ) => Promise.all( [ ...box.querySelectorAll( 'img[src], video[src], audio[src], source[src]' ) ].map( async ( media ) => {
     const src = media.getAttribute( 'src' );
@@ -1110,6 +1161,7 @@ const MarkdownLoader = {
     MarkdownLoader.fixFrames( box );
     MarkdownLoader.addHeadingIds( box );
     MarkdownLoader.fixLinks( box, file );
+    MarkdownLoader.linkReferences( box, file );
     await MarkdownLoader.fixMedia( box, file );
     const blocks = box.querySelectorAll( 'pre code' );
     if ( blocks.length ) {
