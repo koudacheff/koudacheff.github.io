@@ -100,6 +100,10 @@ Prince Sergei Vladimirovich Kudashev died in Florence on 27 or 28 February 1933,
 
 Secondary summaries occasionally attribute the 1912 historical study *История императора Александра Павловича* (*History of Emperor Alexander Pavlovich*, Moscow: A. I. Mamontov, 1912) to Prince Sergei Vladimirovich Kudashev. Bibliographic records of the Russian State Library and the Boris Yeltsin Presidential Library confirm that the author ("кн. С. С. Кудашев") was his paternal uncle, Moscow banking official Prince Sergei Sergeyevich Kudashev (1834–1915).[3][7]
 
+## Life Events
+
+* 1918-11-02 ~ [his daughter Myra's engagement to Norman Armour announced in *The New York Times*](https://koudacheff.github.io/#Life-Events/1918-11-02-engagement-announced/README-1918-11-02-engagement-announced.md)
+
 ## References
 
 1. Volkova, N., ed. (2015). *Придворный календарь на 1915 год. Комментарии* [Imperial Court Calendar for 1915: Commentary]. Entry: "Кудашев Сергей Владимирович".

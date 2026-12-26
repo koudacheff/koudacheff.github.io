@@ -52,6 +52,10 @@ She died on 15 September 1990 in the United States, surviving her husband by eig
 
 Biographical databases occasionally confuse Princess Maria (Myra) Sergeyevna Kudasheva Armour with her contemporary and distant kinswoman **Princess Maria Pavlovna Kudasheva** (née Cuvillier, 1895–1985), the Franco-Russian writer who married French author Romain Rolland in 1934.[1][2] Similarly, genealogical records vary between 7 April 1895 (cited in Jacques Ferrand's *Les familles princières de l'ancien Empire de Russie*) and 1896 for her birth year.[1][2]
 
+## Life Events
+
+* 1918-11-02 ~ [engagement to Norman Armour announced in *The New York Times*](https://koudacheff.github.io/#Life-Events/1918-11-02-engagement-announced/README-1918-11-02-engagement-announced.md)
+
 ## References
 
 1. Ferrand, Jacques (1997). *Les familles princières de l'ancien Empire de Russie* [The Princely Families of the Former Russian Empire] (2nd ed.). Paris. Chapter: "Koudacheff".
