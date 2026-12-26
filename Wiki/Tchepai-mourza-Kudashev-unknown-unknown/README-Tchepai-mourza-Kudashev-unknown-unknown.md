@@ -64,4 +64,15 @@ From posts on the family web site koudachev.wordpress.com, copied in this repo u
 * **In the nobility registers.** Marion Scheinberger-Koudacheff's account of 2009 says he is entered in the 5th part of the Penza nobility register and in the 6th part of the Penza and Kiev registers ([The Princes Kudachev](https://koudacheff.github.io/#WordPress-Posts/2009/2009-02-09-the-princes-kudachev-koudacheff.md))
 * **Moscow, 1618.** It says he took part in the siege of Moscow in 1618
 * **Land.** It says he owned land at "Kussenova, Schatzk" in 1621, and that the Shatsk land register of 1649 calls him *knyaz*, prince
+
+### 2026-12-25 ~ More on his life
+
+Found on the web with Claude. The web sources were read through summaries, not the pages themselves, so the wording is still to check. Nothing above has been changed. The two scans were read directly.
+
+* **In 1608.** A record of that year has him as "Chepai murza Semeneev", married to a daughter of Prince Islam Enbulatov and holding his father-in-law's estate at Rakovo ([Isheev and Akchurin, "Татарские князья и их княжества в Мещерском крае"](https://murza.ru/books/e/e5/e54b12e2d9893c77da198f45072213d0.pdf), 2008, p. 49). If so, the grant of 1626 for Rakovo was for land he already had
+* **A second hint of Semenei.** "Semeneev" means son of Semenei. Ikonnikov, too, writes "Tchepaï-mourza Koudachev syn Semeneev" ([scan 0008](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0008.jpg)). That supports Geni and Russian Wikipedia against Ferrand. It is not settled: Ikonnikov numbers him as Kudash's son all the same, and Isheev and Akchurin elsewhere call him a son of Kudash
+* **Pay and land.** In 1614 his pay of 20 rubles was raised by 5. In 1621 he had land at Kusenovo ([scan 0008](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0008.jpg))
+* **In 1629** he is listed with Bulai among the Temnikov princes who had serfs ([pomnirod.ru](https://pomnirod.ru/articles/dvoryanstvo/%D1%82%D0%B0%D1%82%D0%B0%D1%80%D1%81%D0%BA%D0%BE%D0%B5-%D0%B4%D0%B2%D0%BE%D1%80%D1%8F%D0%BD%D1%81%D1%82%D0%B2%D0%BE1/familnyj-sostav-sluzhilyh-tatar-murz-i-tatarskogo-dvoryanstva/kudashev.html), citing *Документы и материалы*, vol. I, part 2, pp. 232–233)
+* **His uncle Bulai.** If Semenei was his father, the better documented Bulai Kudashev was his uncle. Bulai has no page; what is known of him is on [Kudash's page](https://koudacheff.github.io/#Wiki/Koudache-mourza-unknown-unknown/README-Koudache-mourza-unknown-unknown.md)
+
 ## My Comments

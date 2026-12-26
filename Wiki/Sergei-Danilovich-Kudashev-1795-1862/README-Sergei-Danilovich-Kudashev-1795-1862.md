@@ -36,6 +36,16 @@ His father was [Prince Daniil (Danila) Ivanovich Kudashev](https://koudacheff.gi
 
 Reznik also says that Sergei Danilovich served in the war of 1812 and the foreign campaigns of the Russian army that followed.[11] *(Reznik cites no source, but the patent of arms and a guide to the Lavra burials give the same service: a junker in the Pavlograd Hussars in 1812, at Kulm in 1813, retired in 1816 as a lieutenant. See the Research Notes below.)*
 
+## Army and government service
+
+*Added 25 December 2026 from the patent of arms of 1864, whose text is set out in the Research Notes below.*
+
+He went to war at about 17, as a junker (cadet) in the Pavlograd Hussars in 1812. In 1813, the year his brother Nikolay died of wounds, he was made a cornet for distinction in battle and received the Order of St. Anne, 4th class, for bravery at Kulm. He left the army in 1816 as a lieutenant, aged about 21.[14]
+
+He entered court service in 1826 as a *kammerjunker* (gentleman of the bedchamber). In February 1828 he became an official for special commissions under the military governor of Kiev. In 1829, during the war with Turkey, Adjutant General Zheltukhin took him to serve in Moldavia and Wallachia, and he received the Order of St. Anne, 3rd class, that December.[14]
+
+In March 1832 he was given a gold snuffbox for his part in ending the rising in Kiev province. This was the Polish rising of 1830–31. In 1833 he sat on a committee for the layout of Kiev and was made a chamberlain.[14] He left the vice-governorship in 1844 at his own request, for ill health, and ended his service in September 1847.[14]
+
 ## Kiev and Kherson
 
 Russian Wikipedia's list of the vice-governors of Kiev Governorate, compiled from official sources, shows "Kudashev, Sergei Danilovich, prince, *nadvorny sovetnik* (court councillor)" in office from 1 February 1838 to 6 July 1844.[16] As vice-governor he was the civil governor's deputy and ran the provincial administration.

@@ -62,4 +62,11 @@ Found on the web with Claude. Each line names where it was read. None of it has 
 * **His wife's father** was Prince Islam Enbulatov, dead before 1608, by an editor's note in the same book (p. 695)
 * **In print:** no. 2 in Lobanov-Rostovsky, *Русская родословная книга*, 2nd ed., vol. 1 (St Petersburg, 1895), pp. 289–293, corrections pp. 450–451: [scan at archive.org](https://archive.org/details/1-1895/page/n296/mode/1up)
 
+### 2026-12-25 ~ His wife's father, or his mother's?
+
+Found on the web with Claude. The web sources were read through summaries, not the pages themselves, so the wording is still to check. Nothing above has been changed.
+
+* **A possible mix-up.** The note above makes Prince Islam Enbulatov the father of his wife. A record of 1608 makes him the father-in-law of [Chepai](https://koudacheff.github.io/#Wiki/Tchepai-mourza-Kudashev-unknown-unknown/README-Tchepai-mourza-Kudashev-unknown-unknown.md), Kapkun's father ([Isheev and Akchurin, "Татарские князья и их княжества в Мещерском крае"](https://murza.ru/books/e/e5/e54b12e2d9893c77da198f45072213d0.pdf), 2008, p. 49). In that case he was Kapkun's grandfather
+* **The baptism.** A decree of 1681 took estates from Tatar servitors who refused baptism ([Aznabaev, "Род Кудашевых"](https://www.ufaved.info/articles/istprogulki/rod_kudashevykh/)). Kapkun was baptized by 1682/83
+
 ## My Comments

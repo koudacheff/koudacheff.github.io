@@ -1,11 +1,42 @@
 # Koudacheff Journal
 
+## Agenda
+
+* 2026-12-25 Continue the development of the Koudacheff collection and its provenance. Create a page for each painting, its artists, its outcomes, and whatever.
+* 2026-12-25 Investigate the connections between all the cousins and uncles and the issues with Rasputin.
+* 2026-12-25 Continue investigation into properties and images of residences and properties.
+* Continue investigation into flight from St. Petersburg in 1917.
+* Look into other people interested in the genealogy, perhaps the Kudachevs I see on GitHub.
+
 ## Releases
 
 Newest first. Each one is a tagged snapshot of this repository on GitHub.
 
+* [2026-12-25](https://github.com/koudacheff/koudacheff.github.io/releases/tag/2026-12-25) — 2026-12-25 — Life Events with documents and translations, a timeline viewer, a page on the Koudacheff Collection, Uncle Theo's memoirs in English, and corrections to Sergei Vladimirovich's page
 * [v1.1.0](https://github.com/koudacheff/koudacheff.github.io/releases/tag/v1.1.0) — 2026-12-23 — The family wiki: 165 people, the documents folder, the Documents Gallery captioned, the Kudashev GEDCOM file and a new home page
 * [v1.0.0](https://github.com/koudacheff/koudacheff.github.io/releases/tag/v1.0.0) — 2026-12-23 — WordPress archive complete: the home page, the 18 posts of the old web site and the 76 gallery scans
+
+## 2026-12-25
+
+* **Life Events** — a new folder, [Life-Events](https://koudacheff.github.io/#Life-Events/README-Life-Events.md), with one folder for each event that has a document, a newspaper article or a photograph made at the time. There are 26 so far, from 1863 to 1932: Vladimir Sergeyevich leaving the army, the 1903 costume ball at the Winter Palace, my grandmother Myra's engagement in *The New York Times*, the wedding in Florence, the Italian recognition of the title, two wills and some family photographs. Most of the scans are from family papers held by Sergio Pelà. Eight records come from print: the four sales of Sergei Vladimirovich's paintings from 1905 to 1909, a letter he wrote to a history journal in 1902, an exhibition of 1904, *The Illustrated London News* of 1913 and the Petrograd directory for 1917
+* **Translations** — the Russian, Italian and French documents in eleven of those folders have an English translation beside the scan. So do the oldest parts of the WordPress archive: [Ferrand's introduction](https://koudacheff.github.io/#WordPress-Posts/2010/2010-07-17-family-genealogy-text.md), [the Akchurin charters](https://koudacheff.github.io/#WordPress-Posts/2010/2010-07-18-akchurin-text.md) and [the early Kudashevs in the Documents Gallery](https://koudacheff.github.io/#WordPress-Posts/Documents-Gallery/early-kudashevs-text.md). Claude made them, and no native reader has checked them
+* **Dated lists on seven pages** — Sergei Vladimirovich, his father Vladimir Sergeyevich, his wife Olga von Pistohlkors, her mother Princess Paley, and his children Myra, Sergei and Olga each have a "Life Events" list, linked to sources where I have one
+* **Timeline viewer** — the [timeline](https://koudacheff.github.io/Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/chronology/timeline-viewer.html) has three views: People, Topics and Scroll. It shows Sergei Vladimirovich's life (79 events) beside six relatives and events in Russia. It can also open a GEDCOM file. The Russian events were written from general knowledge and are not checked against sources
+* **Sergei Vladimirovich's page corrected** — born 14 September 1863, not December; died 27 February 1933, not "27 or 28"; State Councillor, not Active State Councillor; Myra married in Stockholm, not Brussels; the family left Russia in 1917; the paintings were sold at several auctions, not one; and he lived in both Paris and Florence. For his 1902 catalogue, he thanked Bode, Bredius and Semenov, not Hofstede de Groot and Benois. What each source says is under "Discrepancies and unverified claims" on [his page](https://koudacheff.github.io/#Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/README-Sergei-Vladimirovich-Kudashev-1863-1933.md). The pages of Vera and the younger Sergei now say Stockholm too
+* **The Koudacheff Collection** — a new page, [Koudacheff-Collection](https://koudacheff.github.io/#Koudacheff-Collection/README-Koudacheff-Collection.md), on Sergei Vladimirovich's paintings, made from public sources only: his own 1902 book with its 23 plates, the four auctions from 1905 to 1909, and where some of the pictures are now. Claude wrote it, mostly from machine-read scans, so check a price or a page number against the scan before quoting it
+* **Vladimir Sergeyevich's service record** — read from the 1863 scan. [His page](https://koudacheff.github.io/#Wiki/Vladimir-Sergeyevich-Kudashev-1833-1871/README-Vladimir-Sergeyevich-Kudashev-1833-1871.md) now has his career from 1853 to 1863, and the land and serfs of his parents and his wife
+* **Uncle Theo's memoirs** — Count Fyodor Maximilianovich von Nieroth wrote five pieces for his old regiment's booklets, printed in Paris from 1928 to 1931. Four are [translated in full](https://koudacheff.github.io/#Wiki/Fyodor-Maximilianovich-von-Nieroth-1871-1952/memoirs-1928-1931-in-English.md). The fifth, from 1931, is only summarized, because it seems to stay in US copyright until 1 January 2027. I met him at Sandricourt, probably about 1949 or 1950, not in 1969 as his page said
+* **More pictures** — four added to the folder of [Uncle Theo](https://koudacheff.github.io/#Wiki/Fyodor-Maximilianovich-von-Nieroth-1871-1952/README-Fyodor-Maximilianovich-von-Nieroth-1871-1952.md), and two to that of [Fyodor Trepov the elder](https://koudacheff.github.io/#Wiki/Fyodor-Fyodorovich-Trepov-1809-1889/README-Fyodor-Fyodorovich-Trepov-1809-1889.md), each with its source
+* **Pictures on people's own pages** — seven pages now show pictures of the person, each with its source and credit: [Vera](https://koudacheff.github.io/#Wiki/Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920/README-Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920.md), [Myra](https://koudacheff.github.io/#Wiki/Maria-Sergeyevna-Kudasheva-1896-1990/README-Maria-Sergeyevna-Kudasheva-1896-1990.md), [Sergei Vladimirovich](https://koudacheff.github.io/#Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/README-Sergei-Vladimirovich-Kudashev-1863-1933.md), [Olga von Pistohlkors](https://koudacheff.github.io/#Wiki/Olga-Ericovna-von-Pistohlkors-1888-1963/README-Olga-Ericovna-von-Pistohlkors-1888-1963.md), her daughter [Olga](https://koudacheff.github.io/#Wiki/Olga-Sergeyevna-Kudasheva-Pela-1926-unknown/README-Olga-Sergeyevna-Kudasheva-Pela-1926-unknown.md), [Alexander Trepov](https://koudacheff.github.io/#Wiki/Alexander-Fyodorovich-Trepov-1862-1928/README-Alexander-Fyodorovich-Trepov-1862-1928.md) and [Alexandra Berdyaeva](https://koudacheff.github.io/#Wiki/Alexandra-Sergeyevna-Kudasheva-Berdyaeva-1838-1912/README-Alexandra-Sergeyevna-Kudasheva-Berdyaeva-1838-1912.md). Most of the pictures were already on the site, but not on those pages
+* **Earlier generations** — new Research Notes on Kudash, Chepai, Kapkun, Nikolay Danilovich and Fyodor Trepov the elder, from a web search and not yet checked against the originals. [Sergei Danilovich's page](https://koudacheff.github.io/#Wiki/Sergei-Danilovich-Kudashev-1795-1862/README-Sergei-Danilovich-Kudashev-1795-1862.md) has a new section on his army and government service, from his patent of arms
+* **Home page** — the Read Me now has a portrait of Sergei Vladimirovich and links to Life Events, the timeline and the translation of the oldest genealogies
+* **References you can click** — a number such as [10] in the text now jumps to that item in the page's References, and ↩ goes back
+* **Maria del Pilar Robert** — her page now says that I assume she has died. No date or record has been found
+
+## 2026-12-24
+
+* **Living people** — the pages of 16 people who may be living were cut to a name, a year of birth and a birthplace. The [GEDCOM file](https://koudacheff.github.io/#GEDCOM-files/README.md) now gives no more than that for anyone born in 1916 or later with no death recorded
+* **Web search notes** — 21 pages, mostly placeholders, have a new Research Notes entry with what a web search found, each line with its source. None of it is checked against original records
 
 ## 2026-12-23
 

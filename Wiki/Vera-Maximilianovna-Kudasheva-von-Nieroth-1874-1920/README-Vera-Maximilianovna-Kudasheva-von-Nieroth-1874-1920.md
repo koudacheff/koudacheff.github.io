@@ -2,6 +2,10 @@
 
 🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920)
 
+![Princess Vera Maximilianovna Kudasheva in costume for the 1903 ball](images/vera-kudasheva.jpg)
+
+| `vera-kudasheva.jpg` | Princess Vera Kudasheva in costume for the ball at the Winter Palace, February 1903. Photograph by Boissonnas & Eggler, St. Petersburg. The color is modern, added by Klimbim (Olga Shirnina); its copyright has not been checked. | Source not recorded |
+
 **Princess Vera Maximilianovna Kudasheva** (née **Countess von Nieroth**; Russian: Вера Максимилиановна Кудашева, урождённая фон Нирод; 23 July 1874 – 26 January 1920) was a Russian aristocrat and courtier who served as a Maid of Honor (*freilina*) to Empress Alexandra Feodorovna. Through her paternal Baltic-German family, the Counts von Nieroth, and her maternal Russian administrative family, the Trepovs, she belonged to the governing elite of the late Russian Empire. She is particularly noted in cultural history for her documented appearance at the 1903 Winter Palace Costume Ball, whose photographic record served as a visual source for the "Russian Style" (*Russkiy Stil*) playing card deck, and for her family's escape from Soviet Russia following the October Revolution of 1917.
 
 ---
@@ -36,6 +40,10 @@ Her mother, **[Anastasia Fyodorovna Trepova](https://koudacheff.github.io/#Wiki/
 * **[General Dmitri Feodorovich Trepov](https://koudacheff.github.io/#Wiki/Dmitri-Feodorovich-Trepov-1855-1906/README-Dmitri-Feodorovich-Trepov-1855-1906.md)** (1855–1906), Governor-General of Saint Petersburg and Palace Commandant during the Russian Revolution of 1905;[5]
 * **[Alexander Trepov](https://koudacheff.github.io/#Wiki/Alexander-Fyodorovich-Trepov-1862-1928/README-Alexander-Fyodorovich-Trepov-1862-1928.md)** (1862–1928), Minister of Transport and Prime Minister of the Russian Empire from November 1916 to January 1917.[6]
 
+![Vera Maximilianovna in profile](images/1900~-unknown-vera-von-neiroth.jpg)
+
+| `1900~-unknown-vera-von-neiroth.jpg` | Vera Maximilianovna in profile, in a gilt frame. Artist not known. Undated; the file name says about 1900. | [Source](https://evereverland.github.io/2019/everlandings/theo-armour/armour-fine-art/1900~-unknown-vera-von-neiroth.jpg) |
+
 ---
 
 ## Court service and marriage
@@ -46,17 +54,25 @@ The couple had two children:
 * **[Princess Maria (Myra) Sergeyevna Kudasheva](https://koudacheff.github.io/#Wiki/Maria-Sergeyevna-Kudasheva-1896-1990/README-Maria-Sergeyevna-Kudasheva-1896-1990.md)** (1896–1990), who married the American diplomat [Norman Armour](https://theo-armour.github.io/genealogy/#Wiki/Norman-Armour-Sr-1887-1982/README-Norman-Armour-Sr-1887-1982.md) in February 1919.[10]
 * **[Prince Sergei Sergeyevich Kudashev](https://koudacheff.github.io/#Wiki/Sergei-Sergeyevich-Kudashev-1901-1991/README-Sergei-Sergeyevich-Kudashev-1901-1991.md)** (1901–1991).[1]
 
-In Saint Petersburg, the family resided at Mokhovaya Street, 6 (documented in 1902)[8] and later at Bolshaya Morskaya Street, 57 (documented in city and court directories between 1915 and 1917).[11][12]
+In Saint Petersburg, the family resided at Mokhovaya Street, 6 (documented in 1902)[8] and later at Bolshaya Morskaya Street, 57 (documented in city and court directories between 1915 and 1917, among them the [directory for 1917](https://koudacheff.github.io/#Life-Events/1917-all-petrograd-directory/README-1917-all-petrograd-directory.md)).[11][12]
 
 ### 1903 Winter Palace Costume Ball
 
 In February 1903, Princess Kudasheva attended the Costume Ball at the Winter Palace, held to commemorate the 290th anniversary of the Romanov dynasty, at which members of the court appeared in historically reconstructed 17th-century Muscovite dress.[13] Photographed in an embroidered *boyarina* costume and pearl *kokoshnik* headdress for the official commemorative album published in 1904, her portrait became one of the best-known visual records of the event.[13] Art historians have identified her costume photograph as one of the visual prototypes used by the Dondorf firm in designing the "Russian Style" (*Russkiy Stil*) playing card deck produced in 1911 for the Romanov tercentenary.[14]
 
+![Princess Vera Kudasheva at the 1903 costume ball, from the album](images/1903_ball_-_Vera_Mikh._Kudasheva.jpeg)
+
+| `1903_ball_-_Vera_Mikh._Kudasheva.jpeg` | Princess Vera Kudasheva in the dress of a 17th-century *boyarina*, from the album of the ball, 1904. Public domain.[13] | [Source](https://commons.wikimedia.org/wiki/File:1903_ball_-_Vera_Mikh._Kudasheva.jpeg) |
+
+![Princess Vera Kudasheva in her ball costume, framed print](images/1900~-unknown-vera-von-neiroth-in-court-dress.jpg)
+
+| `1900~-unknown-vera-von-neiroth-in-court-dress.jpg` | A framed print of another pose in the same costume, with the name of the studio, Boissonnas & Eggler, on the mount. The file name says "court dress" and about 1900, but the costume is the one for the ball of February 1903. | [Source](https://evereverland.github.io/2019/everlandings/theo-armour/armour-fine-art/1900~-unknown-vera-von-neiroth-in-court-dress.jpg) |
+
 ---
 
 ## Revolutions of 1905 and 1917
 
-During the Russian Revolution of 1905, Kudasheva's maternal relatives held central security posts in the capital, with her uncle Dmitri Feodorovich Trepov serving as Governor-General of Saint Petersburg and Palace Commandant until his death in September 1906.[5] During the same period, Prince Sergei Kudashev liquidated his art collection at auction in Amsterdam through Frederik Muller & Cie in June 1905 under the pseudonym "Prince Tatarsky," converting illiquid assets into capital abroad.[9]
+During the Russian Revolution of 1905, Kudasheva's maternal relatives held central security posts in the capital, with her uncle Dmitri Feodorovich Trepov serving as Governor-General of Saint Petersburg and Palace Commandant until his death in September 1906.[5] During the same period, Prince Sergei Kudashev liquidated his art collection at auction in Amsterdam through Frederik Muller & Cie in June 1905 under the pseudonym "Prince Tatarsky," converting illiquid assets into capital abroad.[9] Another 21 paintings were sold as her property at [Christie's in London](https://koudacheff.github.io/#Life-Events/1906-12-01-sale-in-london/README-1906-12-01-sale-in-london.md) on 1 December 1906.
 
 In the winter of 1916–1917, her uncle Alexander Trepov briefly served as Prime Minister of Russia, clashing with Empress Alexandra over the political influence of Grigori Rasputin before being dismissed in January 1917, weeks prior to the February Revolution.[6]
 

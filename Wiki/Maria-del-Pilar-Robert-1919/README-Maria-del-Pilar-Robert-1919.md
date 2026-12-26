@@ -2,7 +2,7 @@
 
 🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Maria-del-Pilar-Robert-1919)
 
-> 🔒 **Kept short on purpose.** This person may be living, so the page gives only a name, a year of birth and a birthplace. See [what I publish about living people](https://theo-armour.github.io/genealogy/#Terms-and-Removal.md), and how to ask for a change or removal.
+> **Assumed dead.** Theo Armour assumes she has died (25 December 2026). No date or record of her death has been found yet. See [how to ask for a change or removal](https://theo-armour.github.io/genealogy/#Terms-and-Removal.md).
 
 | **Maria del Pilar Robert** | |
 | :--- | :--- |

@@ -8,6 +8,8 @@ From **Sandricourt**:
 
 > This is the chateau where Uncle Theo was living when I met him in 1969. He was the game-keeper. It is located in the Oise department of France, about 50 miles north of Paris.
 
+Correction from Theo Armour, 25 December 2026: the meeting was probably about 1949 or 1950, at Uncle Theo's house in Sandricourt.
+
 From **My Comments**:
 
 > Theo Armour says: "My nickname comes from my uncle Theo."

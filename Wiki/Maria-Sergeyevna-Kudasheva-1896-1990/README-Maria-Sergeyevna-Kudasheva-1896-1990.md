@@ -2,6 +2,10 @@
 
 🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Maria-Sergeyevna-Kudasheva-1896-1990)
 
+![Myra Koudacheff Armour, drawing by Olive Snell](images/1921-olive-snell-myra-koudachev-armour.jpg)
+
+| `1921-olive-snell-myra-koudachev-armour.jpg` | Myra Koudacheff Armour. Drawing signed by Olive Snell. The family dates it to 1921; a small date at the lower left is too blurred in this photograph to read. | [Source](https://evereverland.github.io/2019/everlandings/theo-armour/armour-fine-art/1921-olive-snell-myra-koudachev-armour.jpg) |
+
 **Princess Maria "Myra" Sergeyevna Kudasheva** (later **Myra Koudacheff Armour**; Russian: Княжна Мария Сергеевна Кудашева; 7 April 1895 or 1896 – 15 September 1990) was a Russian-born aristocrat and American diplomatic hostess. The daughter of Imperial Russian courtier [Prince Sergei Vladimirovich Kudashev](https://koudacheff.github.io/#Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/README-Sergei-Vladimirovich-Kudashev-1863-1933.md) and [Countess Vera Maximilianovna von Nieroth](https://koudacheff.github.io/#Wiki/Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920/README-Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920.md), she escaped Petrograd following the 1917 Russian Revolution with the assistance of American diplomat [Norman Armour](https://theo-armour.github.io/genealogy/#Wiki/Norman-Armour-Sr-1887-1982/README-Norman-Armour-Sr-1887-1982.md), whom she married in February 1919.[1][2][3] Over a diplomatic career spanning more than three decades, she accompanied her husband to major United States postings in Europe, North America, and South America—including Ottawa, Buenos Aires, Santiago, Madrid, and Caracas—and later donated his diplomatic papers to Princeton University.[3][4][5]
 
 | **Myra Koudacheff Armour** | |
@@ -57,6 +61,7 @@ Biographical databases occasionally confuse Princess Maria (Myra) Sergeyevna Kud
 *Dates in Russia before 1918 are usually Old Style, as the sources give them. Events with a full record use the New Style.*
 
 * 1895-04-07 ~ born in St. Petersburg; some sources give 1896 ~ [Ferrand](https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7), [Ikonnikov](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0019.jpg)
+* 1917 ~ [listed with her parents in the Petrograd directory, printed in 1916](https://koudacheff.github.io/#Life-Events/1917-all-petrograd-directory/README-1917-all-petrograd-directory.md)
 * 1917 ~ escapes from Petrograd to Sweden with her parents and brother ~ [*Restless Blood*, chapter 1](https://www.mesoweb.org/publications/Blom/RestlessBlood.lores.pdf)
 * 1918-11-02 ~ [engagement to Norman Armour announced in *The New York Times*](https://koudacheff.github.io/#Life-Events/1918-11-02-engagement-announced/README-1918-11-02-engagement-announced.md)
 * 1919-02-02 ~ marries Norman Armour in Stockholm ~ [Ferrand](https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7)
@@ -99,7 +104,7 @@ Biographical databases occasionally confuse Princess Maria (Myra) Sergeyevna Kud
 
 From posts on the family web site koudachev.wordpress.com, copied in this repo under [WordPress-Posts](https://koudacheff.github.io/#WordPress-Posts/README.md). They are family accounts and name no sources. Nothing above has been changed.
 
-* **The 1921 drawing.** A 2010 post shows her portrait with the caption "Drawing by Olive Sewall in 1921" ([Princess Myra Koudachev](https://koudacheff.github.io/#WordPress-Posts/2010/2010-07-21-princess-myra-koudachev.md)). The copy of the image in this folder is named for Olive Snell. Which name is right has not been checked
+* **The 1921 drawing.** A 2010 post shows her portrait with the caption "Drawing by Olive Sewall in 1921" ([Princess Myra Koudachev](https://koudacheff.github.io/#WordPress-Posts/2010/2010-07-21-princess-myra-koudachev.md)). The copy of the image in this folder is named for Olive Snell. Which name is right has not been checked. *Later, 25 December 2026: the signature on the drawing reads "Olive Snell".*
 
 ### 2026-12-23 ~ The Documents Gallery scans
 

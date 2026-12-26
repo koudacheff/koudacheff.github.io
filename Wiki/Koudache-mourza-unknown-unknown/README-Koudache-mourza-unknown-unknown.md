@@ -62,4 +62,19 @@ From posts on the family web site koudachev.wordpress.com, copied in this repo u
 * **Two branches.** Marion Scheinberger-Koudacheff's account of 2009 says one branch of the family stayed Muslim and the other became Christian early in the 17th century, since the Orthodox faith was required for admission to the Russian nobility. "Our ancestor Kudach Murza took the precaution to only convert his first three sons" ([The Princes Kudachev](https://koudacheff.github.io/#WordPress-Posts/2009/2009-02-09-the-princes-kudachev-koudacheff.md))
 * **Land and bees.** It says Boris Godunov gave him land in the Temnikov region, and that the family's wealth came from keeping bees, which are still in the arms of Temnikov and Tambov
 * **Akchurin.** A 2010 post points to letters patent of the early 16th century from Grand Duke Vasili Ivanovich to Prince Akchura Adashev and his children, for estates on the river Tsna, and calls Prince Akchurin an ancestor of the family ([Prince Akchurin](https://koudacheff.github.io/#WordPress-Posts/2010/2010-07-18-akchurin.md)). That fits Geni's line through Adashev
+
+### 2026-12-25 ~ Bulai, and what his dates say about Kudash
+
+Found on the web with Claude. The web sources were read through summaries, not the pages themselves, so the wording is still to check. Nothing above has been changed. The typed list was read directly.
+
+* **Bulai Kudashev**, named as Kudash's son, is the best documented of the early family. He has no page of his own
+  * In 1606 he fought near Kromy and Kaluga against the rebel Bolotnikov, and in 1607 he was at the storming of Tula ([Aznabaev, "Род Кудашевых"](https://www.ufaved.info/articles/istprogulki/rod_kudashevykh/))
+  * On 14 October 1608 Tsar Vasily Shuisky gave him a princely charter over a district of Mordvins. One account says it credits him with 36 years of service ([Aznabaev, "Род Кудашевых"](https://www.ufaved.info/articles/istprogulki/rod_kudashevykh/); [Isheev and Akchurin, "Татарские князья и их княжества в Мещерском крае"](https://murza.ru/books/e/e5/e54b12e2d9893c77da198f45072213d0.pdf)). The charter is also in a typed French list in the family papers ([scan 0025](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0025.jpg))
+  * When the other Temnikov princes went over to the pretender in 1608–09, he was the exception ([Isheev and Akchurin, "Татарские князья и их княжества в Мещерском крае"](https://murza.ru/books/e/e5/e54b12e2d9893c77da198f45072213d0.pdf))
+  * In 1629 he is listed among the Temnikov princes who had serfs ([pomnirod.ru](https://pomnirod.ru/articles/dvoryanstvo/%D1%82%D0%B0%D1%82%D0%B0%D1%80%D1%81%D0%BA%D0%BE%D0%B5-%D0%B4%D0%B2%D0%BE%D1%80%D1%8F%D0%BD%D1%81%D1%82%D0%B2%D0%BE1/familnyj-sostav-sluzhilyh-tatar-murz-i-tatarskogo-dvoryanstva/kudashev.html))
+* **So Kudash lived earlier than Ferrand says.** Ferrand has him settling under Boris Godunov (1598–1605). If his son had served 36 years by 1608, that son began about 1572. This agrees with the charter noted above that names a Kudash in 1523, or 1533 by another reading
+* **Whose son?** Isheev and Akchurin argue for Prince Akchura Adashev as his father, but are not certain
+* **The charters in English.** The two charters to Prince Akchura in the 2010 post are now translated ([text and translation](https://koudacheff.github.io/#WordPress-Posts/2010/2010-07-18-akchurin-text.md)). No native reader has checked the translation
+* **Why the family changed its faith.** A decree of 1681 took estates from Tatar servitors who refused baptism ([Aznabaev, "Род Кудашевых"](https://www.ufaved.info/articles/istprogulki/rod_kudashevykh/)). Kudash's great-grandsons, or grandsons by Ferrand's tree, were baptized about then, which does not fit the 2009 family account that he had his own first three sons converted
+
 ## My Comments

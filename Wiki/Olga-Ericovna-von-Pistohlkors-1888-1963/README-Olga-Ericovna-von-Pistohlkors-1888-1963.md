@@ -2,6 +2,10 @@
 
 🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Olga-Ericovna-von-Pistohlkors-1888-1963)
 
+![Olga von Pistohlkors at Aix-les-Bains, 1926](https://koudacheff.github.io/Life-Events/1926-aix-les-bains/01-aix-les-bains.jpg)
+
+| `01-aix-les-bains.jpg` | Olga von Pistohlkors, then Princess Koudacheff, at Aix-les-Bains, 1926. Photographer not known. From family papers held by Sergio Pelà. | [Life Events record](https://koudacheff.github.io/#Life-Events/1926-aix-les-bains/README-1926-aix-les-bains.md) |
+
 ![The family of Princess Paley, about 1911](images/1911~-family-of-princess-paley.jpg)
 
 | `1911~-family-of-princess-paley.jpg` | "The family of Princess Olga Paley", about 1911; photographer unknown. Geni uses this photograph for Olga's profile, but neither Geni nor Wikimedia Commons says which figure she is. Public domain. | [Source](https://commons.wikimedia.org/wiki/File:The_family_of_Princess_Oga_Paley.JPG) |
@@ -87,6 +91,14 @@ How the two met is not recorded. Both were in Sweden as refugees: Olga went ther
 The marriage made her stepmother to his two grown children, [Princess Maria (Myra) Sergeyevna](https://koudacheff.github.io/#Wiki/Maria-Sergeyevna-Kudasheva-1896-1990/README-Maria-Sergeyevna-Kudasheva-1896-1990.md) (1896–1990), the wife of the American diplomat Norman Armour, and [Prince Sergei Sergeyevich](https://koudacheff.github.io/#Wiki/Sergei-Sergeyevich-Kudashev-1901-1991/README-Sergei-Sergeyevich-Kudashev-1901-1991.md) (1901–1991). Olga was eight years older than her stepdaughter.
 
 In 1926 Olga and Sergei had a daughter, [Olga Sergeyevna Kudasheva](https://koudacheff.github.io/#Wiki/Olga-Sergeyevna-Kudasheva-Pela-1926-unknown/README-Olga-Sergeyevna-Kudasheva-Pela-1926-unknown.md), who married [Achille Pelà](https://koudacheff.github.io/#Wiki/Achille-Pela-1921-1986/README-Achille-Pela-1921-1986.md) in 1955.[1][3][7] In the same year Sergei obtained Italian recognition of his princely title by a Royal Decree of 3 September 1926.[7]
+
+![Olga Koudacheff and her daughter Olga at Biarritz, August 1927](https://koudacheff.github.io/Life-Events/1927-08-biarritz/01-biarritz.jpg)
+
+| `01-biarritz.jpg` | Olga von Pistohlkors, then Princess Koudacheff, with her daughter Olga, a year and a half old, at Biarritz, August 1927. Photographer not known. From family papers held by Sergio Pelà. | [Life Events record](https://koudacheff.github.io/#Life-Events/1927-08-biarritz/README-1927-08-biarritz.md) |
+
+![Prince Serge Koudacheff with his wife Olga and their daughter Olga, 1931](https://koudacheff.github.io/Life-Events/1931-family-portrait/01-family.jpg)
+
+| `01-family.jpg` | Prince Serge with his wife, Olga von Pistohlkors, and their daughter Olga, aged about five, 1931. Photographer not known. From family papers held by Sergio Pelà. | [Life Events record](https://koudacheff.github.io/#Life-Events/1931-family-portrait/README-1931-family-portrait.md) |
 
 Prince Sergei died in Florence on 27 February 1933 and was buried in the Cimitero Evangelico agli Allori.[7] Olga was a widow at forty-four, with a daughter of six or seven.
 

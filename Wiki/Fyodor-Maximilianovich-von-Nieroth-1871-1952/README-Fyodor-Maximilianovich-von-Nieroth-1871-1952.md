@@ -4,7 +4,7 @@
 
 ![Count Fyodor Maximilianovich von Nieroth](images/nirod_fedor_maksimilianovic_001_2__large.jpg)
 
-| `nirod_fedor_maksimilianovic_001_2__large.jpg` | Count Fyodor (Theodor) Maximilianovich von Nieroth. The source of this image was not recorded when it was added to this folder. | Source not recorded |
+| `nirod_fedor_maksimilianovic_001_2__large.jpg` | Count Fyodor (Theodor) Maximilianovich von Nieroth. Photograph by Helene de Mrosovsky, St. Petersburg, inscribed and dated 22 March 1902. The source of this image was not recorded when it was added to this folder. | Source not recorded |
 
 **Count Fyodor Maximilianovich von Nieroth** (Russian: граф Фёдор Максимилианович Нирод; German: Theodor Graf von Nieroth; 1871 – 1952) was a Russian cavalry general. An officer of the Life Guards Horse Regiment and aide-de-camp to the Emperor, he commanded the Life Guards Dragoon Regiment at the outbreak of the First World War and won the St. George Sword in its first days. He later commanded Guards cavalry brigades and a detachment in Persia. He fought with the White armies in the Civil War and spent the last thirty years of his life in France, where he was a leading figure among the veterans of the Imperial Guard.[1][2] He was the brother of Theo Armour's great-grandmother Vera, and Theo Armour is named after him.[3]
 
@@ -39,9 +39,21 @@ He rose through the ranks of lieutenant, staff captain and captain of the Horse 
 
 In 1911 he was given command of the 16th Irkutsk Hussar Regiment, and in 1912 of the Life Guards Dragoon Regiment, with promotion to major general.[1][2]
 
+![Count Fyodor von Nieroth in the parade uniform of the Horse Guards](images/1900~-fyodor-nieroth-horse-guards.jpg)
+
+| `1900~-fyodor-nieroth-horse-guards.jpg` | Count Fyodor von Nieroth in the parade uniform of the Life Guards Horse Regiment. Undated; about 1900 is a guess. Photographer not known. Public domain. | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Нирод_Федор_Mаксимилианович.jpg), from ria1914.info |
+
+![The Life Guard Dragoons' monument to Grand Duke Vladimir at Peterhof, March 1914](images/1914-03-peterhof-dragoons-monument.jpg)
+
+| `1914-03-peterhof-dragoons-monument.jpg` | The Life Guard Dragoons' monument to Grand Duke Vladimir Alexandrovich at Peterhof, just after its unveiling in March 1914. Nieroth commanded the regiment and describes the day in his memoirs. He has not been identified in the picture. Photographer not known. Public domain. | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Петергоф._Памятник_Вел.Кн.Владимиру_Александровичу_(после_откр.)_1914_past801853.jpg), from pastvu.com |
+
 ## First World War
 
 Nieroth took the Life Guards Dragoons to war in August 1914 with the Guards cavalry in East Prussia. On 10 January 1915 he was awarded the St. George Sword. The citation, as given by Estonian Wikipedia, records that on 1 August 1914 near Schirwindt in East Prussia he repelled the attack of an enemy cavalry brigade with his regiment and a battery of Guards horse artillery, and that he was wounded in the action but stayed at his post.[2]
+
+![Count Fyodor von Nieroth in wartime](images/Fyodor_M._Nirod.jpeg)
+
+| `Fyodor_M._Nirod.jpeg` | Count Fyodor von Nieroth in field uniform. Dated 1917 on Wikimedia Commons. Photographer not known. Public domain. | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Fyodor_M._Nirod.jpeg), from grwar.ru |
 
 From January 1915 he commanded a brigade of the 2nd Guards Cavalry Division, and he also commanded a brigade of the 1st.[1][2] In 1916 he led the Kurdistan detachment in the [Persian campaign](https://en.wikipedia.org/wiki/Persian_campaign_(World_War_I)), and he briefly commanded the Combined Kuban Cossack Division.[1]
 
@@ -51,6 +63,10 @@ During the Civil War he served in General Denikin's Volunteer Army and the Armed
 
 Theo Armour records that he lived at Amblainville, in the Oise north of Paris, at the Château de Sandricourt, where he was gamekeeper.[3] His mother died at Amblainville in 1940.[5]
 
+![The Château de Sandricourt, early 20th century](images/1900~-chateau-de-sandricourt.jpg)
+
+| `1900~-chateau-de-sandricourt.jpg` | The Château de Sandricourt at Amblainville, Oise. Photograph by Gustave William Lemaire, early 20th century. Public domain. | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sandricourt_Lemaire,_Gustave_William_1.jpg) |
+
 He died in the spring of 1952 and was buried at [Père Lachaise](https://en.wikipedia.org/wiki/P%C3%A8re_Lachaise_Cemetery) in Paris.[1]
 
 ## Family
@@ -59,6 +75,10 @@ In 1897 or 1898, in St. Petersburg, he married **Princess Darya Mikhailovna Cant
 
 * **Mikhail Fyodorovich** (1899–1944)
 * **Darya Fyodorovna** (1900–1979)
+
+![Princess Darya Mikhailovna Cantacuzène, 1896](images/1896-darya-cantacuzene-nieroth.jpg)
+
+| `1896-darya-cantacuzene-nieroth.jpg` | Princess Darya Mikhailovna Cantacuzène, later Countess von Nieroth, 1896. The photograph is signed «Далли» ("Dolly") and dated. Photographer not known. Public domain. | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cantacuzina_Nieroth.jpg) |
 
 ## Residences
 
@@ -72,7 +92,7 @@ In 1897 or 1898, in St. Petersburg, he married **Princess Darya Mikhailovna Cant
 * **Date and place of death.** 26 March 1952 in France (Estonian Wikipedia), 4 April 1952 in Paris (Russian Wikipedia) or 1952 at Amblainville (Geni).[1][2][3]
 * **Year of marriage.** 1897 (Estonian Wikipedia) or 1898 (Russian Wikipedia).[1][2]
 * **Date of the Schirwindt action.** 1 August 1914 as given, presumably Old Style (14 August New Style). Russia had been at war for less than two weeks.
-* **The 1969 visit.** The profile page in this folder records a meeting with him at Sandricourt in 1969. He died in 1952.[3]
+* **The visit to Sandricourt.** The older notes in this folder date Theo Armour's meeting with him to 1969, but he died in 1952.[3] On 25 December 2026 Theo Armour corrected this: it was probably about 1949 or 1950, at his house in Sandricourt.
 * **Source not read.** The fullest record of his service, on the site *Русская армия в Великой войне* (ria1914.info), could not be loaded.
 
 ## References
@@ -109,3 +129,13 @@ From the Russian Wikipedia articles on the Nirod and Kudashev families, read on 
 
 * **The family article.** [Нироды](https://ru.wikipedia.org/wiki/Нироды) lists him as major general, a hero of the First World War and a White émigré, 1871–1952. His grandfather [Evstafy Evstafyevich](https://ru.wikipedia.org/wiki/Нирод,_Евстафий_Евстафьевич) has an article too
 * **A cousin of the same name and service.** The article lists Fyodor Mikhailovich Nirod (1878–1913), aide-de-camp to the Emperor, colonel, without an article of his own. He is not in this wiki
+
+### 2026-12-25 ~ His memoirs found
+
+Found on the web with Claude and read from scans of the original pages. Pictures were added to this page on the same day. No other text above has been changed, except the caption of the first picture and the note on the visit to Sandricourt.
+
+* **Five pieces, not one.** He wrote five pieces for the regiment's series *Лейб-драгуны дома и на войне* (Paris, four issues, 1928–1931), under the series title «Ширвинт». They cover the battle of Schirwindt, Cornet Stavsky's patrol, the dragoon Omelchenko, the regiment's centenary in March 1914, and Grand Duke Nikolai Nikolaevich ([English translation](https://koudacheff.github.io/#Wiki/Fyodor-Maximilianovich-von-Nieroth-1871-1952/memoirs-1928-1931-in-English.md); [scans of the Russian](https://prussia.online/books/leyb-draguni-doma-i-na-voyne))
+* **His wound.** At Schirwindt on 1 August 1914 a spent shrapnel case struck his left knee and knocked him down. He says it left only a bruise and torn breeches. The town was held against a cavalry brigade of three regiments, and the enemy withdrew at about five in the evening
+* **Appointed to the Suite.** The Emperor named him to his Suite at the centenary parade at Tsarskoe Selo on 19 March 1914
+* **At Sandricourt by 1927.** The Schirwindt piece is signed "Sandricourt, July 1927", and two others were signed there too
+* **The Page Corps memoir.** *Воспоминания камер-пажа* came out after his death, in nos. 11 and 12 (1959) of the Paris collection *Союз пажей* ([Russian Wikipedia, F. M. Nirod](<https://ru.wikipedia.org/wiki/Нирод,_Фёдор_Максимилианович>)). No scan of it was found

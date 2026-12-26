@@ -2,6 +2,10 @@
 
 🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Alexandra-Sergeyevna-Kudasheva-Berdyaeva-1838-1912)
 
+![Alexandra Sergeyevna Kudasheva Berdyaeva](images/alexandra-kudasheva-berdyaeva.jpg)
+
+| `alexandra-kudasheva-berdyaeva.jpg` | Alexandra Sergeyevna, mother of Nikolai Berdyaev. Undated; artist or photographer not known. Cropped from a plate in Donald A. Lowrie, *Rebellious Prophet: A Life of Nicolai Berdyaev* (New York: Harper, 1960). | [Scan 0070](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0070.jpg) |
+
 > 🚧 **Placeholder.** This page holds only what Geni records about her, from the Geni export of August 2025. The Life section adds what her son Nikolai Berdyaev wrote about her. The dates are still Geni's alone.
 
 **Alexandra Sergeyevna Kudasheva Berdyaeva** (1838–1912) was a daughter of [Sergei Danilovich Kudashev](https://koudacheff.github.io/#Wiki/Sergei-Danilovich-Kudashev-1795-1862/README-Sergei-Danilovich-Kudashev-1795-1862.md) and [Mathilde de Choiseul-Gouffier](https://koudacheff.github.io/#Wiki/Mathilde-de-Choiseul-Gouffier-Kudasheva-1806-1867/README-Mathilde-de-Choiseul-Gouffier-Kudasheva-1806-1867.md), and a sister of [Vladimir Sergeyevich Kudashev](https://koudacheff.github.io/#Wiki/Vladimir-Sergeyevich-Kudashev-1833-1871/README-Vladimir-Sergeyevich-Kudashev-1833-1871.md), Theo Armour's great-great-grandfather. That makes her Theo's great-great-great-aunt.[1]

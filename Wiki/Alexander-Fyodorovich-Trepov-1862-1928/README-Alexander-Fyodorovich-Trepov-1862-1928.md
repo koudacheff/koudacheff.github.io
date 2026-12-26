@@ -32,6 +32,10 @@ Trepov was born in Kiev and educated in the Page Corps. He served in the Life Gu
 
 He was attached to the State Chancellery in 1896, became a *Kammerherr* in 1900 and a *Jägermeister* (master of the hunt) of the court on 6 December 1905. He was appointed a senator in 1906 and a member of the State Council on 1 January 1914.[1]
 
+![Alexander Fyodorovich Trepov in court uniform, 1913](images/Trepov.jpg)
+
+| `Trepov.jpg` | Alexander Fyodorovich Trepov in court uniform, 1913. Photographer not known. Public domain. | [Source](https://commons.wikimedia.org/wiki/File:Trepov.jpg) |
+
 ## Minister of Transport
 
 In August 1915 he joined the Special Council for Defence, and on 30 October 1915 he became Minister of Transport. Under him the building of the [Murmansk railway](https://en.wikipedia.org/wiki/Kirov_Railway) was speeded up, to link the ice-free port of Murmansk with the rest of Russia; the Vologda–Arkhangelsk line was converted to broad gauge; and a department of highways was set up in the ministry.[1][2]

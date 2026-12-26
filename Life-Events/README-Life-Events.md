@@ -5,8 +5,16 @@ Events in the life of the Koudacheff family, oldest first, each built from somet
 | Date | Event | People |
 |---|---|---|
 | 1863-03-17 | [Leaves the army](https://koudacheff.github.io/#Life-Events/1863-03-17-leaves-the-army/README-1863-03-17-leaves-the-army.md) | Vladimir Kudashev |
+| 1902 | [Letter to *Russkii Arkhiv*](https://koudacheff.github.io/#Life-Events/1902-letter-to-russkii-arkhiv/README-1902-letter-to-russkii-arkhiv.md) | Serge Koudacheff |
 | 1903-02-24 | [Costume ball at the Winter Palace](https://koudacheff.github.io/#Life-Events/1903-02-24-winter-palace-costume-ball/README-1903-02-24-winter-palace-costume-ball.md) | Serge Koudacheff |
+| 1904 | [Historical exhibition of art](https://koudacheff.github.io/#Life-Events/1904-historical-exhibition-of-art/README-1904-historical-exhibition-of-art.md) | Serge Koudacheff |
+| 1905-02-14 | [Sale in Berlin](https://koudacheff.github.io/#Life-Events/1905-02-14-sale-in-berlin/README-1905-02-14-sale-in-berlin.md) | Serge Koudacheff |
 | 1905-05-17 | [Certificate of nobility](https://koudacheff.github.io/#Life-Events/1905-05-17-certificate-of-nobility/README-1905-05-17-certificate-of-nobility.md) | Olga von Pistohlkors |
+| 1905-06-27 | [Sale in Amsterdam, as "Prince Tatarsky"](https://koudacheff.github.io/#Life-Events/1905-06-27-sale-in-amsterdam/README-1905-06-27-sale-in-amsterdam.md) | Serge Koudacheff |
+| 1906-12-01 | [Sale in London](https://koudacheff.github.io/#Life-Events/1906-12-01-sale-in-london/README-1906-12-01-sale-in-london.md) | Vera von Nieroth, Serge Koudacheff |
+| 1909-04-27 | [Last known sale, in Amsterdam](https://koudacheff.github.io/#Life-Events/1909-04-27-sale-in-amsterdam/README-1909-04-27-sale-in-amsterdam.md) | Serge Koudacheff |
+| 1913-07-19 | [In *The Illustrated London News*](https://koudacheff.github.io/#Life-Events/1913-07-19-illustrated-london-news/README-1913-07-19-illustrated-london-news.md) | Serge Koudacheff |
+| 1917 | [In the Petrograd directory](https://koudacheff.github.io/#Life-Events/1917-all-petrograd-directory/README-1917-all-petrograd-directory.md) | Serge Koudacheff, Vera von Nieroth, Myra Koudacheff |
 | 1918-11-02 | [Engagement announced](https://koudacheff.github.io/#Life-Events/1918-11-02-engagement-announced/README-1918-11-02-engagement-announced.md) | Myra Koudacheff, Norman Armour |
 | 1922 | [Group photograph in Florence](https://koudacheff.github.io/#Life-Events/1922-group-photograph-in-florence/README-1922-group-photograph-in-florence.md) | Serge Koudacheff, Olga von Pistohlkors, Princess Paley |
 | 1922-04-23 | [Wedding in Florence](https://koudacheff.github.io/#Life-Events/1922-04-23-wedding-in-florence/README-1922-04-23-wedding-in-florence.md) | Serge Koudacheff, Olga von Pistohlkors |

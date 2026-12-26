@@ -2,7 +2,9 @@
 
 🌳 [See in the GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Olga-Sergeyevna-Kudasheva-Pela-1926-unknown)
 
-No portrait of her is held in this folder.
+![Olga Koudacheff at Vallombrosa, August 1932](https://koudacheff.github.io/Life-Events/1932-08-vallombrosa/01-vallombrosa.jpg)
+
+| `01-vallombrosa.jpg` | Olga Koudacheff, aged six, at Vallombrosa, near Florence, August 1932. Photographer not known. From family papers held by Sergio Pelà. | [Life Events record](https://koudacheff.github.io/#Life-Events/1932-08-vallombrosa/README-1932-08-vallombrosa.md) |
 
 **Olga Sergeyevna Pelà**, born **Princess Olga Sergeyevna Kudasheva** (1926 – date not recorded), was the only child of Prince [Sergei Vladimirovich Kudashev](https://koudacheff.github.io/#Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/README-Sergei-Vladimirovich-Kudashev-1863-1933.md) and his second wife, [Olga Erikovna von Pistohlkors](https://koudacheff.github.io/#Wiki/Olga-Ericovna-von-Pistohlkors-1888-1963/README-Olga-Ericovna-von-Pistohlkors-1888-1963.md). Her parents were living in Florence when she was born. She married [Achille Pelà](https://koudacheff.github.io/#Wiki/Achille-Pela-1921-1986/README-Achille-Pela-1921-1986.md) in 1955. She was the mother of [Sergio Pelà](https://koudacheff.github.io/#Wiki/Sergio-Pela-1957/README-Sergio-Pela-1957.md).[1][2][3] She was a half-sister of my grandmother, [Maria (Myra) Sergeyevna Kudasheva](https://koudacheff.github.io/#Wiki/Maria-Sergeyevna-Kudasheva-1896-1990/README-Maria-Sergeyevna-Kudasheva-1896-1990.md), and so my father's half-aunt. She has died. The date isn't recorded here.
 
@@ -35,6 +37,22 @@ No portrait of her is held in this folder.
 ## Life
 
 She was born in 1926, four years after her parents married in Florence, and in the year her father won Italian recognition of his princely title.[2][3] Her father was 62 or 63, and her mother 37 or 38. Through her father she had two grown half-siblings, Myra, then married to the American diplomat Norman Armour, and Sergei. Through her mother she had a half-brother, Count Alexander von Kreutz.[2]
+
+![Olga Koudacheff and her daughter Olga at Biarritz, August 1927](https://koudacheff.github.io/Life-Events/1927-08-biarritz/01-biarritz.jpg)
+
+| `01-biarritz.jpg` | Olga von Pistohlkors, then Princess Koudacheff, with her daughter Olga, a year and a half old, at Biarritz, August 1927. Photographer not known. From family papers held by Sergio Pelà. | [Life Events record](https://koudacheff.github.io/#Life-Events/1927-08-biarritz/README-1927-08-biarritz.md) |
+
+![Olga Koudacheff on a bench, Florence, spring 1928](https://koudacheff.github.io/Life-Events/1928-spring-in-florence/01-album-1.jpg)
+
+| `01-album-1.jpg` | Olga, aged two, in an album captioned in Russian "Bébé Kudasheva, spring 1928, Florence". Photographer not known. From family papers held by Sergio Pelà. | [Life Events record](https://koudacheff.github.io/#Life-Events/1928-spring-in-florence/README-1928-spring-in-florence.md) |
+
+![Olga Koudacheff in the garden and with her father, Florence, spring 1928](https://koudacheff.github.io/Life-Events/1928-spring-in-florence/01-album-2.jpg)
+
+| `01-album-2.jpg` | Olga in the garden, and with her father, from the same album. Photographer not known. From family papers held by Sergio Pelà. | [Life Events record](https://koudacheff.github.io/#Life-Events/1928-spring-in-florence/README-1928-spring-in-florence.md) |
+
+![Prince Serge Koudacheff with his wife Olga and their daughter Olga, 1931](https://koudacheff.github.io/Life-Events/1931-family-portrait/01-family.jpg)
+
+| `01-family.jpg` | Prince Serge with his wife, Olga von Pistohlkors, and their daughter Olga, aged about five, 1931. Photographer not known. From family papers held by Sergio Pelà. | [Life Events record](https://koudacheff.github.io/#Life-Events/1931-family-portrait/README-1931-family-portrait.md) |
 
 Her father died in Florence in February 1933, when she was six or seven, and was buried in the Cimitero Evangelico agli Allori.[2] Her mother lived until 1963.[2]
 

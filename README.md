@@ -8,7 +8,11 @@ Family history of the Kudashev family — Князья Кудашевы — writ
 
 ## Who they were
 
-The Kudashevs were a princely family of Tatar origin. The line here goes back to Chepai-murza, who served the Tsar in the early 1600s. By the 1800s the family was settled around Kiev. After 1917 they scattered, to France, Italy and the United States.
+The Kudashevs were a princely family of Tatar origin. The line here goes back to Chepai-murza, who served the Tsar in the early 1600s. What the old genealogies say about the first generations is [translated here](https://koudacheff.github.io/#WordPress-Posts/Documents-Gallery/early-kudashevs-text.md). By the 1800s the family was settled around Kiev. After 1917 they scattered, to France, Italy and the United States.
+
+<img src="Life-Events/1903-02-24-winter-palace-costume-ball/01-portrait-standing.jpg" alt="Prince Sergei Vladimirovich Kudashev in 17th-century Russian costume, 1903" width="260">
+
+*Sergei Vladimirovich dressed for the [costume ball at the Winter Palace](https://koudacheff.github.io/#Life-Events/1903-02-24-winter-palace-costume-ball/README-1903-02-24-winter-palace-costume-ball.md), 1903. Photograph by Boissonnas & Eggler, St. Petersburg; family papers held by Sergio Pelà.*
 
 At the centre of this site is my great-grandfather, Prince [Sergei Vladimirovich Kudashev](Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/README-Sergei-Vladimirovich-Kudashev-1863-1933.md) (1863–1933). He was born in Kiev and served at court in St. Petersburg as a chamberlain and an official of the Appanages. He formed a [collection of paintings](documents/2023-03-27-calabuchov-emails/SWK-koudacheff-collection-1902.md), sold in Amsterdam in 1905, and lived at 57 Bolshaya Morskaya. After the Revolution he left Russia by way of Sweden, and from 1920 lived in Florence, where he died.
 
@@ -24,8 +28,11 @@ He married Countess [Vera von Nieroth](Wiki/Vera-Maximilianovna-Kudasheva-von-Ni
 
 The [lineage chart](documents/kudashev-lineage-chart.html) shows my grandmother's ancestors on one page, with portraits and dates.
 
+The [timeline](https://koudacheff.github.io/Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/chronology/timeline-viewer.html) sets Sergei Vladimirovich's life beside those of his family and the events in Russia around them. It is built on Erik van der Graaf's chronology.
+
 ## Where things are
 
+- [Life Events](https://koudacheff.github.io/#Life-Events/README-Life-Events.md) — 26 moments from 1863 to 1932, each with its photograph or document: a costume ball at the Winter Palace, a wedding in Florence, Sergei Vladimirovich's last will. Foreign-language documents have English translations, made by AI and not yet checked by a native reader.
 - [Wiki](Wiki/README.md) — one page per person: 165 Kudashevs, the families they married into, and their descendants.
 - [Documents](documents/README.md) — the [family overview](documents/README-Kudashev.md), Ferrand's chapter on the family, Tomazov's genealogy of the Counts Nirod with an English guide, and correspondence.
 - [GEDCOM files](GEDCOM-files/README.md) — the Kudashev tree from Ferrand, 134 people, as a file to import into Geni, Ancestry or MyHeritage.
@@ -35,7 +42,7 @@ The [lineage chart](documents/kudashev-lineage-chart.html) shows my grandmother'
 Elsewhere:
 
 - [Theo Armour's genealogy](https://theo-armour.github.io/genealogy) — the wider family: the Armour, Burrage and Shirk sides, and the master family tree.
-- [GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/) — browse the family tree interactively.
+- [GEDCOM Viewer](https://theo-armour.github.io/gedcom-viewer/viewers/family-tree-2d.html#wiki=Sergei-Vladimirovich-Kudashev-1863-1933) — browse the family tree interactively, starting at Sergei Vladimirovich.
 
 ## About the name
 

@@ -11,7 +11,7 @@
     ],
     "derived_from": "Koudacheff provisional chronology - version 1.pdf",
     "calendar_note": "Dates are copied as written in the source chronology. Russia used the Julian calendar until February 1918 (12 days behind the Gregorian in the 1800s, 13 in the 1900s); which calendar each Russian date uses has not been established.",
-    "source_note": "68 of the 77 events come from Erik van der Graaf's provisional chronology, version 1 (December 2026). Nine more, from 1922 to 1932, and the links to records and sources were added on 2026-12-25."
+    "source_note": "68 of the 79 events come from Erik van der Graaf's provisional chronology, version 1 (December 2026). Eleven more, from 1902, 1917, and 1922 to 1932, and the links to records and sources were added on 2026-12-25."
   },
   "title": {
     "text": {
@@ -457,6 +457,25 @@
       ]
     },
     {
+      "unique_id": "ssk-russkii-arkhiv-letter",
+      "start_date": {
+        "year": 1902
+      },
+      "text": {
+        "headline": "Letter to the journal Russkii Arkhiv",
+        "text": "Corrects a footnote about Countess Victoria Potocka and Count Octave de Choiseul-Gouffier, his great-grandparents."
+      },
+      "group": "Family",
+      "location": "Moscow (published)",
+      "sources": [
+        {
+          "text": "Russkii Arkhiv, 1902, nos. 11–12, p. 430",
+          "url": "https://archive.org/details/1865-no-1-6/1902%20%E2%84%96%2011-12/page/n129/mode/1up"
+        }
+      ],
+      "record": "https://koudacheff.github.io/#Life-Events/1902-letter-to-russkii-arkhiv/README-1902-letter-to-russkii-arkhiv.md"
+    },
+    {
       "unique_id": "ssk-costume-ball-1903",
       "start_date": {
         "year": 1903,
@@ -517,8 +536,12 @@
       "group": "Art & collecting",
       "location": "St. Petersburg",
       "sources": [
-        "St. Petersburg Exhibition of Art Historical Objects, 1904"
-      ]
+        {
+          "text": "St. Petersburg Exhibition of Art Historical Objects, 1904 (catalogue, pages 45–46)",
+          "url": "https://archive.org/details/istoricheskaiavy00isto/page/n50/mode/2up"
+        }
+      ],
+      "record": "https://koudacheff.github.io/#Life-Events/1904-historical-exhibition-of-art/README-1904-historical-exhibition-of-art.md"
     },
     {
       "unique_id": "ssk-florence-stay-1904",
@@ -559,7 +582,8 @@
           "url": "https://archive.org/details/gemaldealtermeis00rudo_0"
         },
         "RKD – The Hague"
-      ]
+      ],
+      "record": "https://koudacheff.github.io/#Life-Events/1905-02-14-sale-in-berlin/README-1905-02-14-sale-in-berlin.md"
     },
     {
       "unique_id": "ssk-auction-2-amsterdam",
@@ -580,7 +604,8 @@
           "url": "https://archive.org/details/tableauxanciensf00fred"
         },
         "RKD – The Hague"
-      ]
+      ],
+      "record": "https://koudacheff.github.io/#Life-Events/1905-06-27-sale-in-amsterdam/README-1905-06-27-sale-in-amsterdam.md"
     },
     {
       "unique_id": "ssk-auction-3-london",
@@ -596,9 +621,13 @@
       "group": "Art & collecting",
       "location": "London",
       "sources": [
-        "Auction catalogue 01.12.1906, Christie, Manson & Woods, London",
+        {
+          "text": "Auction catalogue 01.12.1906, Christie, Manson & Woods, London",
+          "url": "https://archive.org/details/b30490534"
+        },
         "RKD – The Hague"
-      ]
+      ],
+      "record": "https://koudacheff.github.io/#Life-Events/1906-12-01-sale-in-london/README-1906-12-01-sale-in-london.md"
     },
     {
       "unique_id": "ssk-mother-death",
@@ -656,9 +685,13 @@
       "group": "Art & collecting",
       "location": "Amsterdam",
       "sources": [
-        "Auction catalogue 27.04.1909, Frederik Muller, Amsterdam",
+        {
+          "text": "Auction catalogue 27.04.1909, Frederik Muller, Amsterdam",
+          "url": "https://archive.org/details/dedampier00fred"
+        },
         "RKD – The Hague"
-      ]
+      ],
+      "record": "https://koudacheff.github.io/#Life-Events/1909-04-27-sale-in-amsterdam/README-1909-04-27-sale-in-amsterdam.md"
     },
     {
       "unique_id": "ssk-ministry-internal-affairs",
@@ -734,8 +767,12 @@
       "group": "Business",
       "location": "St. Petersburg",
       "sources": [
-        "Illustrated London News, edition 19.07.1913"
-      ]
+        {
+          "text": "Illustrated London News, edition 19.07.1913",
+          "url": "https://archive.org/details/illustrated-london-news-1910-1919/1910-1919/1913/Illustrated%20London%20News%20%233874v143%20%281913-07-19%29%20%28BNA%29/page/n62/mode/1up"
+        }
+      ],
+      "record": "https://koudacheff.github.io/#Life-Events/1913-07-19-illustrated-london-news/README-1913-07-19-illustrated-london-news.md"
     },
     {
       "unique_id": "ssk-commerce-industry-bank-director",
@@ -749,9 +786,13 @@
       "group": "Business",
       "location": "St. Petersburg",
       "sources": [
-        "Illustrated London News, edition 19.07.1913",
+        {
+          "text": "Illustrated London News, edition 19.07.1913 (names him in the bank's Council, not on its Board of Directors)",
+          "url": "https://archive.org/details/illustrated-london-news-1910-1919/1910-1919/1913/Illustrated%20London%20News%20%233874v143%20%281913-07-19%29%20%28BNA%29/page/n62/mode/1up"
+        },
         "Modern Times (Novoe vremia), 17.05.1917"
-      ]
+      ],
+      "record": "https://koudacheff.github.io/#Life-Events/1913-07-19-illustrated-london-news/README-1913-07-19-illustrated-london-news.md"
     },
     {
       "unique_id": "ssk-father-in-law-death",
@@ -847,7 +888,11 @@
       "group": "Business",
       "location": "St. Petersburg",
       "sources": [
-        "Directory of the city of St. Petersburg, 1916"
+        "Directory of the city of St. Petersburg, 1916",
+        {
+          "text": "All Petrograd for 1917 (printed 1916), p. 362",
+          "url": "https://archive.org/details/vespetrogradadresnajaispravochnajaknig56/page/n1288/mode/1up"
+        }
       ]
     },
     {
@@ -892,7 +937,11 @@
       "group": "Business",
       "location": "Kiev",
       "sources": [
-        "Directory of the city of St. Petersburg, 1916"
+        "Directory of the city of St. Petersburg, 1916",
+        {
+          "text": "All Petrograd for 1917 (printed 1916), p. 1413",
+          "url": "https://archive.org/details/vespetrogradadresnajaispravochnajaknig56/page/n738/mode/1up"
+        }
       ]
     },
     {
@@ -907,7 +956,11 @@
       "group": "Business",
       "location": "St. Petersburg",
       "sources": [
-        "Directory of the city of St. Petersburg, 1916"
+        "Directory of the city of St. Petersburg, 1916",
+        {
+          "text": "All Petrograd for 1917 (printed 1916), p. 1427",
+          "url": "https://archive.org/details/vespetrogradadresnajaispravochnajaknig56/page/n752/mode/1up"
+        }
       ]
     },
     {
@@ -924,6 +977,26 @@
       "sources": [
         "Directory of the city of St. Petersburg, 1916"
       ]
+    },
+    {
+      "unique_id": "ssk-petrograd-directory-1917",
+      "start_date": {
+        "year": 1917
+      },
+      "display_date": "1917 (printed 1916)",
+      "text": {
+        "headline": "Listed at Bolshaya Morskaya 57 with his wife and daughter",
+        "text": "City directory for 1917, printed in 1916."
+      },
+      "group": "Exile & residences",
+      "location": "Petrograd",
+      "sources": [
+        {
+          "text": "All Petrograd for 1917, p. 362",
+          "url": "https://archive.org/details/vespetrogradadresnajaispravochnajaknig56/page/n1288/mode/1up"
+        }
+      ],
+      "record": "https://koudacheff.github.io/#Life-Events/1917-all-petrograd-directory/README-1917-all-petrograd-directory.md"
     },
     {
       "unique_id": "ssk-flight-from-russia",
