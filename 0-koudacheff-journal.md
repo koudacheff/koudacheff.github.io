@@ -2,6 +2,7 @@
 
 ## Agenda
 
+* 2026-12-25 Add a link to the Koudacheff Google Group. 
 * 2026-12-25 Continue the development of the Koudacheff collection and its provenance. Create a page for each painting, its artists, its outcomes, and whatever.
 * 2026-12-25 Investigate the connections between all the cousins and uncles and the issues with Rasputin.
 * 2026-12-25 Continue investigation into properties and images of residences and properties.
@@ -32,6 +33,7 @@ Newest first. Each one is a tagged snapshot of this repository on GitHub.
 * **Home page** — the Read Me now has a portrait of Sergei Vladimirovich and links to Life Events, the timeline and the translation of the oldest genealogies
 * **References you can click** — a number such as [10] in the text now jumps to that item in the page's References, and ↩ goes back
 * **Maria del Pilar Robert** — her page now says that I assume she has died. No date or record has been found
+* **Maria del Pilar Robert's folder renamed** — it is now [Maria-del-Pilar-Robert-1919-unknown](https://koudacheff.github.io/#Wiki/Maria-del-Pilar-Robert-1919-unknown/README-Maria-del-Pilar-Robert-1919-unknown.md), because a name ending in the birth year alone means living. The links on her parents' pages, the Wiki index, the genealogy repo and the GEDCOM Viewer follow
 
 ## 2026-12-24
 

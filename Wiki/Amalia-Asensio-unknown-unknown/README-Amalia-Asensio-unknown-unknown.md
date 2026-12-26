@@ -9,12 +9,12 @@
 | **Amalia Asensio** | |
 | :--- | :--- |
 | **Spouse** | [Fernando Robert](https://koudacheff.github.io/#Wiki/Fernando-Robert-unknown-unknown/README-Fernando-Robert-unknown-unknown.md) |
-| **Children** | [Maria del Pilar Robert](https://koudacheff.github.io/#Wiki/Maria-del-Pilar-Robert-1919/README-Maria-del-Pilar-Robert-1919.md) (born 1919) |
+| **Children** | [Maria del Pilar Robert](https://koudacheff.github.io/#Wiki/Maria-del-Pilar-Robert-1919-unknown/README-Maria-del-Pilar-Robert-1919-unknown.md) (born 1919) |
 
 ## Genealogy
 
 * Marriage: [Fernando Robert](https://koudacheff.github.io/#Wiki/Fernando-Robert-unknown-unknown/README-Fernando-Robert-unknown-unknown.md)
-* Children with [Fernando Robert](https://koudacheff.github.io/#Wiki/Fernando-Robert-unknown-unknown/README-Fernando-Robert-unknown-unknown.md): [Maria del Pilar Robert](https://koudacheff.github.io/#Wiki/Maria-del-Pilar-Robert-1919/README-Maria-del-Pilar-Robert-1919.md)
+* Children with [Fernando Robert](https://koudacheff.github.io/#Wiki/Fernando-Robert-unknown-unknown/README-Fernando-Robert-unknown-unknown.md): [Maria del Pilar Robert](https://koudacheff.github.io/#Wiki/Maria-del-Pilar-Robert-1919-unknown/README-Maria-del-Pilar-Robert-1919-unknown.md)
 
 ## Names and Spellings
 
