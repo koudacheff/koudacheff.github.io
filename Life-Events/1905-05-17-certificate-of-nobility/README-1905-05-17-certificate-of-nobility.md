@@ -21,7 +21,7 @@ The St. Petersburg Assembly of the Nobility certified that Olga, daughter of Col
 - Made: 1905-05-17
 - Link: none; not published elsewhere as far as is known
 - Rights: official document
-- Files: 01-certificate.jpg, in this folder
+- Files: 01-certificate.jpg, [01-text.md](https://koudacheff.github.io/#Life-Events/1905-05-17-certificate-of-nobility/01-text.md) (transcription and translation), in this folder
 
 ![Certificate of nobility for Olga von Pistohlkors, 1905](https://koudacheff.github.io/Life-Events/1905-05-17-certificate-of-nobility/01-certificate.jpg)
 

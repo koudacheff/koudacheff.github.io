@@ -20,7 +20,7 @@ The Kudashevs were a princely family of Tatar origin.
 * [Nikolay Danilovich Kudashev](../Wiki/Nikolay-Danilovich-Kudashev-1784-1813/README-Nikolay-Danilovich-Kudashev-1784-1813.md) (1784–1813) ~ my 4x-great-uncle. A major general in the Napoleonic Wars, married to a daughter of Field Marshal Kutuzov. He died of wounds received at the Battle of Leipzig
 * [Sergei Danilovich Kudashev](../Wiki/Sergei-Danilovich-Kudashev-1795-1862/README-Sergei-Danilovich-Kudashev-1795-1862.md) (1795–1862) ~ my 3x-great-grandfather. Married Mathilde de Choiseul-Gouffier
 * [Vladimir Sergeyevich Kudashev](../Wiki/Vladimir-Sergeyevich-Kudashev-1833-1871/README-Vladimir-Sergeyevich-Kudashev-1833-1871.md) (1833–1871) ~ my 2x-great-grandfather. Married Olga Nikolaevna Horvath
-* [Sergei Vladimirovich Kudashev](../Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/README-Sergei-Vladimirovich-Kudashev-1863-1933.md) (1863–1933) ~ my great-grandfather. Born in Kiev, died in Florence. His [painting collection](https://koudacheff.github.io/#Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/Koudacheff-Collection/koudacheff-collection.md) has its own folder
+* [Sergei Vladimirovich Kudashev](../Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/README-Sergei-Vladimirovich-Kudashev-1863-1933.md) (1863–1933) ~ my great-grandfather. Born in Kiev, died in Florence. His [painting collection](https://koudacheff.github.io/#documents/2023-03-27-calabuchov-emails/SWK-koudacheff-collection-1902.md) has its own page
 
 Two first cousins of my great-grandfather Sergei, both grandsons of Sergei Danilovich, also have pages:
 

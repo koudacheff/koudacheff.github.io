@@ -68,7 +68,7 @@ Extracted on 2026-11-21 from `0-Sergei-Vladimirovich-Kudashev-1863-1933.md`, `0-
   * **Cornelis van Poelenburgh**, *The Musical Contest between Apollo and Marsyas* (title absent from README).
   * **Jan van Goyen**, *A Sandy Road with Thatched Cottage* — held at the **Yale University Art Gallery** (provenance/institution absent from README).
   * **Jan Vermeer van Haarlem I** — subject of dedicated provenance research PDFs (`v3`, `v4`, `v5`, and January 2026 summary) and landscape image listed in `0-contents.md` (artist not mentioned in README).
-* **Standalone Painting Catalogue — [Koudacheff-Collection/koudacheff-collection.md](Koudacheff-Collection/koudacheff-collection.md):**
+* **Standalone Painting Catalogue — `Koudacheff-Collection/koudacheff-collection.md` (kept privately):**
   * An 89 KB standalone catalogue documenting **~92 numbered collection entries** plus **5 works "under investigation"** (from Villa Granduchessa photographs), spanning dozens of 15th–19th-century artists beyond the five named in the README (including Willem van Aelst, Jacob Cornelisz. van Oostsanen, Peter Angelis, Hendrick van Balen, Jan Brueghel, Bartholomeus van Bassen, Abraham Begeyn, Bernardo Bellotto, Gerard ter Borch, Vladimir Lukich Borovikovski, François Boucher, and anonymous/school works), complete with supports, dimensions, attributions, provenance chains, and authority links (Wikipedia, RKDartists IDs, Wikidata, Getty ULAN, Wikimedia Commons).
   * **Sales & holdings beyond the 27 June 1905 Amsterdam auction:** documents a **Berlin (Lepke) sale on 14 February 1905**; an **auction of Princess Vera Koudacheff in London on 1 December 1906** (catalogue 3, e.g., Borovikovski *Portrait of Czar Paul* lot 137, Boucher *Pastoral and amorous scene in the woods* lot 138, Dutch school *Portrait of a gentleman* lot 143, French school *Portrait of a lady* lot 144, anonymous *Portrait of an officer* lot 136); a **27 April 1909 Amsterdam auction** (catalogue 4, e.g., anonymous primitive master *Triptych* lot 66); the **24 July 1924 sale of Bernardo Bellotto's *View of St. Peter Church, Rome*** (canvas, 72 × 110 cm, entry 7) to Galerie Kleinberger (transaction C-0967); a **c. 1930 Rome holding of Princess Koudacheff**; and later auction appearances including Gerard ter Borch's *The young abbot* / portrait of a young gentleman (entry 8) at [Christie's New York, 2 June 2026, lot 22 (lot 6587496)](https://www.christies.com/en/lot/lot-6587496).
   * **Exact correspondence dates:** cites letters from Prince Koudacheff to **Wilhelm von Bode** dated **19 October 1904**, **26 January 1905**, and **30 January 1905**, and letters to **Cornelis Hofstede de Groot** dated **6 October 1904** ("date as printed in supplement") and **13 October 1904**.
@@ -94,7 +94,7 @@ Extracted on 2026-11-21 from `0-Sergei-Vladimirovich-Kudashev-1863-1933.md`, `0-
 
 ## Discrepancies vs. README
 
-* **Death date:** `0-Sergei-Vladimirovich-Kudashev-1863-1933.md` gives `Feb 28 1933` (README gives `27/28 February 1933`).
+* **Death date:** `0-Sergei-Vladimirovich-Kudashev-1863-1933.md` gives `Feb 28 1933` (README gives `27 February 1933`).
 * **Children listed:** The Genealogy section of `0-Sergei-Vladimirovich-Kudashev-1863-1933.md` lists only two children (Maria Sergeyevna and Sergei Sergeyevich), omitting Olga Sergeyevna (b. 1926).
 * **Daughter Maria's birth year:** `0-Sergei-Vladimirovich-Kudashev-1863-1933.md` gives `1895–1990` in the narrative (while linking to `Maria-Sergeyevna-Kudasheva-1896-1990`); README uses `1896–1990` and notes the discrepancy.
 * **Cousin Nikolai Alexandrovich Kudashev's death year:** `0-Sergei-Vladimirovich-Kudashev-1863-1933.md` gives `1868 1921` (vs. README's `1868–1925`).
@@ -155,19 +155,16 @@ Extracted on 2026-11-21 from `0-Sergei-Vladimirovich-Kudashev-1863-1933.md`, `0-
   * [Vera Maximilianovna von Nieroth](../Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920/README-Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920.md)
   * [Maria Sergeyevna Kudasheva](../Maria-Sergeyevna-Kudasheva-1896-1990/README-Maria-Sergeyevna-Kudasheva-1896-1990.md)
   * [Sergei Sergeyevich Kudashev](../Sergei-Sergeyevich-Kudashev-1901-1991/README-Sergei-Sergeyevich-Kudashev-1901-1991.md)
-* Painting collection folder & standalone catalogue:
-  * [Koudacheff-Collection/](Koudacheff-Collection/)
-  * [Koudacheff-Collection/koudacheff-collection.md](Koudacheff-Collection/koudacheff-collection.md)
 * Local research notes, drafts & Word documents:
   * `2026-07-08-Erik-many-changes.md`
   * `2026-11-14-Sergei-Vladimirovich-Kudashev-1863-1933-biography.md`
-  * [Sergei Koudacheff - references in primarily Russian newspapers 1878-1917.docx](Sergei%20Koudacheff%20-%20references%20in%20primarily%20Russian%20newspapers%201878-1917.docx)
+  * [Sergei Koudacheff - references in primarily Russian newspapers 1878-1917.docx](chronology/Sergei%20Koudacheff%20-%20references%20in%20primarily%20Russian%20newspapers%201878-1917.docx)
 
 ## Research Notes, Drafts & Correspondence
 
 ### Verbatim Newspaper & Directory Extracts (from `0-Sergei-Vladimirovich-Kudashev-1863-1933.md`)
 
-From the MS Word document ["Sergei Koudacheff - references in primarily Russian newspapers 1878-1917"](Sergei%20Koudacheff%20-%20references%20in%20primarily%20Russian%20newspapers%201878-1917.docx):
+From the MS Word document ["Sergei Koudacheff - references in primarily Russian newspapers 1878-1917"](chronology/Sergei%20Koudacheff%20-%20references%20in%20primarily%20Russian%20newspapers%201878-1917.docx):
 
 > **Den', 1912.10.06, p. 6**
 > Top of Page 5

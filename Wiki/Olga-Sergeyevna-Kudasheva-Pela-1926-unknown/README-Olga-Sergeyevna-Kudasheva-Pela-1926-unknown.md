@@ -21,7 +21,7 @@ No portrait of her is held in this folder.
 * Birth: 1926 (Geni); the place isn't recorded, but her parents were living in Florence
 * Death: not recorded
 * Parents: [Prince Sergei Vladimirovich Kudashev](https://koudacheff.github.io/#Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/README-Sergei-Vladimirovich-Kudashev-1863-1933.md) and [Olga Erikovna von Pistohlkors](https://koudacheff.github.io/#Wiki/Olga-Ericovna-von-Pistohlkors-1888-1963/README-Olga-Ericovna-von-Pistohlkors-1888-1963.md)
-* Marriage: 1955, to [Achille Pelà](https://koudacheff.github.io/#Wiki/Achille-Pela-1921-1986/README-Achille-Pela-1921-1986.md) ~ Geni gives the place as the United States
+* Marriage: to [Achille Pelà](https://koudacheff.github.io/#Wiki/Achille-Pela-1921-1986/README-Achille-Pela-1921-1986.md) ~ 19 February 1955, in Rome ([Ferrand](https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7), [Ikonnikov](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0019.jpg)); Geni gives the place as the United States
 * Children: Alexandra, born 27 February 1956; Sergio, born 14 January 1957; Olga, born 24 December 1964 (Geni)
 
 ## Names and Spellings
@@ -30,6 +30,7 @@ No portrait of her is held in this folder.
 * Olga Koudacheff, Olga Koudachev ~ the French spelling the family used, and Geni
 * Olga Pelà, Olga Pela ~ her married name
 * "Olga Pelà (Kudashev)" ~ my notes
+* Biba ~ her nickname
 
 ## Life
 
@@ -37,7 +38,7 @@ She was born in 1926, four years after her parents married in Florence, and in t
 
 Her father died in Florence in February 1933, when she was six or seven, and was buried in the Cimitero Evangelico agli Allori.[2] Her mother lived until 1963.[2]
 
-Geni has a note that she was "the secretary of the American Consul in Rome".[1] In 1955 she married Achille Pelà. Geni places the marriage in the United States.[1] They had three children: Alexandra in 1956, Sergio in 1957 and Olga in 1964.[1]
+Geni has a note that she was "the secretary of the American Consul in Rome".[1] On 19 February 1955 she married Achille Pelà in Rome ([Ferrand](https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7), [Ikonnikov](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0019.jpg)). Geni places the marriage in the United States.[1] They had three children: Alexandra in 1956, Sergio in 1957 and Olga in 1964.[1]
 
 An AI search summary in my notes says that she, like Achille and Rosanna Pelà, worked as a translator for the publisher Istituto Geografico De Agostini. No source has been seen for this.[4]
 
@@ -48,7 +49,6 @@ Her son Sergio holds family papers and photographs that came down from her fathe
 * **Her death.** When and where. A question for Sergio.
 * **Where she was born.** Presumably Florence, but not recorded.
 * **Her work.** The American consulate in Rome (Geni) and translating for De Agostini (an unchecked AI summary). Both need confirming.
-* **The marriage in the United States.** Geni says so. Where, and why?
 * **Her title.** She was born the year her father's princely title was recognised in Italy. Did the recognition extend to her?
 
 ## Life Events
@@ -60,6 +60,9 @@ Her son Sergio holds family papers and photographs that came down from her fathe
 * 1931-12-09 ~ [First will of Prince Serge Koudacheff](https://koudacheff.github.io/#Life-Events/1931-12-09-first-will/README-1931-12-09-first-will.md)
 * 1932-08 ~ [Olga Koudacheff at Vallombrosa](https://koudacheff.github.io/#Life-Events/1932-08-vallombrosa/README-1932-08-vallombrosa.md)
 * 1932-10-15 ~ [Last will of Prince Serge Koudacheff](https://koudacheff.github.io/#Life-Events/1932-10-15-last-will/README-1932-10-15-last-will.md)
+* 1933-02-27 ~ her father dies in Florence ~ [Ferrand](https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7), [Ikonnikov](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0016.jpg)
+* 1955-02-19 ~ marries Achille Pelà in Rome ~ [Ferrand](https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7), [Ikonnikov](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0019.jpg)
+* 1963-08-18 ~ her mother dies in Rome ~ [Ferrand](https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7)
 
 ## References
 

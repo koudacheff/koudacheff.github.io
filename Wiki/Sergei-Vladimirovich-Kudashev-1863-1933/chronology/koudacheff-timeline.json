@@ -10,12 +10,13 @@
       "Serge Koudacheff"
     ],
     "derived_from": "Koudacheff provisional chronology - version 1.pdf",
-    "calendar_note": "Dates are copied as written in the source chronology. Russia used the Julian calendar until February 1918 (12 days behind the Gregorian in the 1800s, 13 in the 1900s); which calendar each Russian date uses has not been established."
+    "calendar_note": "Dates are copied as written in the source chronology. Russia used the Julian calendar until February 1918 (12 days behind the Gregorian in the 1800s, 13 in the 1900s); which calendar each Russian date uses has not been established.",
+    "source_note": "68 of the 73 events come from Erik van der Graaf's provisional chronology, version 1 (December 2026). Five more, from 1922 to 1931, and the links to records and sources were added on 2026-12-25."
   },
   "title": {
     "text": {
       "headline": "Prince Serge Wladimirowitch Koudacheff",
-      "text": "1863–1933. Provisional chronology, version 1."
+      "text": "1863–1933. From the provisional chronology, version 1, by Erik van der Graaf."
     }
   },
   "events": [
@@ -34,7 +35,15 @@
       "location": "Kiev",
       "sources": [
         "Theo Armour genealogy repository",
-        "Geni"
+        "Geni",
+        {
+          "text": "Ferrand, Koudachev genealogy",
+          "url": "https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7"
+        },
+        {
+          "text": "Ikonnikov, La Noblesse de Russie, page h 129",
+          "url": "https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0016.jpg"
+        }
       ]
     },
     {
@@ -52,7 +61,15 @@
       "location": "Kiev",
       "sources": [
         "Theo Armour genealogy repository",
-        "Geni"
+        "Geni",
+        {
+          "text": "Ferrand, Koudachev genealogy",
+          "url": "https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7"
+        },
+        {
+          "text": "Ikonnikov, La Noblesse de Russie, page h 126",
+          "url": "https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0013.jpg"
+        }
       ]
     },
     {
@@ -235,7 +252,11 @@
       "location": "St. Petersburg",
       "sources": [
         "Theo Armour genealogy repository",
-        "Geni"
+        "Geni",
+        {
+          "text": "Ferrand, Koudachev genealogy",
+          "url": "https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7"
+        }
       ]
     },
     {
@@ -254,7 +275,10 @@
       "group": "Art & collecting",
       "location": "St. Petersburg",
       "sources": [
-        "Introduction of the collection catalogue “Vingt-cinq tableaux de la collection du prince Serge Wladimirowitch Koudacheff à St. Petersbourg”",
+        {
+          "text": "Introduction of the collection catalogue “Vingt-cinq tableaux de la collection du prince Serge Wladimirowitch Koudacheff à St. Petersbourg”",
+          "url": "https://archive.org/details/vingtcinqtableau00unse"
+        },
         "Bibliothèque Nationale de France"
       ]
     },
@@ -273,7 +297,15 @@
       "location": "St. Petersburg",
       "sources": [
         "Theo Armour genealogy repository",
-        "Geni"
+        "Geni",
+        {
+          "text": "Ferrand, Koudachev genealogy (gives 1895)",
+          "url": "https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7"
+        },
+        {
+          "text": "Ikonnikov, La Noblesse de Russie, page h 132 (gives 1895)",
+          "url": "https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0019.jpg"
+        }
       ]
     },
     {
@@ -355,7 +387,15 @@
       "location": "St. Petersburg",
       "sources": [
         "Theo Armour genealogy repository",
-        "Geni"
+        "Geni",
+        {
+          "text": "Ferrand, Koudachev genealogy (gives 2 October)",
+          "url": "https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7"
+        },
+        {
+          "text": "Ikonnikov, La Noblesse de Russie, page h 132 (gives 20 October)",
+          "url": "https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0019.jpg"
+        }
       ]
     },
     {
@@ -373,7 +413,11 @@
       "group": "Art & collecting",
       "location": "St. Petersburg",
       "sources": [
-        "Bibliothèque Nationale de France"
+        "Bibliothèque Nationale de France",
+        {
+          "text": "The catalogue, at the Internet Archive",
+          "url": "https://archive.org/details/vingtcinqtableau00unse"
+        }
       ]
     },
     {
@@ -433,8 +477,13 @@
       "location": "St. Petersburg",
       "sources": [
         "Theo Armour genealogy repository",
-        "Album of the Costume Ball at the Winter Palace in February 1903, St. Petersburg; Expedition for the Preparation of State Papers, 1904"
-      ]
+        "Album of the Costume Ball at the Winter Palace in February 1903, St. Petersburg; Expedition for the Preparation of State Papers, 1904",
+        {
+          "text": "Portrait of Serge from the ball, Wikimedia Commons",
+          "url": "https://commons.wikimedia.org/wiki/File:1903_ball_-_Serg.Vl._Kudashev.jpeg"
+        }
+      ],
+      "record": "https://koudacheff.github.io/#Life-Events/1903-02-24-winter-palace-costume-ball/README-1903-02-24-winter-palace-costume-ball.md"
     },
     {
       "unique_id": "ssk-villa-granduchessa-purchase",
@@ -449,7 +498,11 @@
       "group": "Exile & residences",
       "location": "Florence",
       "sources": [
-        "Survey report of the history and previous ownership of the Villa Granduchessa, Regional Directorate for Cultural Heritage and Landscape of Tuscany, 11.10.2006"
+        "Survey report of the history and previous ownership of the Villa Granduchessa, Regional Directorate for Cultural Heritage and Landscape of Tuscany, 11.10.2006",
+        {
+          "text": "Ikonnikov, La Noblesse de Russie, page h 129 (no date)",
+          "url": "https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0016.jpg"
+        }
       ]
     },
     {
@@ -480,7 +533,11 @@
       "location": "Florence",
       "sources": [
         "Letter 19.10.1904 by Prince Koudacheff to art historian Wilhelm von Bode",
-        "Archive Staatliche Museen zu Berlin"
+        "Archive Staatliche Museen zu Berlin",
+        {
+          "text": "Research notes on the letters to Bode",
+          "url": "https://koudacheff.github.io/#Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/additional-notes-not-in-README.md"
+        }
       ]
     },
     {
@@ -497,7 +554,10 @@
       "group": "Art & collecting",
       "location": "Berlin",
       "sources": [
-        "Auction catalogue, Rudolph Lepke, Berlin",
+        {
+          "text": "Auction catalogue, Rudolph Lepke, Berlin",
+          "url": "https://archive.org/details/gemaldealtermeis00rudo_0"
+        },
         "RKD – The Hague"
       ]
     },
@@ -515,7 +575,10 @@
       "group": "Art & collecting",
       "location": "Amsterdam",
       "sources": [
-        "Auction catalogue 27.06.1905, Frederik Muller, Amsterdam",
+        {
+          "text": "Auction catalogue 27.06.1905, Frederik Muller, Amsterdam",
+          "url": "https://archive.org/details/tableauxanciensf00fred"
+        },
         "RKD – The Hague"
       ]
     },
@@ -552,7 +615,15 @@
       "location": "Yalta",
       "sources": [
         "Theo Armour genealogy repository",
-        "Geni"
+        "Geni",
+        {
+          "text": "Ferrand, Koudachev genealogy",
+          "url": "https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7"
+        },
+        {
+          "text": "Ikonnikov, La Noblesse de Russie, page h 126",
+          "url": "https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0013.jpg"
+        }
       ]
     },
     {
@@ -697,7 +768,11 @@
       "location": "Tsarskoye Selo",
       "sources": [
         "Theo Armour genealogy repository",
-        "Geni"
+        "Geni",
+        {
+          "text": "Tomazov, Графы Нироды",
+          "url": "https://koudacheff.github.io/documents/tomazov-grafy-nirody-nieroth.pdf#page=4"
+        }
       ]
     },
     {
@@ -869,8 +944,14 @@
       "location": "Finland – Sweden",
       "sources": [
         "Theo Armour genealogy repository",
-        "Restless Blood – Frans Blom, Explorer and Maya Archaeologist, 2002/2017",
-        "Norman Armour Files 1913–1983 – Correspondence 1917–1918 (Princeton University)"
+        {
+          "text": "Restless Blood – Frans Blom, Explorer and Maya Archaeologist, 2002/2017",
+          "url": "https://www.mesoweb.org/publications/Blom/RestlessBlood.lores.pdf"
+        },
+        {
+          "text": "Norman Armour Files 1913–1983 – Correspondence 1917–1918 (Princeton University)",
+          "url": "https://findingaids.princeton.edu/catalog/MC028"
+        }
       ]
     },
     {
@@ -889,7 +970,11 @@
       "sources": [
         "Correspondence provincial Swedish authorities, 06.09.1918",
         "Correspondence local chief of police Saltsjöbaden, 18.10.1918",
-        "Swedish National Archives"
+        "Swedish National Archives",
+        {
+          "text": "Restless Blood – Frans Blom, chapter 1",
+          "url": "https://www.mesoweb.org/publications/Blom/RestlessBlood.lores.pdf"
+        }
       ]
     },
     {
@@ -913,7 +998,11 @@
       "sources": [
         "Correspondence provincial Swedish authorities, 06.09.1918",
         "Correspondence local chief of police Saltsjöbaden, 18.10.1918",
-        "Swedish National Archives"
+        "Swedish National Archives",
+        {
+          "text": "Restless Blood – Frans Blom, chapter 1",
+          "url": "https://www.mesoweb.org/publications/Blom/RestlessBlood.lores.pdf"
+        }
       ]
     },
     {
@@ -968,8 +1057,12 @@
       "location": "Stockholm",
       "sources": [
         "Theo Armour genealogy repository",
-        "New York Times, 02.11.1918"
-      ]
+        {
+          "text": "New York Times, 02.11.1918",
+          "url": "https://koudacheff.github.io/#Life-Events/1918-11-02-engagement-announced/01-article.md"
+        }
+      ],
+      "record": "https://koudacheff.github.io/#Life-Events/1918-11-02-engagement-announced/README-1918-11-02-engagement-announced.md"
     },
     {
       "unique_id": "ssk-myra-marriage",
@@ -987,7 +1080,11 @@
       "sources": [
         "Theo Armour genealogy repository",
         "New York Times, 03.02.1919",
-        "The Washington Herald, February 1919"
+        "The Washington Herald, February 1919",
+        {
+          "text": "Ferrand, Koudachev genealogy",
+          "url": "https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7"
+        }
       ]
     },
     {
@@ -1036,7 +1133,15 @@
       "location": "Paris",
       "sources": [
         "Theo Armour genealogy repository",
-        "Geni"
+        "Geni",
+        {
+          "text": "Ferrand, Koudachev genealogy",
+          "url": "https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7"
+        },
+        {
+          "text": "Ikonnikov, La Noblesse de Russie, page h 129",
+          "url": "https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0016.jpg"
+        }
       ]
     },
     {
@@ -1055,8 +1160,54 @@
       "sources": [
         "Theo Armour genealogy repository",
         "Geni",
-        "My Heritage"
+        "My Heritage",
+        {
+          "text": "Ferrand, Koudachev genealogy",
+          "url": "https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7"
+        }
       ]
+    },
+    {
+      "unique_id": "ssk-group-photograph-1922",
+      "start_date": {
+        "year": 1922
+      },
+      "text": {
+        "headline": "Group photograph in Florence",
+        "text": ""
+      },
+      "group": "Family",
+      "location": "Florence",
+      "sources": [
+        "archive Sergio Pelà"
+      ],
+      "record": "https://koudacheff.github.io/#Life-Events/1922-group-photograph-in-florence/README-1922-group-photograph-in-florence.md"
+    },
+    {
+      "unique_id": "ssk-church-wedding-olga",
+      "start_date": {
+        "year": 1922,
+        "month": 4,
+        "day": 23
+      },
+      "text": {
+        "headline": "Church wedding to Olga von Pistohlkors",
+        "text": "10 April 1922 in the Old Style calendar. The civil marriage followed on 22 May."
+      },
+      "group": "Family",
+      "location": "Florence",
+      "sources": [
+        {
+          "text": "Ferrand, Koudachev genealogy",
+          "url": "https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7"
+        },
+        {
+          "text": "Ikonnikov, La Noblesse de Russie, page h 129",
+          "url": "https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0016.jpg"
+        },
+        "archive Sergio Pelà"
+      ],
+      "record": "https://koudacheff.github.io/#Life-Events/1922-04-23-wedding-in-florence/README-1922-04-23-wedding-in-florence.md"
     },
     {
       "unique_id": "ssk-marriage-olga",
@@ -1072,9 +1223,29 @@
       "group": "Family",
       "location": "Florence",
       "sources": [
-        "Marriage certificate 22.05.1922",
+        {
+          "text": "Marriage certificate 22.05.1922",
+          "url": "https://koudacheff.github.io/#Life-Events/1922-05-22-civil-marriage/01-text.md"
+        },
         "archive Sergio Pelà"
-      ]
+      ],
+      "record": "https://koudacheff.github.io/#Life-Events/1922-05-22-civil-marriage/README-1922-05-22-civil-marriage.md"
+    },
+    {
+      "unique_id": "ssk-album-1923",
+      "start_date": {
+        "year": 1923
+      },
+      "text": {
+        "headline": "Photograph album from the Villa Granduchessa",
+        "text": ""
+      },
+      "group": "Family",
+      "location": "Florence",
+      "sources": [
+        "archive Sergio Pelà"
+      ],
+      "record": "https://koudacheff.github.io/#Life-Events/1923-villa-granduchessa-album/README-1923-villa-granduchessa-album.md"
     },
     {
       "unique_id": "ssk-daughter-olga-birth",
@@ -1090,9 +1261,13 @@
       "group": "Family",
       "location": "Paris",
       "sources": [
-        "Birth certificate 04.02.1926",
+        {
+          "text": "Birth certificate 04.02.1926",
+          "url": "https://koudacheff.github.io/#Life-Events/1926-02-04-birth-of-olga/01-text.md"
+        },
         "archive Sergio Pelà"
-      ]
+      ],
+      "record": "https://koudacheff.github.io/#Life-Events/1926-02-04-birth-of-olga/README-1926-02-04-birth-of-olga.md"
     },
     {
       "unique_id": "ssk-title-recognition",
@@ -1108,10 +1283,33 @@
       "group": "Civil service & court",
       "location": "Rome",
       "sources": [
-        "Letter by Count Viñaza (Spanish ambassador in Italy) to Prince Koudacheff",
-        "Royal certificate",
+        {
+          "text": "Letter by Count Viñaza (Spanish ambassador in Italy) to Prince Koudacheff",
+          "url": "https://koudacheff.github.io/#Life-Events/1926-09-03-italian-recognition-of-title/02-text.md"
+        },
+        {
+          "text": "Royal certificate",
+          "url": "https://koudacheff.github.io/#Life-Events/1926-09-03-italian-recognition-of-title/01-text.md"
+        },
         "archive Sergio Pelà"
-      ]
+      ],
+      "record": "https://koudacheff.github.io/#Life-Events/1926-09-03-italian-recognition-of-title/README-1926-09-03-italian-recognition-of-title.md"
+    },
+    {
+      "unique_id": "ssk-spring-1928",
+      "start_date": {
+        "year": 1928
+      },
+      "text": {
+        "headline": "Spring in Florence, with his family",
+        "text": ""
+      },
+      "group": "Family",
+      "location": "Florence",
+      "sources": [
+        "archive Sergio Pelà"
+      ],
+      "record": "https://koudacheff.github.io/#Life-Events/1928-spring-in-florence/README-1928-spring-in-florence.md"
     },
     {
       "unique_id": "ssk-mother-in-law-paley-death",
@@ -1128,8 +1326,28 @@
       "location": "Paris",
       "sources": [
         "Theo Armour genealogy repository",
-        "Geni"
+        "Geni",
+        {
+          "text": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Princess_Olga_Paley"
+        }
       ]
+    },
+    {
+      "unique_id": "ssk-family-portrait-1931",
+      "start_date": {
+        "year": 1931
+      },
+      "text": {
+        "headline": "Portrait with his wife and daughter",
+        "text": ""
+      },
+      "group": "Family",
+      "location": "not recorded",
+      "sources": [
+        "archive Sergio Pelà"
+      ],
+      "record": "https://koudacheff.github.io/#Life-Events/1931-family-portrait/README-1931-family-portrait.md"
     },
     {
       "unique_id": "ssk-testament-1",
@@ -1145,9 +1363,13 @@
       "group": "Family",
       "location": "Florence",
       "sources": [
-        "Last will 09.12.1931",
+        {
+          "text": "Last will 09.12.1931",
+          "url": "https://koudacheff.github.io/#Life-Events/1931-12-09-first-will/01-text.md"
+        },
         "archive Sergio Pelà"
-      ]
+      ],
+      "record": "https://koudacheff.github.io/#Life-Events/1931-12-09-first-will/README-1931-12-09-first-will.md"
     },
     {
       "unique_id": "ssk-testament-2",
@@ -1163,9 +1385,13 @@
       "group": "Family",
       "location": "Florence",
       "sources": [
-        "Revised last will 15.10.1932",
+        {
+          "text": "Revised last will 15.10.1932",
+          "url": "https://koudacheff.github.io/#Life-Events/1932-10-15-last-will/01-text.md"
+        },
         "archive Sergio Pelà"
-      ]
+      ],
+      "record": "https://koudacheff.github.io/#Life-Events/1932-10-15-last-will/README-1932-10-15-last-will.md"
     },
     {
       "unique_id": "ssk-death",
@@ -1182,7 +1408,15 @@
       "location": "Florence",
       "sources": [
         "Theo Armour genealogy repository",
-        "Geni"
+        "Geni",
+        {
+          "text": "Ferrand, Koudachev genealogy",
+          "url": "https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7"
+        },
+        {
+          "text": "Ikonnikov, La Noblesse de Russie, page h 129",
+          "url": "https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0016.jpg"
+        }
       ]
     }
   ]

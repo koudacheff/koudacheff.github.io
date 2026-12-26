@@ -25,7 +25,7 @@ Princess Olga Sergeyevna Koudacheff was born on 4 February 1926 (22 January, Old
 - Made: copy issued 1927-03-02
 - Link: none; not published elsewhere as far as is known
 - Rights: official document
-- Files: 01-baptism-record-1.jpg, 01-baptism-record-2.jpg, in this folder
+- Files: 01-baptism-record-1.jpg, 01-baptism-record-2.jpg, [01-text.md](https://koudacheff.github.io/#Life-Events/1926-02-04-birth-of-olga/01-text.md) (transcription and translation), in this folder
 
 ![Extract from the parish register, cover](https://koudacheff.github.io/Life-Events/1926-02-04-birth-of-olga/01-baptism-record-1.jpg)
 

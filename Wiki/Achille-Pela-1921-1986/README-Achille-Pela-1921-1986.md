@@ -20,7 +20,7 @@ No portrait of him is held in this folder.
 * Geni: <https://www.geni.com/family-tree/index/3967018815730030193>
 * Birth: 7 November 1921 ~ Milan, Italy (Geni)
 * Death: 1986 (my notes)
-* Marriage: 1955, to Olga Sergeyevna Kudasheva ~ Geni gives the place as the United States
+* Marriage: to Olga Sergeyevna Kudasheva ~ 19 February 1955, in Rome ([Ferrand](https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7), [Ikonnikov](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0019.jpg)); Geni gives the place as the United States
 * Parents: [Alfredo Pela](https://koudacheff.github.io/#Wiki/Alfredo-Pela-unknown-unknown/README-Alfredo-Pela-unknown-unknown.md) and [Elda Chiesa](https://koudacheff.github.io/#Wiki/Elda-Chiesa-unknown-unknown/README-Elda-Chiesa-unknown-unknown.md) (Ferrand)
 * Children: Alexandra, born 27 February 1956; Sergio, born 14 January 1957; Olga, born 24 December 1964 (Geni)
 
@@ -33,7 +33,7 @@ No portrait of him is held in this folder.
 
 Geni gives his birth in Milan on 7 November 1921.[1] My notes give his dates as 1921–1986.[2]
 
-In 1955 he married Olga Sergeyevna Kudasheva, then 28 or 29. Geni places the marriage in the United States, and has a note that she was "the secretary of the American Consul in Rome".[1] Their three children were born between 1956 and 1964.[1]
+On 19 February 1955 he married Olga Sergeyevna Kudasheva, then 29, in Rome ([Ferrand](https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7), [Ikonnikov](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0019.jpg)). Geni places the marriage in the United States, and has a note that she was "the secretary of the American Consul in Rome".[1] Their three children were born between 1956 and 1964.[1]
 
 My notes record him, with a Rosanna Pelà, as the translator of Eddy Bauer's *Histoire controversée de la deuxième guerre mondiale*, published in Italian by the Istituto Geografico De Agostini in 1976.[2] That hasn't been checked against the book. Another note calls him an Italian historian and translator, but it comes from an AI-drafted text, not a primary source.[4] How Rosanna Pelà was related to him isn't recorded.
 
@@ -41,7 +41,6 @@ My notes record him, with a Rosanna Pelà, as the translator of Eddy Bauer's *Hi
 
 * **His parents.** Ferrand names them, [Alfredo Pela](https://koudacheff.github.io/#Wiki/Alfredo-Pela-unknown-unknown/README-Alfredo-Pela-unknown-unknown.md) and [Elda Chiesa](https://koudacheff.github.io/#Wiki/Elda-Chiesa-unknown-unknown/README-Elda-Chiesa-unknown-unknown.md), and nothing more: no dates or places.[5] Nothing else here confirms the names. A question for Sergio.
 * **His death.** Only the year, 1986, is recorded, and not the place.
-* **The marriage in the United States.** Geni says so. Where, and why, isn't known.
 * **The translation.** The 1976 De Agostini book should be checked for his name and Rosanna Pelà's.
 
 ## References

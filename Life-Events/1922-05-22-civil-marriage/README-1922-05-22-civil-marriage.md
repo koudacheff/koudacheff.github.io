@@ -22,7 +22,7 @@ At ten o'clock on 22 May 1922 Prince Serge Koudacheff, 58, a widower, and Olga v
 - Made: copy issued 1924-12-30; register of 1922, part 1, volume 3, no. 820
 - Link: none; not published elsewhere as far as is known
 - Rights: official document
-- Files: 01-marriage-record-1.jpg, 01-marriage-record-2.jpg, 01-marriage-record-3.jpg, 01-marriage-record-4.jpg, in this folder
+- Files: 01-marriage-record-1.jpg, 01-marriage-record-2.jpg, 01-marriage-record-3.jpg, 01-marriage-record-4.jpg, [01-text.md](https://koudacheff.github.io/#Life-Events/1922-05-22-civil-marriage/01-text.md) (transcription and translation), in this folder
 
 ![Marriage record, first page](https://koudacheff.github.io/Life-Events/1922-05-22-civil-marriage/01-marriage-record-1.jpg)
 

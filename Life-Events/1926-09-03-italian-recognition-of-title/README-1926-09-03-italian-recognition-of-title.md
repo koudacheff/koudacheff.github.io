@@ -21,7 +21,7 @@ By a royal decree of 3 September 1926 King Victor Emmanuel III recognized Serge 
 - Made: 1927-02-06; entered in the registers of the Consulta Araldica on 1927-02-09
 - Link: three snapshots of the patent are also in [adocument.zip](https://koudacheff.github.io/Wiki/Sergio-Pela-1957/adocument.zip)
 - Rights: official document
-- Files: 01-patent-1.jpg, 01-patent-2.jpg, 01-patent-3.jpg, in this folder
+- Files: 01-patent-1.jpg, 01-patent-2.jpg, 01-patent-3.jpg, [01-text.md](https://koudacheff.github.io/#Life-Events/1926-09-03-italian-recognition-of-title/01-text.md) (transcription and translation), in this folder
 
 ![The patent, first page, with royal arms](https://koudacheff.github.io/Life-Events/1926-09-03-italian-recognition-of-title/01-patent-1.jpg)
 
@@ -38,7 +38,7 @@ By a royal decree of 3 September 1926 King Victor Emmanuel III recognized Serge 
 - Made: 1926-08-04
 - Link: none; not published elsewhere as far as is known
 - Rights: not checked; the writer was a Spanish ambassador in the 1920s
-- Files: 02-letter-1.jpg, 02-letter-2.jpg, in this folder
+- Files: 02-letter-1.jpg, 02-letter-2.jpg, [02-text.md](https://koudacheff.github.io/#Life-Events/1926-09-03-italian-recognition-of-title/02-text.md) (transcription and translation), in this folder
 
 ![Letter from the Count of Viñaza, first page](https://koudacheff.github.io/Life-Events/1926-09-03-italian-recognition-of-title/02-letter-1.jpg)
 

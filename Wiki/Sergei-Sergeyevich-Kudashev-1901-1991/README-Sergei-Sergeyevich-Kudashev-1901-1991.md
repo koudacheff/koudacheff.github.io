@@ -43,9 +43,19 @@ Prince Sergei Sergeyevich Kudashev died on 14 April 1991 at the age of 89.\[1\] 
 
 ## Life Events
 
+*Dates in Russia before 1918 are usually Old Style, as the sources give them. Events with a full record use the New Style.*
+
+* 1901-10-15 ~ born in St. Petersburg; [Ferrand](https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7) gives 2 October, which is 15 October in the New Style, and [Ikonnikov](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0019.jpg) gives 20 October
+* 1904-10 ~ in Florence with his parents because of his poor health ~ [research notes](https://koudacheff.github.io/#Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/additional-notes-not-in-README.md)
+* 1917 ~ escapes from Petrograd to Sweden with his parents and sister ~ [*Restless Blood*, chapter 1](https://www.mesoweb.org/publications/Blom/RestlessBlood.lores.pdf)
+* 1920-01-26 ~ his mother dies in Paris ~ [Ferrand](https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7), [Ikonnikov](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0016.jpg)
 * 1926-02-04 ~ [Birth and baptism of Olga Koudacheff](https://koudacheff.github.io/#Life-Events/1926-02-04-birth-of-olga/README-1926-02-04-birth-of-olga.md)
+* 1926-09-03 ~ [Italy recognizes his father's title](https://koudacheff.github.io/#Life-Events/1926-09-03-italian-recognition-of-title/README-1926-09-03-italian-recognition-of-title.md), to pass to the eldest son
 * 1931-12-09 ~ [First will of Prince Serge Koudacheff](https://koudacheff.github.io/#Life-Events/1931-12-09-first-will/README-1931-12-09-first-will.md)
 * 1932-10-15 ~ [Last will of Prince Serge Koudacheff](https://koudacheff.github.io/#Life-Events/1932-10-15-last-will/README-1932-10-15-last-will.md)
+* 1933-02-27 ~ his father dies in Florence ~ [Ferrand](https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7), [Ikonnikov](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0016.jpg)
+* 1962-05-26 ~ marries Maria del Pilar Robert at Palamós, Spain ~ [Ferrand](https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7)
+* 1991-04-14 ~ dies in Girona, Spain ~ [Ferrand](https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7)
 
 ## References
 

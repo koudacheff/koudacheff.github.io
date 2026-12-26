@@ -54,9 +54,26 @@ Biographical databases occasionally confuse Princess Maria (Myra) Sergeyevna Kud
 
 ## Life Events
 
+*Dates in Russia before 1918 are usually Old Style, as the sources give them. Events with a full record use the New Style.*
+
+* 1895-04-07 ~ born in St. Petersburg; some sources give 1896 ~ [Ferrand](https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7), [Ikonnikov](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0019.jpg)
+* 1917 ~ escapes from Petrograd to Sweden with her parents and brother ~ [*Restless Blood*, chapter 1](https://www.mesoweb.org/publications/Blom/RestlessBlood.lores.pdf)
 * 1918-11-02 ~ [engagement to Norman Armour announced in *The New York Times*](https://koudacheff.github.io/#Life-Events/1918-11-02-engagement-announced/README-1918-11-02-engagement-announced.md)
+* 1919-02-02 ~ marries Norman Armour in Stockholm ~ [Ferrand](https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7)
+* 1920-02-10 ~ her son, Norman Armour Jr., born in Brussels ~ [Ferrand](https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7)
 * 1931-12-09 ~ [First will of Prince Serge Koudacheff](https://koudacheff.github.io/#Life-Events/1931-12-09-first-will/README-1931-12-09-first-will.md)
+* 1932 ~ to Port-au-Prince, where her husband is U.S. Minister to Haiti ~ [State Department](https://history.state.gov/departmenthistory/people/armour-norman)
 * 1932-10-15 ~ [Last will of Prince Serge Koudacheff](https://koudacheff.github.io/#Life-Events/1932-10-15-last-will/README-1932-10-15-last-will.md)
+* 1933-02-27 ~ her father dies in Florence ~ [Ferrand](https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7), [Ikonnikov](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0016.jpg)
+* 1935 ~ to Ottawa, where her husband is U.S. Minister to Canada ~ [State Department](https://history.state.gov/departmenthistory/people/armour-norman)
+* 1938 ~ to Santiago, where her husband is U.S. Ambassador to Chile ~ [State Department](https://history.state.gov/departmenthistory/people/armour-norman)
+* 1939 ~ to Buenos Aires, where her husband is U.S. Ambassador to Argentina ~ [State Department](https://history.state.gov/departmenthistory/people/armour-norman)
+* 1944-12-15 ~ her husband appointed U.S. Ambassador to Spain ~ [State Department](https://history.state.gov/departmenthistory/people/armour-norman)
+* 1950 ~ her husband appointed U.S. Ambassador to Venezuela ~ [State Department](https://history.state.gov/departmenthistory/people/armour-norman)
+* 1954 ~ her husband appointed U.S. Ambassador to Guatemala ~ [State Department](https://history.state.gov/departmenthistory/people/armour-norman)
+* 1982-09-27 ~ her husband dies ~ [Wikipedia](https://en.wikipedia.org/wiki/Norman_Armour)
+* 1984 ~ gives her husband's papers to Princeton University ~ [Norman Armour Papers](https://findingaids.princeton.edu/catalog/MC028)
+* 1990-09-15 ~ dies in New York ~ [*Restless Blood*, chapter 1](https://www.mesoweb.org/publications/Blom/RestlessBlood.lores.pdf) and [Ferrand](https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7) give the year
 
 ## References
 

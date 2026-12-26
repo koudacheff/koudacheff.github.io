@@ -168,9 +168,24 @@ All from Wikimedia Commons. The dates and names are those given there and have n
 
 ## Life Events
 
+*Dates in Russia before 1918 are usually Old Style, as the sources give them. Events with a full record use the New Style.*
+
+* 1865-12-02 ~ born in St. Petersburg ~ [Wikipedia](https://en.wikipedia.org/wiki/Princess_Olga_Paley)
+* 1884-05-30 ~ marries Erich von Pistohlkors ~ [Wikipedia](https://en.wikipedia.org/wiki/Princess_Olga_Paley) gives the year
+* 1888-10-08 ~ her daughter Olga born ~ [certificate of 1905](https://koudacheff.github.io/#Life-Events/1905-05-17-certificate-of-nobility/01-text.md)
+* 1897-01-09 ~ her son Vladimir born; New Style ~ [Wikipedia](https://en.wikipedia.org/wiki/Grand_Duke_Paul_Alexandrovich_of_Russia) gives the month
+* 1902-10-10 ~ marries Grand Duke Paul in Livorno ~ [Wikipedia](https://en.wikipedia.org/wiki/Grand_Duke_Paul_Alexandrovich_of_Russia)
+* 1904 ~ made Countess von Hohenfelsen ~ [Wikipedia](https://en.wikipedia.org/wiki/Princess_Olga_Paley)
+* 1914-05 ~ moves into the new house at Tsarskoe Selo ~ [*Memories of Russia*, chapter I](https://koudacheff.github.io/#Wiki/Olga-Valerianovna-Paley-1865-1929/souvenirs-de-russie/memories-of-russia.md)
+* 1915 ~ made Princess Paley ~ [Wikipedia](https://en.wikipedia.org/wiki/Princess_Olga_Paley)
+* 1918-07-18 ~ her son Vladimir killed at Alapayevsk; New Style ~ [*Memories of Russia*, chapter XXVI](https://koudacheff.github.io/#Wiki/Olga-Valerianovna-Paley-1865-1929/souvenirs-de-russie/memories-of-russia.md)
+* 1919-01-30 ~ Grand Duke Paul shot in Petrograd; New Style ~ [*Memories of Russia*, chapter XXXIX](https://koudacheff.github.io/#Wiki/Olga-Valerianovna-Paley-1865-1929/souvenirs-de-russie/memories-of-russia.md)
+* 1919-02 ~ escapes to Finland ~ [*Memories of Russia*, chapter XLI](https://koudacheff.github.io/#Wiki/Olga-Valerianovna-Paley-1865-1929/souvenirs-de-russie/memories-of-russia.md)
+* 1919-11 ~ in Paris, meets her daughter Olga again ~ [*Memories of Russia*, chapter XI](https://koudacheff.github.io/#Wiki/Olga-Valerianovna-Paley-1865-1929/souvenirs-de-russie/memories-of-russia.md)
 * 1922 ~ [Group photograph in Florence](https://koudacheff.github.io/#Life-Events/1922-group-photograph-in-florence/README-1922-group-photograph-in-florence.md)
 * 1923-03 ~ [Princess Paley gives Olga her memoir](https://koudacheff.github.io/#Life-Events/1923-03-souvenirs-de-russie/README-1923-03-souvenirs-de-russie.md)
 * 1926-02-04 ~ [Birth and baptism of Olga Koudacheff](https://koudacheff.github.io/#Life-Events/1926-02-04-birth-of-olga/README-1926-02-04-birth-of-olga.md)
+* 1929-11-02 ~ dies in Paris ~ [Wikipedia](https://en.wikipedia.org/wiki/Princess_Olga_Paley)
 
 ## References
 

@@ -6,13 +6,13 @@
 
 | `1903-ball-sergei-kudashev.jpeg` | Prince Sergei Vladimirovich Kudashev at the costume ball in the Winter Palace, February 1903. Public domain.[10] | [Source](https://commons.wikimedia.org/wiki/File:1903_ball_-_Serg.Vl._Kudashev.jpeg) |
 
-**Prince Sergei Vladimirovich Kudashev** (Russian: Князь Сергей Владимирович Кудашев; 14 December [O.S. 14 September] 1863 – 27/28 February 1933) was a Russian nobleman, Imperial courtier, corporate financier, and art collector. Serving at the court of Emperor Nicholas II as a *Kammerherr* (Chamberlain) and Active State Councillor, he also sat on the boards of major late-Imperial financial and industrial enterprises and assembled a noted gallery of 17th-century Dutch and Flemish Old Masters prior to fleeing the 1917 Russian Revolution into European exile.[1][2] Settling in Florence, he secured formal Italian recognition of his princely title in 1926–1927 via a Royal Decree signed by King Victor Emmanuel III and Prime Minister Benito Mussolini, resulting in his inscription in the *Libro d'Oro della Nobiltà Italiana*.[15]
+**Prince Sergei Vladimirovich Kudashev** (Russian: Князь Сергей Владимирович Кудашев; 14 December [O.S. 14 September] 1863 – 27 February 1933) was a Russian nobleman, Imperial courtier, corporate financier, and art collector. Serving at the court of Emperor Nicholas II as a *Kammerherr* (Chamberlain) and Active State Councillor, he also sat on the boards of major late-Imperial financial and industrial enterprises and assembled a noted gallery of 17th-century Dutch and Flemish Old Masters prior to fleeing the 1917 Russian Revolution into European exile.[1][2] Settling in Florence, he secured formal Italian recognition of his princely title in 1926–1927 via a Royal Decree signed by King Victor Emmanuel III and Prime Minister Benito Mussolini, resulting in his inscription in the *Libro d'Oro della Nobiltà Italiana*.[15]
 
 | **Prince Sergei Vladimirovich Kudashev** | |
 | :--- | :--- |
 | **Native name** | Князь Сергей Владимирович Кудашев |
 | **Born** | 14 December (O.S. 14 September) 1863<br>Kiev, Kiev Governorate, Russian Empire |
-| **Died** | 27/28 February 1933 (aged 69)<br>Florence, Kingdom of Italy |
+| **Died** | 27 February 1933 (aged 69)<br>Florence, Kingdom of Italy |
 | **Resting place** | Cimitero Evangelico agli Allori, Florence (Plot Q. III.017) |
 | **Nationality** | Russian |
 | **Occupations** | Imperial courtier, state official, corporate director, art collector |
@@ -74,7 +74,7 @@ Living as a stateless émigré in Italy without legal recognition of his Imperia
 
 On 4 August 1926, the Count of Viñaza informed Kudashev that the legal obstacles had been overcome and that Prime Minister Benito Mussolini had confirmed the necessary legislative amendment.[15] Following the **Royal Decree of 3 September 1926** (accompanied by supporting documentation dated 6 February 1917), Kudashev received an official patent signed by **King Victor Emmanuel III** and **Benito Mussolini** recognizing and confirming his princely title in the Kingdom of Italy, entering him and his family into the Golden Book of the Italian Nobility (*Libro d'Oro della Nobiltà Italiana*), and authorizing the use of the princely Kudashev coat of arms.[15] Under the terms of the patent, the title was transmissible within Italy exclusively to legitimate and natural male-line descendants.[15]
 
-Prince Sergei Vladimirovich Kudashev died in Florence on 27 or 28 February 1933, aged 69, and was buried in Florence's non-Catholic Cimitero Evangelico agli Allori (Plot Q. III.017).[1][14]
+Prince Sergei Vladimirovich Kudashev died in Florence on 27 February 1933, aged 69, and was buried in Florence's non-Catholic Cimitero Evangelico agli Allori (Plot Q. III.017).[1][14]
 
 ## Residences
 
@@ -88,6 +88,7 @@ Prince Sergei Vladimirovich Kudashev died in Florence on 27 or 28 February 1933,
 ## Discrepancies and unverified claims
 
 * **Birth date.** This page gives "14 December (O.S. 14 September) 1863". The two dates are three months apart, so one is not a conversion of the other. In 1863 the calendars differed by 12 days. Rodovid gives 14 September 1863; Geni gives 14 December.
+* **Death date.** Earlier versions of this page gave 27 or 28 February 1933. Theo Armour settled on the 27th in December 2026. Ikonnikov gives it, citing the death record, and Geni agrees. Ikonnikov prints 28 February under a cousin, [Nikolai Alexandrovich](https://koudacheff.github.io/#Wiki/Nikolai-Alexandrovich-Kudashev-1868-1925/README-Nikolai-Alexandrovich-Kudashev-1868-1925.md), beside Sergei's own birth date, so the 28th probably comes from a mix-up there ([scan 0016](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0016.jpg)).
 * **A collection inherited from his father.** No source has been found (see "Family background and early life").
 * **Veselyi Kut.** Earlier versions of this page called it the family's "ancestral landed seat". Pokhilevich shows that it was sold in 1855.[4]
 * **Date of the escape from Russia.** This page places it after the October Revolution. The profile page in this folder, drawing on Erik Van der Graaf's research, places it soon after the February Revolution, with the family reaching Sweden in the spring of 1917.[20]
@@ -101,6 +102,8 @@ Prince Sergei Vladimirovich Kudashev died in Florence on 27 or 28 February 1933,
 Secondary summaries occasionally attribute the 1912 historical study *История императора Александра Павловича* (*History of Emperor Alexander Pavlovich*, Moscow: A. I. Mamontov, 1912) to Prince Sergei Vladimirovich Kudashev. Bibliographic records of the Russian State Library and the Boris Yeltsin Presidential Library confirm that the author ("кн. С. С. Кудашев") was his paternal uncle, Moscow banking official Prince Sergei Sergeyevich Kudashev (1834–1915).[3][7]
 
 ## Life Events
+
+His whole life, with sources, is in the [timeline](https://koudacheff.github.io/Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/chronology/timeline-viewer.html), which is built on [Erik van der Graaf's chronology](https://koudacheff.github.io/Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/chronology/Koudacheff%20provisional%20chronology%20-%20version%201.pdf). These are the events with a full record.
 
 * 1903-02-24 ~ [Costume ball at the Winter Palace](https://koudacheff.github.io/#Life-Events/1903-02-24-winter-palace-costume-ball/README-1903-02-24-winter-palace-costume-ball.md)
 * 1918-11-02 ~ [his daughter Myra's engagement to Norman Armour announced in *The New York Times*](https://koudacheff.github.io/#Life-Events/1918-11-02-engagement-announced/README-1918-11-02-engagement-announced.md)

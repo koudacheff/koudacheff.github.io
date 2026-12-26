@@ -89,7 +89,18 @@ Prince Vladimir Sergeyevich Kudashev died in Kiev on 2 October 1871, aged 38.[1]
 
 ## Life Events
 
+*Dates in Russia before 1918 are usually Old Style, as the sources give them. Events with a full record use the New Style.*
+
+* 1833-03-22 ~ born in Kiev ~ [VGD forum](https://baza.vgd.ru/1/17728), [Ferrand](https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7), [Ikonnikov](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0013.jpg)
+* 1853-11-01 ~ joins the army as a non-commissioned officer ~ [service record](https://koudacheff.github.io/#Life-Events/1863-03-17-leaves-the-army/01-text.md)
+* 1857-07-21 ~ leaves the army for the first time, as a lieutenant ~ [service record](https://koudacheff.github.io/#Life-Events/1863-03-17-leaves-the-army/01-text.md)
+* 1858-05-01 ~ his daughter Meletina born ~ [service record](https://koudacheff.github.io/#Life-Events/1863-03-17-leaves-the-army/01-text.md)
+* 1861-05-28 ~ his daughter Maria born ~ [service record](https://koudacheff.github.io/#Life-Events/1863-03-17-leaves-the-army/01-text.md)
+* 1862-01-19 ~ rejoins the army, in the Kiev Hussar Regiment ~ [service record](https://koudacheff.github.io/#Life-Events/1863-03-17-leaves-the-army/01-text.md)
 * 1863-03-17 ~ [Vladimir Kudashev leaves the army](https://koudacheff.github.io/#Life-Events/1863-03-17-leaves-the-army/README-1863-03-17-leaves-the-army.md)
+* 1863-09-14 ~ his son Sergei born in Kiev ~ [Ferrand](https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7), [Ikonnikov](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0016.jpg)
+* 1866 ~ a deputy in the Yelisavetgrad zemstvo ~ [address-calendar for 1866](https://rodovoyegnezdo.narod.ru/Kherson/Adres-kalendar_1866_zemelisavetgraduezd.htm)
+* 1871-10-02 ~ dies in Kiev ~ [VGD forum](https://baza.vgd.ru/1/17728), [Ferrand](https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7), [Ikonnikov](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0013.jpg)
 
 ## References
 

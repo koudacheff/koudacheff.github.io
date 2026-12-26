@@ -22,11 +22,11 @@ Princess Paley inscribed a copy of her memoir, *Souvenirs de Russie*, to her dau
 - Made: 1923-03
 - Link: none; not published elsewhere as far as is known
 - Rights: Princess Paley died in 1929; the book was published in 1923
-- Files: 01-inscription.jpg, in this folder
+- Files: 01-inscription.jpg, [01-text.md](https://koudacheff.github.io/#Life-Events/1923-03-souvenirs-de-russie/01-text.md) (transcription and translation), in this folder
 
 ![The inscription in Souvenirs de Russie, Paris, March 1923](https://koudacheff.github.io/Life-Events/1923-03-souvenirs-de-russie/01-inscription.jpg)
 
 ## Notes
 
-- The Russian inscription says roughly: "To my own, beloved [name], the sorrowful *Souvenirs de Russie* of her Mama. Paris, March 1923." The first word seems to be a pet name for Olga and was not read with certainty.
+- The Russian inscription says: "To my own, my beloved Olyusya, the sorrowful memories *Souvenirs de Russie* of her Mama. Paris, March 1923." Olyusya (Олюся) is a pet name for Olga.
 - The full text of the book is on this site: [Souvenirs de Russie](https://koudacheff.github.io/#Wiki/Olga-Valerianovna-Paley-1865-1929/souvenirs-de-russie/souvenirs-de-russie.md).

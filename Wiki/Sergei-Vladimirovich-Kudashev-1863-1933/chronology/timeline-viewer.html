@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Timeline Viewer</title>
 <!--
-  Timeline Viewer — 2026-12-07 17:25 (Pacific)
+  Timeline Viewer — 2026-12-25 17:44 (Pacific)
   Two views: an illustrated vertical scroll, and horizontal swim lanes (one lane per group).
   Single file, no libraries. Open it straight from disk.
-  Reads TimelineJS-style JSON (plus optional location / sources / wikipedia / media fields) and GEDCOM files.
+  Reads TimelineJS-style JSON (plus optional location / sources / wikipedia / record / media fields) and GEDCOM files.
   Timelines listed in DEFAULT_FILES load automatically when they sit in the same folder.
 -->
 <style>
@@ -256,6 +256,15 @@ const make = (tag, className, text) => {
   return element;
 };
 
+// makeLink("Wikipedia", "https://...") -> a link that opens in a new tab
+const makeLink = (text, url) => {
+  const link = make("a", "", text);
+  link.href = url;
+  link.target = "_blank";
+  link.rel = "noopener";
+  return link;
+};
+
 const groupEmoji = (group) => {
   const match = GROUP_EMOJI.find(([word]) => group.toLowerCase().includes(word));
   return match ? match[1] : "•";
@@ -470,12 +479,12 @@ const makeCard = (event, timeline) => {
 
   const meta = make("div", "meta", event.group ? groupEmoji(event.group) + " " + event.group : "");
   if (event.wikipedia && /^https?:/.test(event.wikipedia)) {
-    const link = make("a", "", "Wikipedia");
-    link.href = event.wikipedia;
-    link.target = "_blank";
-    link.rel = "noopener";
     if (event.group) meta.append(", ");
-    meta.append(link);
+    meta.append(makeLink("Wikipedia", event.wikipedia));
+  }
+  if (event.record && /^https?:/.test(event.record)) {
+    if (meta.textContent) meta.append(", ");
+    meta.append(makeLink("Full record", event.record));
   }
   if (meta.textContent) card.append(meta);
 
@@ -483,7 +492,12 @@ const makeCard = (event, timeline) => {
     const details = make("details");
     details.append(make("summary", "", "Sources (" + event.sources.length + ")"));
     const list = make("ul");
-    event.sources.forEach((source) => list.append(make("li", "", source)));
+    event.sources.forEach((source) => {
+      // A source is plain text, or { text, url } when there is a page to link to.
+      const item = make("li", "", source.text ? "" : source);
+      if (source.text) item.append(makeLink(source.text, source.url));
+      list.append(item);
+    });
     details.append(list);
     card.append(details);
   }

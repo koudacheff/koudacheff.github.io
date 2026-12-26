@@ -88,7 +88,7 @@ The marriage made her stepmother to his two grown children, [Princess Maria (Myr
 
 In 1926 Olga and Sergei had a daughter, [Olga Sergeyevna Kudasheva](https://koudacheff.github.io/#Wiki/Olga-Sergeyevna-Kudasheva-Pela-1926-unknown/README-Olga-Sergeyevna-Kudasheva-Pela-1926-unknown.md), who married [Achille Pelà](https://koudacheff.github.io/#Wiki/Achille-Pela-1921-1986/README-Achille-Pela-1921-1986.md) in 1955.[1][3][7] In the same year Sergei obtained Italian recognition of his princely title by a Royal Decree of 3 September 1926.[7]
 
-Prince Sergei died in Florence on 27 or 28 February 1933 and was buried in the Cimitero Evangelico agli Allori.[7] Olga was a widow at forty-four, with a daughter of six or seven.
+Prince Sergei died in Florence on 27 February 1933 and was buried in the Cimitero Evangelico agli Allori.[7] Olga was a widow at forty-four, with a daughter of six or seven.
 
 ## Later life and death
 
@@ -135,7 +135,14 @@ In July 2026 the State Archives of Florence told the provenance researcher Erik 
 
 ## Life Events
 
+*Dates in Russia before 1918 are usually Old Style, as the sources give them. Events with a full record use the New Style.*
+
+* 1888-10-08 ~ born; 20 October, New Style ~ [certificate of 1905](https://koudacheff.github.io/#Life-Events/1905-05-17-certificate-of-nobility/01-text.md), [Ferrand](https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7)
 * 1905-05-17 ~ [Certificate of nobility for Olga von Pistohlkors](https://koudacheff.github.io/#Life-Events/1905-05-17-certificate-of-nobility/README-1905-05-17-certificate-of-nobility.md)
+* 1906-11-12 ~ marries Count Alexander Kreutz in St. Petersburg ~ [Wikipedia](https://en.wikipedia.org/wiki/Princess_Olga_Paley) gives the year
+* 1907-11 ~ her son, Count Alexander von Kreutz, born in St. Petersburg ~ [Geni](https://www.geni.com/family-tree/index/6000000011061376426)
+* 1917-04 ~ decides to leave for Sweden with her son ~ [*Memories of Russia*, chapter XI](https://koudacheff.github.io/#Wiki/Olga-Valerianovna-Paley-1865-1929/souvenirs-de-russie/memories-of-russia.md)
+* 1919-11 ~ meets her mother again in Paris ~ [*Memories of Russia*, chapter XI](https://koudacheff.github.io/#Wiki/Olga-Valerianovna-Paley-1865-1929/souvenirs-de-russie/memories-of-russia.md)
 * 1922 ~ [Group photograph in Florence](https://koudacheff.github.io/#Life-Events/1922-group-photograph-in-florence/README-1922-group-photograph-in-florence.md)
 * 1922-04-23 ~ [Wedding of Prince Serge Koudacheff and Olga von Pistohlkors](https://koudacheff.github.io/#Life-Events/1922-04-23-wedding-in-florence/README-1922-04-23-wedding-in-florence.md)
 * 1922-05-22 ~ [Civil marriage of Prince Serge Koudacheff and Olga von Pistohlkors](https://koudacheff.github.io/#Life-Events/1922-05-22-civil-marriage/README-1922-05-22-civil-marriage.md)
@@ -144,9 +151,12 @@ In July 2026 the State Archives of Florence told the provenance researcher Erik 
 * 1926 ~ [Olga von Pistohlkors at Aix-les-Bains](https://koudacheff.github.io/#Life-Events/1926-aix-les-bains/README-1926-aix-les-bains.md)
 * 1926-02-04 ~ [Birth and baptism of Olga Koudacheff](https://koudacheff.github.io/#Life-Events/1926-02-04-birth-of-olga/README-1926-02-04-birth-of-olga.md)
 * 1927-08 ~ [Olga and her daughter at Biarritz](https://koudacheff.github.io/#Life-Events/1927-08-biarritz/README-1927-08-biarritz.md)
+* 1929-11-02 ~ her mother dies in Paris ~ [Wikipedia](https://en.wikipedia.org/wiki/Princess_Olga_Paley)
 * 1931 ~ [Prince Serge Koudacheff with his wife and daughter](https://koudacheff.github.io/#Life-Events/1931-family-portrait/README-1931-family-portrait.md)
 * 1931-12-09 ~ [First will of Prince Serge Koudacheff](https://koudacheff.github.io/#Life-Events/1931-12-09-first-will/README-1931-12-09-first-will.md)
 * 1932-10-15 ~ [Last will of Prince Serge Koudacheff](https://koudacheff.github.io/#Life-Events/1932-10-15-last-will/README-1932-10-15-last-will.md)
+* 1933-02-27 ~ her husband dies in Florence ~ [Ferrand](https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7), [Ikonnikov](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0016.jpg)
+* 1963-08-18 ~ dies in Rome ~ [Ferrand](https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7)
 
 ## References
 
