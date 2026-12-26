@@ -46,7 +46,7 @@ His siblings included [Prince Sergei Sergeyevich Kudashev](https://koudacheff.gi
 
 Little is known of his career. The *Address-Calendar of Kherson Governorate for 1866* lists "Кудашев Владимир Сергеевич, князь, поручик" (Kudashev, Vladimir Sergeyevich, prince, lieutenant) among the deputies (*glasnye*) elected by the landowners to the Yelisavetgrad Uyezd zemstvo assembly.[2] The zemstvos, the new elected local councils created by the [1864 reform](https://en.wikipedia.org/wiki/Zemstvo), held their first assemblies in 1865–1866, so he sat in one of the first of them. A seat in the landowners' class means he owned land in Yelisavetgrad Uyezd; the sources do not say which estate.
 
-The rank of *poruchik* indicates earlier military service. His regiment and years of service have not been found.
+His military career, from 1853 to 1863, is set out in his service record. See [Service record, 1863](#service-record-1863).
 
 The town of [Mala Vyska](https://en.wikipedia.org/wiki/Mala_Vyska), in the same uyezd, was formerly called Kudasheva (Kudashevo). Russian Wikipedia says it was named by a Prince Kudashev who received land there from Catherine II, and that the estate was sold to a nobleman named Ulashin in the mid-19th century.[9] That account cites no source and gives no first names, so it is not known whether this was Vladimir's land.
 
@@ -63,6 +63,42 @@ The genealogical forum VGD lists five children:[1]
 * **[Vladimir](https://koudacheff.github.io/#Wiki/Vladimir-Vladimirovich-Kudashev-1866-1922/README-Vladimir-Vladimirovich-Kudashev-1866-1922.md)** (died 22 February 1957)
 
 A birth year of 1857 for Matilda would mean the marriage took place by about 1856, when Olga was about sixteen. That date has not been checked against a primary record.
+
+## Service record, 1863
+
+These facts come from his [service record](https://koudacheff.github.io/#Life-Events/1863-03-17-leaves-the-army/01-text.md), drawn up on 31 January 1863, Old Style (12 February, New Style). They describe that date. The words in quotation marks are translated from the Russian by Claude (AI), and no native reader has checked them.
+
+* **Rank:** lieutenant (*poruchik*), confirmed 12 June 1862
+* **Post:** adjutant to the former commander of the Combined Cavalry Corps, General of Cavalry Baron Offenberg; of the Kiev Hussar Regiment
+* **Medal:** bronze medal in memory of the war of 1853–1856
+* **Born:** 1833, "of the nobility of Kherson Governorate"
+* **Religion:** Orthodox
+* **Education:** Richelieu Lyceum in Odessa, which he left "with the rights of a Student"
+* **Pay:** salary of 312 rubles, lodging of 114 rubles 24 kopecks, and forage money for one horse
+* **Punishments, campaigns, and actions against the enemy:** none
+* **Wife:** Olga Nikolaevna, daughter of Horvat, *Kammerjunker* and Collegiate Councillor
+* **Children:** Meletina, born 1 May 1858, and Maria, born 28 May 1861
+
+### Land and serfs
+
+The record lists no property of his own. It lists that of his parents and his wife:
+
+| Owner | Property | Land | "Registered souls" settled on it |
+| :--- | :--- | :--- | ---: |
+| His parents | Family estate, Bobrinets district, Kherson Governorate | 10,000 desyatinas (about 10,900 hectares, or 27,000 acres) | 750 |
+| His parents | Podolia Governorate | 8,000 desyatinas (about 8,700 hectares, or 21,600 acres) | 700 |
+| His wife | Village of Pavlovka, Alexandria district, Kherson Governorate | 550 desyatinas (about 600 hectares, or 1,500 acres) | 69 |
+| His wife | Stone house with two wings, 1st district of Odessa | not given | none listed |
+| His wife | Farmstead near Odessa | 175 desyatinas (about 190 hectares, or 470 acres) | none listed |
+
+* In all, his parents held 18,000 desyatinas with 1,450 registered souls, and his wife held 725 desyatinas with 69.
+* "Registered souls" (ревизские души) were the male peasants counted in the tax census. Women and girls were left out, so the number of people was much larger, perhaps about double.
+* These people were serfs, bound to the estates, until serfdom was abolished in February 1861. The record is from almost two years later, and still counts them in the old way.
+
+### Differences from other sources
+
+* The record names his daughters as Meletina, born in 1858, and Maria, born in 1861. The list above has Matilda, born in 1857, and Maria, born in 1869.
+* It speaks of his parents' estate in the present tense, though his father is said to have died in 1862.
 
 ## Residences
 
@@ -93,10 +129,23 @@ Prince Vladimir Sergeyevich Kudashev died in Kiev on 2 October 1871, aged 38.[1]
 
 * 1833-03-22 ~ born in Kiev ~ [VGD forum](https://baza.vgd.ru/1/17728), [Ferrand](https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7), [Ikonnikov](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0013.jpg)
 * 1853-11-01 ~ joins the army as a non-commissioned officer ~ [service record](https://koudacheff.github.io/#Life-Events/1863-03-17-leaves-the-army/01-text.md)
+* 1854-08-11 ~ promoted to cornet ~ [service record](https://koudacheff.github.io/#Life-Events/1863-03-17-leaves-the-army/01-text.md)
+* 1855-05-28 to 1855-08-26 ~ on leave (given four months, and returned early) ~ [service record](https://koudacheff.github.io/#Life-Events/1863-03-17-leaves-the-army/01-text.md)
+* 1855-08-25 ~ attached to the staff of the Middle Army for special duties (the record dates this one day before his return from leave) ~ [service record](https://koudacheff.github.io/#Life-Events/1863-03-17-leaves-the-army/01-text.md)
+* 1856-07-02 to 1856-10-30 ~ on leave (twenty-eight days, extended by three months) ~ [service record](https://koudacheff.github.io/#Life-Events/1863-03-17-leaves-the-army/01-text.md)
+* 1856-11-02 ~ returns to his regiment ~ [service record](https://koudacheff.github.io/#Life-Events/1863-03-17-leaves-the-army/01-text.md)
+* 1857-04-08 to 1857-05-01 ~ on leave after asking to be discharged (he changed his mind and came back to serve) ~ [service record](https://koudacheff.github.io/#Life-Events/1863-03-17-leaves-the-army/01-text.md)
+* 1857-06-06 ~ on leave a second time, waiting for his discharge ~ [service record](https://koudacheff.github.io/#Life-Events/1863-03-17-leaves-the-army/01-text.md)
 * 1857-07-21 ~ leaves the army for the first time, as a lieutenant ~ [service record](https://koudacheff.github.io/#Life-Events/1863-03-17-leaves-the-army/01-text.md)
 * 1858-05-01 ~ his daughter Meletina born ~ [service record](https://koudacheff.github.io/#Life-Events/1863-03-17-leaves-the-army/01-text.md)
 * 1861-05-28 ~ his daughter Maria born ~ [service record](https://koudacheff.github.io/#Life-Events/1863-03-17-leaves-the-army/01-text.md)
 * 1862-01-19 ~ rejoins the army, in the Kiev Hussar Regiment ~ [service record](https://koudacheff.github.io/#Life-Events/1863-03-17-leaves-the-army/01-text.md)
+* 1862-02-01 ~ arrives at the staff of the Combined Cavalry Corps ~ [service record](https://koudacheff.github.io/#Life-Events/1863-03-17-leaves-the-army/01-text.md)
+* 1862-03-31 ~ appointed adjutant to the commander of the Combined Cavalry Corps ~ [service record](https://koudacheff.github.io/#Life-Events/1863-03-17-leaves-the-army/01-text.md)
+* 1862-05-01 to 1862-06-19 ~ on leave (given three months, and returned early) ~ [service record](https://koudacheff.github.io/#Life-Events/1863-03-17-leaves-the-army/01-text.md)
+* 1862-06-12 ~ promoted to lieutenant, and confirmed as adjutant ~ [service record](https://koudacheff.github.io/#Life-Events/1863-03-17-leaves-the-army/01-text.md)
+* 1863-01-17 ~ on leave after asking again to be discharged ~ [service record](https://koudacheff.github.io/#Life-Events/1863-03-17-leaves-the-army/01-text.md)
+* 1863-01-31 ~ his service record is drawn up ~ [service record](https://koudacheff.github.io/#Life-Events/1863-03-17-leaves-the-army/01-text.md)
 * 1863-03-17 ~ [Vladimir Kudashev leaves the army](https://koudacheff.github.io/#Life-Events/1863-03-17-leaves-the-army/README-1863-03-17-leaves-the-army.md)
 * 1863-09-14 ~ his son Sergei born in Kiev ~ [Ferrand](https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7), [Ikonnikov](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0016.jpg)
 * 1866 ~ a deputy in the Yelisavetgrad zemstvo ~ [address-calendar for 1866](https://rodovoyegnezdo.narod.ru/Kherson/Adres-kalendar_1866_zemelisavetgraduezd.htm)

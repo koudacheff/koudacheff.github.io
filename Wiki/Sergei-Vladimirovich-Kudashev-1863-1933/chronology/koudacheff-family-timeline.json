@@ -1,0 +1,1761 @@
+{
+  "format": "TimelineJS3 JSON + extension fields (person, record, sources, meta)",
+  "meta": {
+    "id": "koudacheff-family",
+    "version": "1 (draft)",
+    "created": "2026-12-25",
+    "subject": "Close family of Prince Serge Koudacheff",
+    "calendar_note": "Dates in Russia before 1918 are usually Old Style, as the sources give them. Events with a full record use the New Style.",
+    "source_note": "Copied on 2026-12-25 from the Life Events lists on six Wiki pages. If a page changes, change this file too."
+  },
+  "title": {
+    "text": {
+      "headline": "The Koudacheff family",
+      "text": "The lives of his close family."
+    }
+  },
+  "events": [
+    {
+      "unique_id": "Vladimir-Sergeyevich-Kudashev-1833-1871-01",
+      "start_date": {
+        "year": 1833,
+        "month": 3,
+        "day": 22
+      },
+      "text": {
+        "headline": "Born in Kiev",
+        "text": ""
+      },
+      "person": "Vladimir Kudashev (father)",
+      "sources": [
+        {
+          "text": "VGD forum",
+          "url": "https://baza.vgd.ru/1/17728"
+        },
+        {
+          "text": "Ferrand",
+          "url": "https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7"
+        },
+        {
+          "text": "Ikonnikov",
+          "url": "https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0013.jpg"
+        }
+      ]
+    },
+    {
+      "unique_id": "Vladimir-Sergeyevich-Kudashev-1833-1871-02",
+      "start_date": {
+        "year": 1853,
+        "month": 11,
+        "day": 1
+      },
+      "text": {
+        "headline": "Joins the army as a non-commissioned officer",
+        "text": ""
+      },
+      "person": "Vladimir Kudashev (father)",
+      "sources": [
+        {
+          "text": "service record",
+          "url": "https://koudacheff.github.io/#Life-Events/1863-03-17-leaves-the-army/01-text.md"
+        }
+      ]
+    },
+    {
+      "unique_id": "Vladimir-Sergeyevich-Kudashev-1833-1871-11",
+      "start_date": {
+        "year": 1854,
+        "month": 8,
+        "day": 11
+      },
+      "text": {
+        "headline": "Promoted to cornet",
+        "text": "Old Style date."
+      },
+      "person": "Vladimir Kudashev (father)",
+      "sources": [
+        {
+          "text": "service record",
+          "url": "https://koudacheff.github.io/#Life-Events/1863-03-17-leaves-the-army/01-text.md"
+        }
+      ]
+    },
+    {
+      "unique_id": "Vladimir-Sergeyevich-Kudashev-1833-1871-12",
+      "start_date": {
+        "year": 1855,
+        "month": 5,
+        "day": 28
+      },
+      "end_date": {
+        "year": 1855,
+        "month": 8,
+        "day": 26
+      },
+      "text": {
+        "headline": "On leave",
+        "text": "Given four months, and returned early. Old Style date."
+      },
+      "person": "Vladimir Kudashev (father)",
+      "sources": [
+        {
+          "text": "service record",
+          "url": "https://koudacheff.github.io/#Life-Events/1863-03-17-leaves-the-army/01-text.md"
+        }
+      ]
+    },
+    {
+      "unique_id": "Vladimir-Sergeyevich-Kudashev-1833-1871-13",
+      "start_date": {
+        "year": 1855,
+        "month": 8,
+        "day": 25
+      },
+      "text": {
+        "headline": "Attached to the staff of the Middle Army for special duties",
+        "text": "The record dates this one day before his return from leave. Old Style date."
+      },
+      "person": "Vladimir Kudashev (father)",
+      "sources": [
+        {
+          "text": "service record",
+          "url": "https://koudacheff.github.io/#Life-Events/1863-03-17-leaves-the-army/01-text.md"
+        }
+      ]
+    },
+    {
+      "unique_id": "Vladimir-Sergeyevich-Kudashev-1833-1871-14",
+      "start_date": {
+        "year": 1856,
+        "month": 7,
+        "day": 2
+      },
+      "end_date": {
+        "year": 1856,
+        "month": 10,
+        "day": 30
+      },
+      "text": {
+        "headline": "On leave",
+        "text": "Twenty-eight days, extended by three months. Old Style date."
+      },
+      "person": "Vladimir Kudashev (father)",
+      "sources": [
+        {
+          "text": "service record",
+          "url": "https://koudacheff.github.io/#Life-Events/1863-03-17-leaves-the-army/01-text.md"
+        }
+      ]
+    },
+    {
+      "unique_id": "Vladimir-Sergeyevich-Kudashev-1833-1871-15",
+      "start_date": {
+        "year": 1856,
+        "month": 11,
+        "day": 2
+      },
+      "text": {
+        "headline": "Returns to his regiment",
+        "text": "Old Style date."
+      },
+      "person": "Vladimir Kudashev (father)",
+      "sources": [
+        {
+          "text": "service record",
+          "url": "https://koudacheff.github.io/#Life-Events/1863-03-17-leaves-the-army/01-text.md"
+        }
+      ]
+    },
+    {
+      "unique_id": "Vladimir-Sergeyevich-Kudashev-1833-1871-16",
+      "start_date": {
+        "year": 1857,
+        "month": 4,
+        "day": 8
+      },
+      "end_date": {
+        "year": 1857,
+        "month": 5,
+        "day": 1
+      },
+      "text": {
+        "headline": "On leave after asking to be discharged",
+        "text": "He changed his mind and came back to serve. Old Style date."
+      },
+      "person": "Vladimir Kudashev (father)",
+      "sources": [
+        {
+          "text": "service record",
+          "url": "https://koudacheff.github.io/#Life-Events/1863-03-17-leaves-the-army/01-text.md"
+        }
+      ]
+    },
+    {
+      "unique_id": "Vladimir-Sergeyevich-Kudashev-1833-1871-17",
+      "start_date": {
+        "year": 1857,
+        "month": 6,
+        "day": 6
+      },
+      "text": {
+        "headline": "On leave a second time, waiting for his discharge",
+        "text": "Old Style date."
+      },
+      "person": "Vladimir Kudashev (father)",
+      "sources": [
+        {
+          "text": "service record",
+          "url": "https://koudacheff.github.io/#Life-Events/1863-03-17-leaves-the-army/01-text.md"
+        }
+      ]
+    },
+    {
+      "unique_id": "Vladimir-Sergeyevich-Kudashev-1833-1871-03",
+      "start_date": {
+        "year": 1857,
+        "month": 7,
+        "day": 21
+      },
+      "text": {
+        "headline": "Leaves the army for the first time, as a lieutenant",
+        "text": ""
+      },
+      "person": "Vladimir Kudashev (father)",
+      "sources": [
+        {
+          "text": "service record",
+          "url": "https://koudacheff.github.io/#Life-Events/1863-03-17-leaves-the-army/01-text.md"
+        }
+      ]
+    },
+    {
+      "unique_id": "Vladimir-Sergeyevich-Kudashev-1833-1871-04",
+      "start_date": {
+        "year": 1858,
+        "month": 5,
+        "day": 1
+      },
+      "text": {
+        "headline": "His daughter Meletina born",
+        "text": ""
+      },
+      "person": "Vladimir Kudashev (father)",
+      "sources": [
+        {
+          "text": "service record",
+          "url": "https://koudacheff.github.io/#Life-Events/1863-03-17-leaves-the-army/01-text.md"
+        }
+      ]
+    },
+    {
+      "unique_id": "Vladimir-Sergeyevich-Kudashev-1833-1871-05",
+      "start_date": {
+        "year": 1861,
+        "month": 5,
+        "day": 28
+      },
+      "text": {
+        "headline": "His daughter Maria born",
+        "text": ""
+      },
+      "person": "Vladimir Kudashev (father)",
+      "sources": [
+        {
+          "text": "service record",
+          "url": "https://koudacheff.github.io/#Life-Events/1863-03-17-leaves-the-army/01-text.md"
+        }
+      ]
+    },
+    {
+      "unique_id": "Vladimir-Sergeyevich-Kudashev-1833-1871-06",
+      "start_date": {
+        "year": 1862,
+        "month": 1,
+        "day": 19
+      },
+      "text": {
+        "headline": "Rejoins the army, in the Kiev Hussar Regiment",
+        "text": ""
+      },
+      "person": "Vladimir Kudashev (father)",
+      "sources": [
+        {
+          "text": "service record",
+          "url": "https://koudacheff.github.io/#Life-Events/1863-03-17-leaves-the-army/01-text.md"
+        }
+      ]
+    },
+    {
+      "unique_id": "Vladimir-Sergeyevich-Kudashev-1833-1871-18",
+      "start_date": {
+        "year": 1862,
+        "month": 2,
+        "day": 1
+      },
+      "text": {
+        "headline": "Arrives at the staff of the Combined Cavalry Corps",
+        "text": "Old Style date."
+      },
+      "person": "Vladimir Kudashev (father)",
+      "sources": [
+        {
+          "text": "service record",
+          "url": "https://koudacheff.github.io/#Life-Events/1863-03-17-leaves-the-army/01-text.md"
+        }
+      ]
+    },
+    {
+      "unique_id": "Vladimir-Sergeyevich-Kudashev-1833-1871-19",
+      "start_date": {
+        "year": 1862,
+        "month": 3,
+        "day": 31
+      },
+      "text": {
+        "headline": "Appointed adjutant to the commander of the Combined Cavalry Corps",
+        "text": "Old Style date."
+      },
+      "person": "Vladimir Kudashev (father)",
+      "sources": [
+        {
+          "text": "service record",
+          "url": "https://koudacheff.github.io/#Life-Events/1863-03-17-leaves-the-army/01-text.md"
+        }
+      ]
+    },
+    {
+      "unique_id": "Vladimir-Sergeyevich-Kudashev-1833-1871-20",
+      "start_date": {
+        "year": 1862,
+        "month": 5,
+        "day": 1
+      },
+      "end_date": {
+        "year": 1862,
+        "month": 6,
+        "day": 19
+      },
+      "text": {
+        "headline": "On leave",
+        "text": "Given three months, and returned early. Old Style date."
+      },
+      "person": "Vladimir Kudashev (father)",
+      "sources": [
+        {
+          "text": "service record",
+          "url": "https://koudacheff.github.io/#Life-Events/1863-03-17-leaves-the-army/01-text.md"
+        }
+      ]
+    },
+    {
+      "unique_id": "Vladimir-Sergeyevich-Kudashev-1833-1871-21",
+      "start_date": {
+        "year": 1862,
+        "month": 6,
+        "day": 12
+      },
+      "text": {
+        "headline": "Promoted to lieutenant, and confirmed as adjutant",
+        "text": "Old Style date."
+      },
+      "person": "Vladimir Kudashev (father)",
+      "sources": [
+        {
+          "text": "service record",
+          "url": "https://koudacheff.github.io/#Life-Events/1863-03-17-leaves-the-army/01-text.md"
+        }
+      ]
+    },
+    {
+      "unique_id": "Vladimir-Sergeyevich-Kudashev-1833-1871-22",
+      "start_date": {
+        "year": 1863,
+        "month": 1,
+        "day": 17
+      },
+      "text": {
+        "headline": "On leave after asking again to be discharged",
+        "text": "Old Style date."
+      },
+      "person": "Vladimir Kudashev (father)",
+      "sources": [
+        {
+          "text": "service record",
+          "url": "https://koudacheff.github.io/#Life-Events/1863-03-17-leaves-the-army/01-text.md"
+        }
+      ]
+    },
+    {
+      "unique_id": "Vladimir-Sergeyevich-Kudashev-1833-1871-23",
+      "start_date": {
+        "year": 1863,
+        "month": 1,
+        "day": 31
+      },
+      "text": {
+        "headline": "His service record is drawn up",
+        "text": "It gives his rank as lieutenant. It lists his parents' estates, 18,000 desyatinas (about 48,600 acres) with 1,450 \"registered souls\", and his wife's, 725 desyatinas (about 1,960 acres) with 69. These were the male peasants, serfs until 1861. Old Style date."
+      },
+      "person": "Vladimir Kudashev (father)",
+      "sources": [
+        {
+          "text": "service record",
+          "url": "https://koudacheff.github.io/#Life-Events/1863-03-17-leaves-the-army/01-text.md"
+        }
+      ]
+    },
+    {
+      "unique_id": "Vladimir-Sergeyevich-Kudashev-1833-1871-07",
+      "start_date": {
+        "year": 1863,
+        "month": 3,
+        "day": 17
+      },
+      "text": {
+        "headline": "Vladimir Kudashev leaves the army",
+        "text": ""
+      },
+      "person": "Vladimir Kudashev (father)",
+      "record": "https://koudacheff.github.io/#Life-Events/1863-03-17-leaves-the-army/README-1863-03-17-leaves-the-army.md"
+    },
+    {
+      "unique_id": "Vladimir-Sergeyevich-Kudashev-1833-1871-08",
+      "start_date": {
+        "year": 1863,
+        "month": 9,
+        "day": 14
+      },
+      "text": {
+        "headline": "His son Sergei born in Kiev",
+        "text": ""
+      },
+      "person": "Vladimir Kudashev (father)",
+      "sources": [
+        {
+          "text": "Ferrand",
+          "url": "https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7"
+        },
+        {
+          "text": "Ikonnikov",
+          "url": "https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0016.jpg"
+        }
+      ]
+    },
+    {
+      "unique_id": "Vladimir-Sergeyevich-Kudashev-1833-1871-09",
+      "start_date": {
+        "year": 1866
+      },
+      "text": {
+        "headline": "A deputy in the Yelisavetgrad zemstvo",
+        "text": ""
+      },
+      "person": "Vladimir Kudashev (father)",
+      "sources": [
+        {
+          "text": "address-calendar for 1866",
+          "url": "https://rodovoyegnezdo.narod.ru/Kherson/Adres-kalendar_1866_zemelisavetgraduezd.htm"
+        }
+      ]
+    },
+    {
+      "unique_id": "Vladimir-Sergeyevich-Kudashev-1833-1871-10",
+      "start_date": {
+        "year": 1871,
+        "month": 10,
+        "day": 2
+      },
+      "text": {
+        "headline": "Dies in Kiev",
+        "text": ""
+      },
+      "person": "Vladimir Kudashev (father)",
+      "sources": [
+        {
+          "text": "VGD forum",
+          "url": "https://baza.vgd.ru/1/17728"
+        },
+        {
+          "text": "Ferrand",
+          "url": "https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7"
+        },
+        {
+          "text": "Ikonnikov",
+          "url": "https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0013.jpg"
+        }
+      ]
+    },
+    {
+      "unique_id": "Olga-Ericovna-von-Pistohlkors-1888-1963-01",
+      "start_date": {
+        "year": 1888,
+        "month": 10,
+        "day": 8
+      },
+      "text": {
+        "headline": "Born",
+        "text": "20 October, New Style"
+      },
+      "person": "Olga von Pistohlkors (second wife)",
+      "sources": [
+        {
+          "text": "certificate of 1905",
+          "url": "https://koudacheff.github.io/#Life-Events/1905-05-17-certificate-of-nobility/01-text.md"
+        },
+        {
+          "text": "Ferrand",
+          "url": "https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7"
+        }
+      ]
+    },
+    {
+      "unique_id": "Olga-Ericovna-von-Pistohlkors-1888-1963-02",
+      "start_date": {
+        "year": 1905,
+        "month": 5,
+        "day": 17
+      },
+      "text": {
+        "headline": "Certificate of nobility for Olga von Pistohlkors",
+        "text": ""
+      },
+      "person": "Olga von Pistohlkors (second wife)",
+      "record": "https://koudacheff.github.io/#Life-Events/1905-05-17-certificate-of-nobility/README-1905-05-17-certificate-of-nobility.md"
+    },
+    {
+      "unique_id": "Olga-Ericovna-von-Pistohlkors-1888-1963-03",
+      "start_date": {
+        "year": 1906,
+        "month": 11,
+        "day": 12
+      },
+      "text": {
+        "headline": "Marries Count Alexander Kreutz in St. Petersburg",
+        "text": "Source note: Wikipedia gives the year"
+      },
+      "person": "Olga von Pistohlkors (second wife)",
+      "sources": [
+        {
+          "text": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Princess_Olga_Paley"
+        }
+      ]
+    },
+    {
+      "unique_id": "Olga-Ericovna-von-Pistohlkors-1888-1963-04",
+      "start_date": {
+        "year": 1907,
+        "month": 11
+      },
+      "text": {
+        "headline": "Her son, Count Alexander von Kreutz, born in St. Petersburg",
+        "text": ""
+      },
+      "person": "Olga von Pistohlkors (second wife)",
+      "sources": [
+        {
+          "text": "Geni",
+          "url": "https://www.geni.com/family-tree/index/6000000011061376426"
+        }
+      ]
+    },
+    {
+      "unique_id": "Olga-Ericovna-von-Pistohlkors-1888-1963-05",
+      "start_date": {
+        "year": 1917,
+        "month": 4
+      },
+      "text": {
+        "headline": "Decides to leave for Sweden with her son",
+        "text": ""
+      },
+      "person": "Olga von Pistohlkors (second wife)",
+      "sources": [
+        {
+          "text": "Memories of Russia, chapter XI",
+          "url": "https://koudacheff.github.io/#Wiki/Olga-Valerianovna-Paley-1865-1929/souvenirs-de-russie/memories-of-russia.md"
+        }
+      ]
+    },
+    {
+      "unique_id": "Olga-Ericovna-von-Pistohlkors-1888-1963-06",
+      "start_date": {
+        "year": 1919,
+        "month": 11
+      },
+      "text": {
+        "headline": "Meets her mother again in Paris",
+        "text": ""
+      },
+      "person": "Olga von Pistohlkors (second wife)",
+      "sources": [
+        {
+          "text": "Memories of Russia, chapter XI",
+          "url": "https://koudacheff.github.io/#Wiki/Olga-Valerianovna-Paley-1865-1929/souvenirs-de-russie/memories-of-russia.md"
+        }
+      ]
+    },
+    {
+      "unique_id": "Olga-Ericovna-von-Pistohlkors-1888-1963-07",
+      "start_date": {
+        "year": 1922
+      },
+      "text": {
+        "headline": "Group photograph in Florence",
+        "text": ""
+      },
+      "person": "Olga von Pistohlkors (second wife)",
+      "record": "https://koudacheff.github.io/#Life-Events/1922-group-photograph-in-florence/README-1922-group-photograph-in-florence.md"
+    },
+    {
+      "unique_id": "Olga-Ericovna-von-Pistohlkors-1888-1963-08",
+      "start_date": {
+        "year": 1922,
+        "month": 4,
+        "day": 23
+      },
+      "text": {
+        "headline": "Wedding of Prince Serge Koudacheff and Olga von Pistohlkors",
+        "text": ""
+      },
+      "person": "Olga von Pistohlkors (second wife)",
+      "record": "https://koudacheff.github.io/#Life-Events/1922-04-23-wedding-in-florence/README-1922-04-23-wedding-in-florence.md"
+    },
+    {
+      "unique_id": "Olga-Ericovna-von-Pistohlkors-1888-1963-09",
+      "start_date": {
+        "year": 1922,
+        "month": 5,
+        "day": 22
+      },
+      "text": {
+        "headline": "Civil marriage of Prince Serge Koudacheff and Olga von Pistohlkors",
+        "text": ""
+      },
+      "person": "Olga von Pistohlkors (second wife)",
+      "record": "https://koudacheff.github.io/#Life-Events/1922-05-22-civil-marriage/README-1922-05-22-civil-marriage.md"
+    },
+    {
+      "unique_id": "Olga-Ericovna-von-Pistohlkors-1888-1963-10",
+      "start_date": {
+        "year": 1923
+      },
+      "text": {
+        "headline": "Photograph album, 1923",
+        "text": ""
+      },
+      "person": "Olga von Pistohlkors (second wife)",
+      "record": "https://koudacheff.github.io/#Life-Events/1923-villa-granduchessa-album/README-1923-villa-granduchessa-album.md"
+    },
+    {
+      "unique_id": "Olga-Ericovna-von-Pistohlkors-1888-1963-11",
+      "start_date": {
+        "year": 1923,
+        "month": 3
+      },
+      "text": {
+        "headline": "Princess Paley gives Olga her memoir",
+        "text": ""
+      },
+      "person": "Olga von Pistohlkors (second wife)",
+      "record": "https://koudacheff.github.io/#Life-Events/1923-03-souvenirs-de-russie/README-1923-03-souvenirs-de-russie.md"
+    },
+    {
+      "unique_id": "Olga-Ericovna-von-Pistohlkors-1888-1963-12",
+      "start_date": {
+        "year": 1926
+      },
+      "text": {
+        "headline": "Olga von Pistohlkors at Aix-les-Bains",
+        "text": ""
+      },
+      "person": "Olga von Pistohlkors (second wife)",
+      "record": "https://koudacheff.github.io/#Life-Events/1926-aix-les-bains/README-1926-aix-les-bains.md"
+    },
+    {
+      "unique_id": "Olga-Ericovna-von-Pistohlkors-1888-1963-13",
+      "start_date": {
+        "year": 1926,
+        "month": 2,
+        "day": 4
+      },
+      "text": {
+        "headline": "Birth and baptism of Olga Koudacheff",
+        "text": ""
+      },
+      "person": "Olga von Pistohlkors (second wife)",
+      "record": "https://koudacheff.github.io/#Life-Events/1926-02-04-birth-of-olga/README-1926-02-04-birth-of-olga.md"
+    },
+    {
+      "unique_id": "Olga-Ericovna-von-Pistohlkors-1888-1963-14",
+      "start_date": {
+        "year": 1927,
+        "month": 8
+      },
+      "text": {
+        "headline": "Olga and her daughter at Biarritz",
+        "text": ""
+      },
+      "person": "Olga von Pistohlkors (second wife)",
+      "record": "https://koudacheff.github.io/#Life-Events/1927-08-biarritz/README-1927-08-biarritz.md"
+    },
+    {
+      "unique_id": "Olga-Ericovna-von-Pistohlkors-1888-1963-15",
+      "start_date": {
+        "year": 1929,
+        "month": 11,
+        "day": 2
+      },
+      "text": {
+        "headline": "Her mother dies in Paris",
+        "text": ""
+      },
+      "person": "Olga von Pistohlkors (second wife)",
+      "sources": [
+        {
+          "text": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Princess_Olga_Paley"
+        }
+      ]
+    },
+    {
+      "unique_id": "Olga-Ericovna-von-Pistohlkors-1888-1963-16",
+      "start_date": {
+        "year": 1931
+      },
+      "text": {
+        "headline": "Prince Serge Koudacheff with his wife and daughter",
+        "text": ""
+      },
+      "person": "Olga von Pistohlkors (second wife)",
+      "record": "https://koudacheff.github.io/#Life-Events/1931-family-portrait/README-1931-family-portrait.md"
+    },
+    {
+      "unique_id": "Olga-Ericovna-von-Pistohlkors-1888-1963-17",
+      "start_date": {
+        "year": 1931,
+        "month": 12,
+        "day": 9
+      },
+      "text": {
+        "headline": "First will of Prince Serge Koudacheff",
+        "text": ""
+      },
+      "person": "Olga von Pistohlkors (second wife)",
+      "record": "https://koudacheff.github.io/#Life-Events/1931-12-09-first-will/README-1931-12-09-first-will.md"
+    },
+    {
+      "unique_id": "Olga-Ericovna-von-Pistohlkors-1888-1963-18",
+      "start_date": {
+        "year": 1932,
+        "month": 10,
+        "day": 15
+      },
+      "text": {
+        "headline": "Last will of Prince Serge Koudacheff",
+        "text": ""
+      },
+      "person": "Olga von Pistohlkors (second wife)",
+      "record": "https://koudacheff.github.io/#Life-Events/1932-10-15-last-will/README-1932-10-15-last-will.md"
+    },
+    {
+      "unique_id": "Olga-Ericovna-von-Pistohlkors-1888-1963-19",
+      "start_date": {
+        "year": 1933,
+        "month": 2,
+        "day": 27
+      },
+      "text": {
+        "headline": "Her husband dies in Florence",
+        "text": ""
+      },
+      "person": "Olga von Pistohlkors (second wife)",
+      "sources": [
+        {
+          "text": "Ferrand",
+          "url": "https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7"
+        },
+        {
+          "text": "Ikonnikov",
+          "url": "https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0016.jpg"
+        }
+      ]
+    },
+    {
+      "unique_id": "Olga-Ericovna-von-Pistohlkors-1888-1963-20",
+      "start_date": {
+        "year": 1963,
+        "month": 8,
+        "day": 18
+      },
+      "text": {
+        "headline": "Dies in Rome",
+        "text": ""
+      },
+      "person": "Olga von Pistohlkors (second wife)",
+      "sources": [
+        {
+          "text": "Ferrand",
+          "url": "https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7"
+        }
+      ]
+    },
+    {
+      "unique_id": "Olga-Valerianovna-Paley-1865-1929-01",
+      "start_date": {
+        "year": 1865,
+        "month": 12,
+        "day": 2
+      },
+      "text": {
+        "headline": "Born in St. Petersburg",
+        "text": ""
+      },
+      "person": "Princess Paley (mother-in-law)",
+      "sources": [
+        {
+          "text": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Princess_Olga_Paley"
+        }
+      ]
+    },
+    {
+      "unique_id": "Olga-Valerianovna-Paley-1865-1929-02",
+      "start_date": {
+        "year": 1884,
+        "month": 5,
+        "day": 30
+      },
+      "text": {
+        "headline": "Marries Erich von Pistohlkors",
+        "text": "Source note: Wikipedia gives the year"
+      },
+      "person": "Princess Paley (mother-in-law)",
+      "sources": [
+        {
+          "text": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Princess_Olga_Paley"
+        }
+      ]
+    },
+    {
+      "unique_id": "Olga-Valerianovna-Paley-1865-1929-03",
+      "start_date": {
+        "year": 1888,
+        "month": 10,
+        "day": 8
+      },
+      "text": {
+        "headline": "Her daughter Olga born",
+        "text": ""
+      },
+      "person": "Princess Paley (mother-in-law)",
+      "sources": [
+        {
+          "text": "certificate of 1905",
+          "url": "https://koudacheff.github.io/#Life-Events/1905-05-17-certificate-of-nobility/01-text.md"
+        }
+      ]
+    },
+    {
+      "unique_id": "Olga-Valerianovna-Paley-1865-1929-04",
+      "start_date": {
+        "year": 1897,
+        "month": 1,
+        "day": 9
+      },
+      "text": {
+        "headline": "Her son Vladimir born",
+        "text": "New Style. Source note: Wikipedia gives the month"
+      },
+      "person": "Princess Paley (mother-in-law)",
+      "sources": [
+        {
+          "text": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Grand_Duke_Paul_Alexandrovich_of_Russia"
+        }
+      ]
+    },
+    {
+      "unique_id": "Olga-Valerianovna-Paley-1865-1929-05",
+      "start_date": {
+        "year": 1902,
+        "month": 10,
+        "day": 10
+      },
+      "text": {
+        "headline": "Marries Grand Duke Paul in Livorno",
+        "text": ""
+      },
+      "person": "Princess Paley (mother-in-law)",
+      "sources": [
+        {
+          "text": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Grand_Duke_Paul_Alexandrovich_of_Russia"
+        }
+      ]
+    },
+    {
+      "unique_id": "Olga-Valerianovna-Paley-1865-1929-06",
+      "start_date": {
+        "year": 1904
+      },
+      "text": {
+        "headline": "Made Countess von Hohenfelsen",
+        "text": ""
+      },
+      "person": "Princess Paley (mother-in-law)",
+      "sources": [
+        {
+          "text": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Princess_Olga_Paley"
+        }
+      ]
+    },
+    {
+      "unique_id": "Olga-Valerianovna-Paley-1865-1929-07",
+      "start_date": {
+        "year": 1914,
+        "month": 5
+      },
+      "text": {
+        "headline": "Moves into the new house at Tsarskoe Selo",
+        "text": ""
+      },
+      "person": "Princess Paley (mother-in-law)",
+      "sources": [
+        {
+          "text": "Memories of Russia, chapter I",
+          "url": "https://koudacheff.github.io/#Wiki/Olga-Valerianovna-Paley-1865-1929/souvenirs-de-russie/memories-of-russia.md"
+        }
+      ]
+    },
+    {
+      "unique_id": "Olga-Valerianovna-Paley-1865-1929-08",
+      "start_date": {
+        "year": 1915
+      },
+      "text": {
+        "headline": "Made Princess Paley",
+        "text": ""
+      },
+      "person": "Princess Paley (mother-in-law)",
+      "sources": [
+        {
+          "text": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Princess_Olga_Paley"
+        }
+      ]
+    },
+    {
+      "unique_id": "Olga-Valerianovna-Paley-1865-1929-09",
+      "start_date": {
+        "year": 1918,
+        "month": 7,
+        "day": 18
+      },
+      "text": {
+        "headline": "Her son Vladimir killed at Alapayevsk",
+        "text": "New Style"
+      },
+      "person": "Princess Paley (mother-in-law)",
+      "sources": [
+        {
+          "text": "Memories of Russia, chapter XXVI",
+          "url": "https://koudacheff.github.io/#Wiki/Olga-Valerianovna-Paley-1865-1929/souvenirs-de-russie/memories-of-russia.md"
+        }
+      ]
+    },
+    {
+      "unique_id": "Olga-Valerianovna-Paley-1865-1929-10",
+      "start_date": {
+        "year": 1919,
+        "month": 1,
+        "day": 30
+      },
+      "text": {
+        "headline": "Grand Duke Paul shot in Petrograd",
+        "text": "New Style"
+      },
+      "person": "Princess Paley (mother-in-law)",
+      "sources": [
+        {
+          "text": "Memories of Russia, chapter XXXIX",
+          "url": "https://koudacheff.github.io/#Wiki/Olga-Valerianovna-Paley-1865-1929/souvenirs-de-russie/memories-of-russia.md"
+        }
+      ]
+    },
+    {
+      "unique_id": "Olga-Valerianovna-Paley-1865-1929-11",
+      "start_date": {
+        "year": 1919,
+        "month": 2
+      },
+      "text": {
+        "headline": "Escapes to Finland",
+        "text": ""
+      },
+      "person": "Princess Paley (mother-in-law)",
+      "sources": [
+        {
+          "text": "Memories of Russia, chapter XLI",
+          "url": "https://koudacheff.github.io/#Wiki/Olga-Valerianovna-Paley-1865-1929/souvenirs-de-russie/memories-of-russia.md"
+        }
+      ]
+    },
+    {
+      "unique_id": "Olga-Valerianovna-Paley-1865-1929-12",
+      "start_date": {
+        "year": 1919,
+        "month": 11
+      },
+      "text": {
+        "headline": "In Paris, meets her daughter Olga again",
+        "text": ""
+      },
+      "person": "Princess Paley (mother-in-law)",
+      "sources": [
+        {
+          "text": "Memories of Russia, chapter XI",
+          "url": "https://koudacheff.github.io/#Wiki/Olga-Valerianovna-Paley-1865-1929/souvenirs-de-russie/memories-of-russia.md"
+        }
+      ]
+    },
+    {
+      "unique_id": "Olga-Valerianovna-Paley-1865-1929-13",
+      "start_date": {
+        "year": 1922
+      },
+      "text": {
+        "headline": "Group photograph in Florence",
+        "text": ""
+      },
+      "person": "Princess Paley (mother-in-law)",
+      "record": "https://koudacheff.github.io/#Life-Events/1922-group-photograph-in-florence/README-1922-group-photograph-in-florence.md"
+    },
+    {
+      "unique_id": "Olga-Valerianovna-Paley-1865-1929-14",
+      "start_date": {
+        "year": 1923,
+        "month": 3
+      },
+      "text": {
+        "headline": "Princess Paley gives Olga her memoir",
+        "text": ""
+      },
+      "person": "Princess Paley (mother-in-law)",
+      "record": "https://koudacheff.github.io/#Life-Events/1923-03-souvenirs-de-russie/README-1923-03-souvenirs-de-russie.md"
+    },
+    {
+      "unique_id": "Olga-Valerianovna-Paley-1865-1929-15",
+      "start_date": {
+        "year": 1926,
+        "month": 2,
+        "day": 4
+      },
+      "text": {
+        "headline": "Birth and baptism of Olga Koudacheff",
+        "text": ""
+      },
+      "person": "Princess Paley (mother-in-law)",
+      "record": "https://koudacheff.github.io/#Life-Events/1926-02-04-birth-of-olga/README-1926-02-04-birth-of-olga.md"
+    },
+    {
+      "unique_id": "Olga-Valerianovna-Paley-1865-1929-16",
+      "start_date": {
+        "year": 1929,
+        "month": 11,
+        "day": 2
+      },
+      "text": {
+        "headline": "Dies in Paris",
+        "text": ""
+      },
+      "person": "Princess Paley (mother-in-law)",
+      "sources": [
+        {
+          "text": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Princess_Olga_Paley"
+        }
+      ]
+    },
+    {
+      "unique_id": "Maria-Sergeyevna-Kudasheva-1896-1990-01",
+      "start_date": {
+        "year": 1895,
+        "month": 4,
+        "day": 7
+      },
+      "text": {
+        "headline": "Born in St. Petersburg",
+        "text": "Some sources give 1896"
+      },
+      "person": "Myra Koudacheff (daughter)",
+      "sources": [
+        {
+          "text": "Ferrand",
+          "url": "https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7"
+        },
+        {
+          "text": "Ikonnikov",
+          "url": "https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0019.jpg"
+        }
+      ]
+    },
+    {
+      "unique_id": "Maria-Sergeyevna-Kudasheva-1896-1990-02",
+      "start_date": {
+        "year": 1917
+      },
+      "text": {
+        "headline": "Escapes from Petrograd to Sweden with her parents and brother",
+        "text": ""
+      },
+      "person": "Myra Koudacheff (daughter)",
+      "sources": [
+        {
+          "text": "Restless Blood, chapter 1",
+          "url": "https://www.mesoweb.org/publications/Blom/RestlessBlood.lores.pdf"
+        }
+      ]
+    },
+    {
+      "unique_id": "Maria-Sergeyevna-Kudasheva-1896-1990-03",
+      "start_date": {
+        "year": 1918,
+        "month": 11,
+        "day": 2
+      },
+      "text": {
+        "headline": "Engagement to Norman Armour announced in The New York Times",
+        "text": ""
+      },
+      "person": "Myra Koudacheff (daughter)",
+      "record": "https://koudacheff.github.io/#Life-Events/1918-11-02-engagement-announced/README-1918-11-02-engagement-announced.md"
+    },
+    {
+      "unique_id": "Maria-Sergeyevna-Kudasheva-1896-1990-04",
+      "start_date": {
+        "year": 1919,
+        "month": 2,
+        "day": 2
+      },
+      "text": {
+        "headline": "Marries Norman Armour in Stockholm",
+        "text": ""
+      },
+      "person": "Myra Koudacheff (daughter)",
+      "sources": [
+        {
+          "text": "Ferrand",
+          "url": "https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7"
+        }
+      ]
+    },
+    {
+      "unique_id": "Maria-Sergeyevna-Kudasheva-1896-1990-05",
+      "start_date": {
+        "year": 1920,
+        "month": 2,
+        "day": 10
+      },
+      "text": {
+        "headline": "Her son, Norman Armour Jr., born in Brussels",
+        "text": ""
+      },
+      "person": "Myra Koudacheff (daughter)",
+      "sources": [
+        {
+          "text": "Ferrand",
+          "url": "https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7"
+        }
+      ]
+    },
+    {
+      "unique_id": "Maria-Sergeyevna-Kudasheva-1896-1990-06",
+      "start_date": {
+        "year": 1931,
+        "month": 12,
+        "day": 9
+      },
+      "text": {
+        "headline": "First will of Prince Serge Koudacheff",
+        "text": ""
+      },
+      "person": "Myra Koudacheff (daughter)",
+      "record": "https://koudacheff.github.io/#Life-Events/1931-12-09-first-will/README-1931-12-09-first-will.md"
+    },
+    {
+      "unique_id": "Maria-Sergeyevna-Kudasheva-1896-1990-07",
+      "start_date": {
+        "year": 1932
+      },
+      "text": {
+        "headline": "To Port-au-Prince, where her husband is U.S. Minister to Haiti",
+        "text": ""
+      },
+      "person": "Myra Koudacheff (daughter)",
+      "sources": [
+        {
+          "text": "State Department",
+          "url": "https://history.state.gov/departmenthistory/people/armour-norman"
+        }
+      ]
+    },
+    {
+      "unique_id": "Maria-Sergeyevna-Kudasheva-1896-1990-08",
+      "start_date": {
+        "year": 1932,
+        "month": 10,
+        "day": 15
+      },
+      "text": {
+        "headline": "Last will of Prince Serge Koudacheff",
+        "text": ""
+      },
+      "person": "Myra Koudacheff (daughter)",
+      "record": "https://koudacheff.github.io/#Life-Events/1932-10-15-last-will/README-1932-10-15-last-will.md"
+    },
+    {
+      "unique_id": "Maria-Sergeyevna-Kudasheva-1896-1990-09",
+      "start_date": {
+        "year": 1933,
+        "month": 2,
+        "day": 27
+      },
+      "text": {
+        "headline": "Her father dies in Florence",
+        "text": ""
+      },
+      "person": "Myra Koudacheff (daughter)",
+      "sources": [
+        {
+          "text": "Ferrand",
+          "url": "https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7"
+        },
+        {
+          "text": "Ikonnikov",
+          "url": "https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0016.jpg"
+        }
+      ]
+    },
+    {
+      "unique_id": "Maria-Sergeyevna-Kudasheva-1896-1990-10",
+      "start_date": {
+        "year": 1935
+      },
+      "text": {
+        "headline": "To Ottawa, where her husband is U.S. Minister to Canada",
+        "text": ""
+      },
+      "person": "Myra Koudacheff (daughter)",
+      "sources": [
+        {
+          "text": "State Department",
+          "url": "https://history.state.gov/departmenthistory/people/armour-norman"
+        }
+      ]
+    },
+    {
+      "unique_id": "Maria-Sergeyevna-Kudasheva-1896-1990-11",
+      "start_date": {
+        "year": 1938
+      },
+      "text": {
+        "headline": "To Santiago, where her husband is U.S. Ambassador to Chile",
+        "text": ""
+      },
+      "person": "Myra Koudacheff (daughter)",
+      "sources": [
+        {
+          "text": "State Department",
+          "url": "https://history.state.gov/departmenthistory/people/armour-norman"
+        }
+      ]
+    },
+    {
+      "unique_id": "Maria-Sergeyevna-Kudasheva-1896-1990-12",
+      "start_date": {
+        "year": 1939
+      },
+      "text": {
+        "headline": "To Buenos Aires, where her husband is U.S. Ambassador to Argentina",
+        "text": ""
+      },
+      "person": "Myra Koudacheff (daughter)",
+      "sources": [
+        {
+          "text": "State Department",
+          "url": "https://history.state.gov/departmenthistory/people/armour-norman"
+        }
+      ]
+    },
+    {
+      "unique_id": "Maria-Sergeyevna-Kudasheva-1896-1990-13",
+      "start_date": {
+        "year": 1944,
+        "month": 12,
+        "day": 15
+      },
+      "text": {
+        "headline": "Her husband appointed U.S. Ambassador to Spain",
+        "text": ""
+      },
+      "person": "Myra Koudacheff (daughter)",
+      "sources": [
+        {
+          "text": "State Department",
+          "url": "https://history.state.gov/departmenthistory/people/armour-norman"
+        }
+      ]
+    },
+    {
+      "unique_id": "Maria-Sergeyevna-Kudasheva-1896-1990-14",
+      "start_date": {
+        "year": 1950
+      },
+      "text": {
+        "headline": "Her husband appointed U.S. Ambassador to Venezuela",
+        "text": ""
+      },
+      "person": "Myra Koudacheff (daughter)",
+      "sources": [
+        {
+          "text": "State Department",
+          "url": "https://history.state.gov/departmenthistory/people/armour-norman"
+        }
+      ]
+    },
+    {
+      "unique_id": "Maria-Sergeyevna-Kudasheva-1896-1990-15",
+      "start_date": {
+        "year": 1954
+      },
+      "text": {
+        "headline": "Her husband appointed U.S. Ambassador to Guatemala",
+        "text": ""
+      },
+      "person": "Myra Koudacheff (daughter)",
+      "sources": [
+        {
+          "text": "State Department",
+          "url": "https://history.state.gov/departmenthistory/people/armour-norman"
+        }
+      ]
+    },
+    {
+      "unique_id": "Maria-Sergeyevna-Kudasheva-1896-1990-16",
+      "start_date": {
+        "year": 1982,
+        "month": 9,
+        "day": 27
+      },
+      "text": {
+        "headline": "Her husband dies",
+        "text": ""
+      },
+      "person": "Myra Koudacheff (daughter)",
+      "sources": [
+        {
+          "text": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Norman_Armour"
+        }
+      ]
+    },
+    {
+      "unique_id": "Maria-Sergeyevna-Kudasheva-1896-1990-17",
+      "start_date": {
+        "year": 1984
+      },
+      "text": {
+        "headline": "Gives her husband's papers to Princeton University",
+        "text": ""
+      },
+      "person": "Myra Koudacheff (daughter)",
+      "sources": [
+        {
+          "text": "Norman Armour Papers",
+          "url": "https://findingaids.princeton.edu/catalog/MC028"
+        }
+      ]
+    },
+    {
+      "unique_id": "Maria-Sergeyevna-Kudasheva-1896-1990-18",
+      "start_date": {
+        "year": 1990,
+        "month": 9,
+        "day": 15
+      },
+      "text": {
+        "headline": "Dies in New York",
+        "text": "Source note: Restless Blood, chapter 1 and Ferrand give the year"
+      },
+      "person": "Myra Koudacheff (daughter)",
+      "sources": [
+        {
+          "text": "Restless Blood, chapter 1",
+          "url": "https://www.mesoweb.org/publications/Blom/RestlessBlood.lores.pdf"
+        },
+        {
+          "text": "Ferrand",
+          "url": "https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7"
+        }
+      ]
+    },
+    {
+      "unique_id": "Sergei-Sergeyevich-Kudashev-1901-1991-01",
+      "start_date": {
+        "year": 1901,
+        "month": 10,
+        "day": 15
+      },
+      "text": {
+        "headline": "Born in St. Petersburg",
+        "text": "Ferrand gives 2 October, which is 15 October in the New Style, and Ikonnikov gives 20 October"
+      },
+      "person": "Serge the younger (son)",
+      "sources": [
+        {
+          "text": "Ferrand",
+          "url": "https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7"
+        },
+        {
+          "text": "Ikonnikov",
+          "url": "https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0019.jpg"
+        }
+      ]
+    },
+    {
+      "unique_id": "Sergei-Sergeyevich-Kudashev-1901-1991-02",
+      "start_date": {
+        "year": 1904,
+        "month": 10
+      },
+      "text": {
+        "headline": "In Florence with his parents because of his poor health",
+        "text": ""
+      },
+      "person": "Serge the younger (son)",
+      "sources": [
+        {
+          "text": "research notes",
+          "url": "https://koudacheff.github.io/#Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/additional-notes-not-in-README.md"
+        }
+      ]
+    },
+    {
+      "unique_id": "Sergei-Sergeyevich-Kudashev-1901-1991-03",
+      "start_date": {
+        "year": 1917
+      },
+      "text": {
+        "headline": "Escapes from Petrograd to Sweden with his parents and sister",
+        "text": ""
+      },
+      "person": "Serge the younger (son)",
+      "sources": [
+        {
+          "text": "Restless Blood, chapter 1",
+          "url": "https://www.mesoweb.org/publications/Blom/RestlessBlood.lores.pdf"
+        }
+      ]
+    },
+    {
+      "unique_id": "Sergei-Sergeyevich-Kudashev-1901-1991-04",
+      "start_date": {
+        "year": 1920,
+        "month": 1,
+        "day": 26
+      },
+      "text": {
+        "headline": "His mother dies in Paris",
+        "text": ""
+      },
+      "person": "Serge the younger (son)",
+      "sources": [
+        {
+          "text": "Ferrand",
+          "url": "https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7"
+        },
+        {
+          "text": "Ikonnikov",
+          "url": "https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0016.jpg"
+        }
+      ]
+    },
+    {
+      "unique_id": "Sergei-Sergeyevich-Kudashev-1901-1991-05",
+      "start_date": {
+        "year": 1926,
+        "month": 2,
+        "day": 4
+      },
+      "text": {
+        "headline": "Birth and baptism of Olga Koudacheff",
+        "text": ""
+      },
+      "person": "Serge the younger (son)",
+      "record": "https://koudacheff.github.io/#Life-Events/1926-02-04-birth-of-olga/README-1926-02-04-birth-of-olga.md"
+    },
+    {
+      "unique_id": "Sergei-Sergeyevich-Kudashev-1901-1991-06",
+      "start_date": {
+        "year": 1926,
+        "month": 9,
+        "day": 3
+      },
+      "text": {
+        "headline": "Italy recognizes his father's title, to pass to the eldest son",
+        "text": ""
+      },
+      "person": "Serge the younger (son)",
+      "record": "https://koudacheff.github.io/#Life-Events/1926-09-03-italian-recognition-of-title/README-1926-09-03-italian-recognition-of-title.md"
+    },
+    {
+      "unique_id": "Sergei-Sergeyevich-Kudashev-1901-1991-07",
+      "start_date": {
+        "year": 1931,
+        "month": 12,
+        "day": 9
+      },
+      "text": {
+        "headline": "First will of Prince Serge Koudacheff",
+        "text": ""
+      },
+      "person": "Serge the younger (son)",
+      "record": "https://koudacheff.github.io/#Life-Events/1931-12-09-first-will/README-1931-12-09-first-will.md"
+    },
+    {
+      "unique_id": "Sergei-Sergeyevich-Kudashev-1901-1991-08",
+      "start_date": {
+        "year": 1932,
+        "month": 10,
+        "day": 15
+      },
+      "text": {
+        "headline": "Last will of Prince Serge Koudacheff",
+        "text": ""
+      },
+      "person": "Serge the younger (son)",
+      "record": "https://koudacheff.github.io/#Life-Events/1932-10-15-last-will/README-1932-10-15-last-will.md"
+    },
+    {
+      "unique_id": "Sergei-Sergeyevich-Kudashev-1901-1991-09",
+      "start_date": {
+        "year": 1933,
+        "month": 2,
+        "day": 27
+      },
+      "text": {
+        "headline": "His father dies in Florence",
+        "text": ""
+      },
+      "person": "Serge the younger (son)",
+      "sources": [
+        {
+          "text": "Ferrand",
+          "url": "https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7"
+        },
+        {
+          "text": "Ikonnikov",
+          "url": "https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0016.jpg"
+        }
+      ]
+    },
+    {
+      "unique_id": "Sergei-Sergeyevich-Kudashev-1901-1991-10",
+      "start_date": {
+        "year": 1962,
+        "month": 5,
+        "day": 26
+      },
+      "text": {
+        "headline": "Marries Maria del Pilar Robert at Palamós, Spain",
+        "text": ""
+      },
+      "person": "Serge the younger (son)",
+      "sources": [
+        {
+          "text": "Ferrand",
+          "url": "https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7"
+        }
+      ]
+    },
+    {
+      "unique_id": "Sergei-Sergeyevich-Kudashev-1901-1991-11",
+      "start_date": {
+        "year": 1991,
+        "month": 4,
+        "day": 14
+      },
+      "text": {
+        "headline": "Dies in Girona, Spain",
+        "text": ""
+      },
+      "person": "Serge the younger (son)",
+      "sources": [
+        {
+          "text": "Ferrand",
+          "url": "https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7"
+        }
+      ]
+    },
+    {
+      "unique_id": "Olga-Sergeyevna-Kudasheva-Pela-1926-unknown-01",
+      "start_date": {
+        "year": 1926,
+        "month": 2,
+        "day": 4
+      },
+      "text": {
+        "headline": "Birth and baptism of Olga Koudacheff",
+        "text": ""
+      },
+      "person": "Olga Koudacheff Pelà (daughter)",
+      "record": "https://koudacheff.github.io/#Life-Events/1926-02-04-birth-of-olga/README-1926-02-04-birth-of-olga.md"
+    },
+    {
+      "unique_id": "Olga-Sergeyevna-Kudasheva-Pela-1926-unknown-02",
+      "start_date": {
+        "year": 1927,
+        "month": 8
+      },
+      "text": {
+        "headline": "Olga and her daughter at Biarritz",
+        "text": ""
+      },
+      "person": "Olga Koudacheff Pelà (daughter)",
+      "record": "https://koudacheff.github.io/#Life-Events/1927-08-biarritz/README-1927-08-biarritz.md"
+    },
+    {
+      "unique_id": "Olga-Sergeyevna-Kudasheva-Pela-1926-unknown-03",
+      "start_date": {
+        "year": 1928
+      },
+      "text": {
+        "headline": "Spring in Florence",
+        "text": ""
+      },
+      "person": "Olga Koudacheff Pelà (daughter)",
+      "record": "https://koudacheff.github.io/#Life-Events/1928-spring-in-florence/README-1928-spring-in-florence.md"
+    },
+    {
+      "unique_id": "Olga-Sergeyevna-Kudasheva-Pela-1926-unknown-04",
+      "start_date": {
+        "year": 1931
+      },
+      "text": {
+        "headline": "Prince Serge Koudacheff with his wife and daughter",
+        "text": ""
+      },
+      "person": "Olga Koudacheff Pelà (daughter)",
+      "record": "https://koudacheff.github.io/#Life-Events/1931-family-portrait/README-1931-family-portrait.md"
+    },
+    {
+      "unique_id": "Olga-Sergeyevna-Kudasheva-Pela-1926-unknown-05",
+      "start_date": {
+        "year": 1931,
+        "month": 12,
+        "day": 9
+      },
+      "text": {
+        "headline": "First will of Prince Serge Koudacheff",
+        "text": ""
+      },
+      "person": "Olga Koudacheff Pelà (daughter)",
+      "record": "https://koudacheff.github.io/#Life-Events/1931-12-09-first-will/README-1931-12-09-first-will.md"
+    },
+    {
+      "unique_id": "Olga-Sergeyevna-Kudasheva-Pela-1926-unknown-06",
+      "start_date": {
+        "year": 1932,
+        "month": 8
+      },
+      "text": {
+        "headline": "Olga Koudacheff at Vallombrosa",
+        "text": ""
+      },
+      "person": "Olga Koudacheff Pelà (daughter)",
+      "record": "https://koudacheff.github.io/#Life-Events/1932-08-vallombrosa/README-1932-08-vallombrosa.md"
+    },
+    {
+      "unique_id": "Olga-Sergeyevna-Kudasheva-Pela-1926-unknown-07",
+      "start_date": {
+        "year": 1932,
+        "month": 10,
+        "day": 15
+      },
+      "text": {
+        "headline": "Last will of Prince Serge Koudacheff",
+        "text": ""
+      },
+      "person": "Olga Koudacheff Pelà (daughter)",
+      "record": "https://koudacheff.github.io/#Life-Events/1932-10-15-last-will/README-1932-10-15-last-will.md"
+    },
+    {
+      "unique_id": "Olga-Sergeyevna-Kudasheva-Pela-1926-unknown-08",
+      "start_date": {
+        "year": 1933,
+        "month": 2,
+        "day": 27
+      },
+      "text": {
+        "headline": "Her father dies in Florence",
+        "text": ""
+      },
+      "person": "Olga Koudacheff Pelà (daughter)",
+      "sources": [
+        {
+          "text": "Ferrand",
+          "url": "https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7"
+        },
+        {
+          "text": "Ikonnikov",
+          "url": "https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0016.jpg"
+        }
+      ]
+    },
+    {
+      "unique_id": "Olga-Sergeyevna-Kudasheva-Pela-1926-unknown-09",
+      "start_date": {
+        "year": 1955,
+        "month": 2,
+        "day": 19
+      },
+      "text": {
+        "headline": "Marries Achille Pelà in Rome",
+        "text": ""
+      },
+      "person": "Olga Koudacheff Pelà (daughter)",
+      "sources": [
+        {
+          "text": "Ferrand",
+          "url": "https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7"
+        },
+        {
+          "text": "Ikonnikov",
+          "url": "https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0019.jpg"
+        }
+      ]
+    },
+    {
+      "unique_id": "Olga-Sergeyevna-Kudasheva-Pela-1926-unknown-10",
+      "start_date": {
+        "year": 1963,
+        "month": 8,
+        "day": 18
+      },
+      "text": {
+        "headline": "Her mother dies in Rome",
+        "text": ""
+      },
+      "person": "Olga Koudacheff Pelà (daughter)",
+      "sources": [
+        {
+          "text": "Ferrand",
+          "url": "https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7"
+        }
+      ]
+    }
+  ]
+}

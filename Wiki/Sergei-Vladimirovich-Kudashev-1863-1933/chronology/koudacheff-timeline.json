@@ -11,7 +11,7 @@
     ],
     "derived_from": "Koudacheff provisional chronology - version 1.pdf",
     "calendar_note": "Dates are copied as written in the source chronology. Russia used the Julian calendar until February 1918 (12 days behind the Gregorian in the 1800s, 13 in the 1900s); which calendar each Russian date uses has not been established.",
-    "source_note": "68 of the 73 events come from Erik van der Graaf's provisional chronology, version 1 (December 2026). Five more, from 1922 to 1931, and the links to records and sources were added on 2026-12-25."
+    "source_note": "68 of the 77 events come from Erik van der Graaf's provisional chronology, version 1 (December 2026). Nine more, from 1922 to 1932, and the links to records and sources were added on 2026-12-25."
   },
   "title": {
     "text": {
@@ -1248,6 +1248,23 @@
       "record": "https://koudacheff.github.io/#Life-Events/1923-villa-granduchessa-album/README-1923-villa-granduchessa-album.md"
     },
     {
+      "unique_id": "ssk-souvenirs-1923",
+      "start_date": {
+        "year": 1923,
+        "month": 3
+      },
+      "text": {
+        "headline": "Princess Paley gives his wife Olga her memoir",
+        "text": "A copy of Souvenirs de Russie, inscribed in Paris in March 1923."
+      },
+      "group": "Family",
+      "location": "Paris",
+      "sources": [
+        "archive Sergio Pelà"
+      ],
+      "record": "https://koudacheff.github.io/#Life-Events/1923-03-souvenirs-de-russie/README-1923-03-souvenirs-de-russie.md"
+    },
+    {
       "unique_id": "ssk-daughter-olga-birth",
       "start_date": {
         "year": 1926,
@@ -1268,6 +1285,22 @@
         "archive Sergio Pelà"
       ],
       "record": "https://koudacheff.github.io/#Life-Events/1926-02-04-birth-of-olga/README-1926-02-04-birth-of-olga.md"
+    },
+    {
+      "unique_id": "ssk-aix-1926",
+      "start_date": {
+        "year": 1926
+      },
+      "text": {
+        "headline": "His wife Olga at Aix-les-Bains",
+        "text": "A letter to Serge of 4 August 1926 says that he was written to at Aix, so he may have been there too. The month is not known."
+      },
+      "group": "Family",
+      "location": "Aix-les-Bains",
+      "sources": [
+        "archive Sergio Pelà"
+      ],
+      "record": "https://koudacheff.github.io/#Life-Events/1926-aix-les-bains/README-1926-aix-les-bains.md"
     },
     {
       "unique_id": "ssk-title-recognition",
@@ -1294,6 +1327,23 @@
         "archive Sergio Pelà"
       ],
       "record": "https://koudacheff.github.io/#Life-Events/1926-09-03-italian-recognition-of-title/README-1926-09-03-italian-recognition-of-title.md"
+    },
+    {
+      "unique_id": "ssk-biarritz-1927",
+      "start_date": {
+        "year": 1927,
+        "month": 8
+      },
+      "text": {
+        "headline": "His wife Olga and daughter Olga at Biarritz",
+        "text": ""
+      },
+      "group": "Family",
+      "location": "Biarritz",
+      "sources": [
+        "archive Sergio Pelà"
+      ],
+      "record": "https://koudacheff.github.io/#Life-Events/1927-08-biarritz/README-1927-08-biarritz.md"
     },
     {
       "unique_id": "ssk-spring-1928",
@@ -1370,6 +1420,23 @@
         "archive Sergio Pelà"
       ],
       "record": "https://koudacheff.github.io/#Life-Events/1931-12-09-first-will/README-1931-12-09-first-will.md"
+    },
+    {
+      "unique_id": "ssk-vallombrosa-1932",
+      "start_date": {
+        "year": 1932,
+        "month": 8
+      },
+      "text": {
+        "headline": "His daughter Olga at Vallombrosa",
+        "text": ""
+      },
+      "group": "Family",
+      "location": "Vallombrosa",
+      "sources": [
+        "archive Sergio Pelà"
+      ],
+      "record": "https://koudacheff.github.io/#Life-Events/1932-08-vallombrosa/README-1932-08-vallombrosa.md"
     },
     {
       "unique_id": "ssk-testament-2",

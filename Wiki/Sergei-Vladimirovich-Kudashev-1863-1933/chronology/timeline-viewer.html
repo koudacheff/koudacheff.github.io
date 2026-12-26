@@ -4,11 +4,16 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Timeline Viewer</title>
+<link rel="icon" type="image/png" href="../../../favicon.png">
 <!--
-  Timeline Viewer — 2026-12-25 17:44 (Pacific)
-  Two views: an illustrated vertical scroll, and horizontal swim lanes (one lane per group).
+  Timeline Viewer — 2026-12-25 18:43 (Pacific)
+  Three views, all with the same events:
+    People - time runs across, one row for each person or timeline
+    Topics - time runs across, one row for each group of events
+    Scroll - an illustrated page, read from top to bottom
   Single file, no libraries. Open it straight from disk.
-  Reads TimelineJS-style JSON (plus optional location / sources / wikipedia / record / media fields) and GEDCOM files.
+  Reads TimelineJS-style JSON (plus optional group / person / location / sources / wikipedia / record / media fields) and GEDCOM files.
+  An event with a "person" goes on that person's row. Without one, it goes on the row named after its timeline.
   Timelines listed in DEFAULT_FILES load automatically when they sit in the same folder.
 -->
 <style>
@@ -149,8 +154,9 @@ footer p { margin: 0.3rem 0; }
   <div class="legend" id="legend"></div>
   <button id="openButton">📂 Open timeline or GEDCOM</button>
   <span class="views" id="views">
+    <button data-view="people">👥 People</button>
+    <button data-view="lanes">🏊 Topics</button>
     <button data-view="scroll">📜 Scroll</button>
-    <button data-view="lanes">🏊 Lanes</button>
   </span>
   <label id="compactLabel"><input type="checkbox" id="compactBox"> Headlines only</label>
   <button id="collapseAllButton">▸ Collapse all</button>
@@ -182,8 +188,9 @@ footer p { margin: 0.3rem 0; }
 
 <script>
 // Timelines to load automatically when they sit beside this file.
+// To add a timeline, put its file here and add its name to this list. The last one goes on the right in the Scroll view.
 // You can also pass ?files=a.json,b.json in the address bar.
-const DEFAULT_FILES = ["koudacheff-timeline.json", "russia-1863-1933-timeline.json"];
+const DEFAULT_FILES = ["koudacheff-timeline.json", "koudacheff-family-timeline.json", "russia-1863-1933-timeline.json"];
 
 const COLORS = ["#1e6b52", "#5a2a4a", "#8a5a12", "#2b4f7a", "#7a2f2a", "#4a5a1e"];
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
@@ -205,29 +212,29 @@ const GED_EVENTS = {
 const GED_FAMILY_EVENTS = { ENGA: "Engagement to", MARR: "Marriage to", DIV: "Divorce from" };
 
 const state = {
-  timelines: [],          // { name, color, visible, hiddenGroups: [], collapsedGroups: [], data }
-  settings: { compact: false, view: "scroll", zoom: 60 },   // zoom = pixels per year in the lanes view
+  timelines: [],          // { name, color, visible, hiddenGroups: [], collapsedRows: [], data }
+  settings: { compact: false, view: "people", zoom: 44 },   // zoom = pixels per year in the People and Topics views
   gedcom: null            // { index, people } while the person dialog is open
 };
 
-// Sizes for the lanes view, in pixels.
+// Sizes for the People and Topics views, in pixels.
 const LANE = { labelWidth: 150, rowHeight: 26, maxLabel: 240 };
 
 // ---------- settings ----------
 
 const loadSettings = () => {
-  const saved = JSON.parse(localStorage.getItem("timelineViewerSettings") || "{}");
+  const saved = JSON.parse(localStorage.getItem("timelinePeopleSettings") || "{}");
   Object.assign(state.settings, saved);
 };
 
-const saveSettings = () => localStorage.setItem("timelineViewerSettings", JSON.stringify(state.settings));
+const saveSettings = () => localStorage.setItem("timelinePeopleSettings", JSON.stringify(state.settings));
 
 // ---------- dates ----------
 
 // One number per date so events can be sorted: 14 Sep 1863 -> 18630914.
 const sortKey = (date) => date.year * 10000 + (date.month || 0) * 100 + (date.day || 0);
 
-// Dates as a position in years: 1 July 1905 -> 1905.5. Used to place events in the lanes view.
+// Dates as a position in years: 1 July 1905 -> 1905.5. Used to place events in the People and Topics views.
 const dateToYears = (date) => date.year + ((date.month || 1) - 1) / 12 + ((date.day || 1) - 1) / 365;
 
 // An end date of just "1904" means the end of 1904; "May 1917" means the end of May.
@@ -274,12 +281,13 @@ const groupEmoji = (group) => {
 
 const addTimeline = (data, fileName) => {
   const title = data.title && data.title.text && data.title.text.headline;
+  data.events.forEach((event) => { event.group = event.group || event.person || ""; });
   state.timelines.push({
     name: title || fileName,
     color: COLORS[state.timelines.length % COLORS.length],
     visible: true,
     hiddenGroups: [],
-    collapsedGroups: [],   // lanes squeezed into one row of dots
+    collapsedRows: [],   // rows squeezed into one line of dots
     data: data
   });
   render();
@@ -317,7 +325,7 @@ const loadDefaultFiles = () => {
       .then((data) => addTimeline(data, name))
       .catch(() => {}),   // file not there: the empty state explains what to do
     Promise.resolve()
-  );
+  ).then(scrollToFirstTimeline);
 };
 
 const alertUser = (message) => {
@@ -564,8 +572,8 @@ const renderScroll = () => {
       }
     }
 
-    // One timeline: cards alternate sides. Several: each timeline keeps its own side.
-    const onLeft = visibleCount === 1 ? count % 2 === 0 : item.side % 2 === 0;
+    // One timeline: cards alternate sides. Several: the last timeline (background history) is on the right.
+    const onLeft = visibleCount === 1 ? count % 2 === 0 : item.side < visibleCount - 1;
     const row = make("div", "row " + (onLeft ? "left" : "right"));
     row.style.setProperty("--tl", item.timeline.color);
     row.append(makeCard(item.event, item.timeline));
@@ -574,7 +582,19 @@ const renderScroll = () => {
   });
 };
 
-// ---------- lanes view ----------
+// ---------- People and Topics views ----------
+
+// The row an event belongs on: a person in the People view, a group in the Topics view.
+const rowOf = (event, timeline) =>
+  state.settings.view === "people" ? event.person || timeline.name : event.group;
+
+// Every row name used by a list of events, in the order they first appear.
+const rowNames = (events, timeline) => Array.from(new Set(events.map((event) => rowOf(event, timeline))));
+
+const rowLabel = (name) => {
+  if (state.settings.view === "people") return name;
+  return name ? groupEmoji(name) + " " + name : "Events";
+};
 
 const measureContext = document.createElement("canvas").getContext("2d");
 
@@ -586,21 +606,20 @@ const textWidth = (text) => {
 // Builds one lane: a sticky label on the left and a track with the events on the right.
 // Events that would overlap are moved down to the next free row.
 // A collapsed lane shows every event as a dot on a single row, without its headline.
-const makeLane = (timeline, timelineNumber, group, xOf) => {
-  const collapsed = timeline.collapsedGroups.includes(group);
+const makeLane = (timeline, timelineNumber, rowName, xOf) => {
+  const collapsed = timeline.collapsedRows.includes(rowName);
   const laneEvents = timeline.data.events
     .map((event, eventNumber) => ({ event, eventNumber }))
-    .filter((item) => (item.event.group || "") === group)
+    .filter((item) => rowOf(item.event, timeline) === rowName && !timeline.hiddenGroups.includes(item.event.group))
     .sort((a, b) => sortKey(a.event.start_date) - sortKey(b.event.start_date));
 
   const lane = make("div", "lane");
   const label = make("div", "lane-label");
   label.style.width = LANE.labelWidth + "px";
-  const name = group ? groupEmoji(group) + " " + group : "Events";
-  const toggle = make("button", "", (collapsed ? "▸ " : "▾ ") + name + (collapsed ? " (" + laneEvents.length + ")" : ""));
+  const toggle = make("button", "", (collapsed ? "▸ " : "▾ ") + rowLabel(rowName) + (collapsed ? " (" + laneEvents.length + ")" : ""));
   toggle.title = collapsed ? "Expand this lane" : "Collapse this lane to one row";
   toggle.setAttribute("aria-expanded", String(!collapsed));
-  toggle.dataset.collapse = group;
+  toggle.dataset.collapse = rowName;
   toggle.dataset.timeline = timelineNumber;
   label.append(toggle);
   const track = make("div", "track");
@@ -643,7 +662,7 @@ const makeLane = (timeline, timelineNumber, group, xOf) => {
 const renderLanes = () => {
   const lanes = document.getElementById("lanes");
   const visible = state.timelines.filter((timeline) => timeline.visible);
-  const shown = (timeline) => timeline.data.events.filter((event) => !timeline.hiddenGroups.includes(event.group || ""));
+  const shown = (timeline) => timeline.data.events.filter((event) => !timeline.hiddenGroups.includes(event.group));
   const allEvents = visible.flatMap(shown);
   lanes.replaceChildren();
   lanes.hidden = !allEvents.length;
@@ -685,30 +704,38 @@ const renderLanes = () => {
     }
   };
 
+  const peopleView = state.settings.view === "people";
+  let rowCount = 0;
   state.timelines.forEach((timeline, timelineNumber) => {
     if (!timeline.visible) return;
     const head = make("div", "lane-head");
     head.style.setProperty("--tl", timeline.color);
-    head.append(make("span", "name", timeline.name));
+    if (!peopleView) head.append(make("span", "name", timeline.name));   // the rows already name the people
     addYearTicks(head);   // each timeline gets its own row of years
     inner.append(head);
-    const groups = Array.from(new Set(shown(timeline).map((event) => event.group || "")));
-    groups.forEach((group) => {
-      const lane = makeLane(timeline, timelineNumber, group, xOf);
-      lane.style.setProperty("--tl", timeline.color);
+    rowNames(shown(timeline), timeline).forEach((rowName) => {
+      const lane = makeLane(timeline, timelineNumber, rowName, xOf);
+      lane.style.setProperty("--tl", peopleView ? COLORS[rowCount % COLORS.length] : timeline.color);
       inner.append(lane);
+      rowCount += 1;
     });
   });
 
   lanes.append(inner);
 };
 
-// Every group name used in a timeline ("" for events without a group).
-const groupsOf = (timeline) => Array.from(new Set(timeline.data.events.map((event) => event.group || "")));
-
 const allLanesCollapsed = () =>
   state.timelines.length > 0 &&
-  state.timelines.every((timeline) => groupsOf(timeline).every((group) => timeline.collapsedGroups.includes(group)));
+  state.timelines.every((timeline) => rowNames(timeline.data.events, timeline).every((name) => timeline.collapsedRows.includes(name)));
+
+// Start at the first timeline's first year, even when an older relative's row begins long before it.
+const scrollToFirstTimeline = () => {
+  const visible = state.timelines.filter((timeline) => timeline.visible);
+  if (!visible.length) return;
+  const firstYear = (timeline) => Math.min(...timeline.data.events.map((event) => event.start_date.year));
+  const minYear = Math.min(...visible.map(firstYear));
+  document.getElementById("lanes").scrollLeft = (firstYear(visible[0]) - minYear) * state.settings.zoom;
+};
 
 const showDetail = (event, timeline) => {
   const detail = document.getElementById("detail");
@@ -779,7 +806,7 @@ const renderNotes = () => {
 };
 
 const render = () => {
-  const lanesView = state.settings.view === "lanes";
+  const lanesView = state.settings.view !== "scroll";
   document.body.classList.toggle("compact", state.settings.compact && !lanesView);
   document.querySelectorAll("#views button").forEach((button) => {
     button.setAttribute("aria-pressed", String(button.dataset.view === state.settings.view));
@@ -825,6 +852,7 @@ const onViewClick = (event) => {
   state.settings.view = view;
   saveSettings();
   render();
+  scrollToFirstTimeline();
 };
 
 const onZoomInput = (event) => {
@@ -839,10 +867,10 @@ const onLaneClick = (event) => {
     const lanes = document.getElementById("lanes");
     const scrollLeft = lanes.scrollLeft;
     const owner = state.timelines[toggle.dataset.timeline];
-    const group = toggle.dataset.collapse;
-    owner.collapsedGroups = owner.collapsedGroups.includes(group)
-      ? owner.collapsedGroups.filter((name) => name !== group)
-      : owner.collapsedGroups.concat(group);
+    const rowName = toggle.dataset.collapse;
+    owner.collapsedRows = owner.collapsedRows.includes(rowName)
+      ? owner.collapsedRows.filter((name) => name !== rowName)
+      : owner.collapsedRows.concat(rowName);
     render();
     lanes.scrollLeft = scrollLeft;   // stay at the same years
     return;
@@ -858,7 +886,7 @@ const onCollapseAllClick = () => {
   const scrollLeft = lanes.scrollLeft;
   const expand = allLanesCollapsed();
   state.timelines.forEach((timeline) => {
-    timeline.collapsedGroups = expand ? [] : groupsOf(timeline);
+    timeline.collapsedRows = expand ? [] : rowNames(timeline.data.events, timeline);
   });
   render();
   lanes.scrollLeft = scrollLeft;   // stay at the same years
