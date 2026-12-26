@@ -55,6 +55,8 @@ Biographical databases occasionally confuse Princess Maria (Myra) Sergeyevna Kud
 ## Life Events
 
 * 1918-11-02 ~ [engagement to Norman Armour announced in *The New York Times*](https://koudacheff.github.io/#Life-Events/1918-11-02-engagement-announced/README-1918-11-02-engagement-announced.md)
+* 1931-12-09 ~ [First will of Prince Serge Koudacheff](https://koudacheff.github.io/#Life-Events/1931-12-09-first-will/README-1931-12-09-first-will.md)
+* 1932-10-15 ~ [Last will of Prince Serge Koudacheff](https://koudacheff.github.io/#Life-Events/1932-10-15-last-will/README-1932-10-15-last-will.md)
 
 ## References
 

@@ -87,6 +87,10 @@ Prince Vladimir Sergeyevich Kudashev died in Kiev on 2 October 1871, aged 38.[1]
 * **Sergei Danilovich's offices and burial.** The burial at the Kiev-Pechersk Lavra comes from an article that cites no sources.[17] The Kherson marshalship (1844–1847) is confirmed by the Kherson Governorate yearbooks. It began straight after his term as Vice-Governor of Kiev (1 February 1838 – 6 July 1844), so the two offices do not overlap. See [his biography](https://koudacheff.github.io/#Wiki/Sergei-Danilovich-Kudashev-1795-1862/README-Sergei-Danilovich-Kudashev-1795-1862.md).
 * **A collection inherited by Sergei.** Earlier drafts of the family biographies say that Vladimir collected paintings, rare books and coins, and that eight-year-old Sergei inherited this "cabinet" in 1871. No source for this has been found. The 1902 catalogue of Sergei's collection cited for it has not been checked for any mention of his father.
 
+## Life Events
+
+* 1863-03-17 ~ [Vladimir Kudashev leaves the army](https://koudacheff.github.io/#Life-Events/1863-03-17-leaves-the-army/README-1863-03-17-leaves-the-army.md)
+
 ## References
 
 1. "Кудашев Владимир Сергеевич 22.03.1833". *КУДАШЕВ: Персональный список* [Kudashev: personal list]. Всероссийское генеалогическое древо (VGD) forum, post of 3 May 2005, edited 17 February 2007. <https://baza.vgd.ru/1/17728>

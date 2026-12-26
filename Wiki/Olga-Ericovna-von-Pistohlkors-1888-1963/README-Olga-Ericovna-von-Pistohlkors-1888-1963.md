@@ -133,6 +133,21 @@ In July 2026 the State Archives of Florence told the provenance researcher Erik 
 * **Her mother's date of death.** Wikipedia gives 2 November 1929 in one article and 2 December 1929 in another.[2][4]
 * **Her brother Wladimir.** Listed on Geni only.[1]
 
+## Life Events
+
+* 1905-05-17 ~ [Certificate of nobility for Olga von Pistohlkors](https://koudacheff.github.io/#Life-Events/1905-05-17-certificate-of-nobility/README-1905-05-17-certificate-of-nobility.md)
+* 1922 ~ [Group photograph in Florence](https://koudacheff.github.io/#Life-Events/1922-group-photograph-in-florence/README-1922-group-photograph-in-florence.md)
+* 1922-04-23 ~ [Wedding of Prince Serge Koudacheff and Olga von Pistohlkors](https://koudacheff.github.io/#Life-Events/1922-04-23-wedding-in-florence/README-1922-04-23-wedding-in-florence.md)
+* 1922-05-22 ~ [Civil marriage of Prince Serge Koudacheff and Olga von Pistohlkors](https://koudacheff.github.io/#Life-Events/1922-05-22-civil-marriage/README-1922-05-22-civil-marriage.md)
+* 1923 ~ [Photograph album, 1923](https://koudacheff.github.io/#Life-Events/1923-villa-granduchessa-album/README-1923-villa-granduchessa-album.md)
+* 1923-03 ~ [Princess Paley gives Olga her memoir](https://koudacheff.github.io/#Life-Events/1923-03-souvenirs-de-russie/README-1923-03-souvenirs-de-russie.md)
+* 1926 ~ [Olga von Pistohlkors at Aix-les-Bains](https://koudacheff.github.io/#Life-Events/1926-aix-les-bains/README-1926-aix-les-bains.md)
+* 1926-02-04 ~ [Birth and baptism of Olga Koudacheff](https://koudacheff.github.io/#Life-Events/1926-02-04-birth-of-olga/README-1926-02-04-birth-of-olga.md)
+* 1927-08 ~ [Olga and her daughter at Biarritz](https://koudacheff.github.io/#Life-Events/1927-08-biarritz/README-1927-08-biarritz.md)
+* 1931 ~ [Prince Serge Koudacheff with his wife and daughter](https://koudacheff.github.io/#Life-Events/1931-family-portrait/README-1931-family-portrait.md)
+* 1931-12-09 ~ [First will of Prince Serge Koudacheff](https://koudacheff.github.io/#Life-Events/1931-12-09-first-will/README-1931-12-09-first-will.md)
+* 1932-10-15 ~ [Last will of Prince Serge Koudacheff](https://koudacheff.github.io/#Life-Events/1932-10-15-last-will/README-1932-10-15-last-will.md)
+
 ## References
 
 1. Geni.com family tree for Olga Ericovna von Pistohlkors, GEDCOM export of 26 October 2026. Theo Armour Genealogy. `Wiki/Olga-Ericovna-von-Pistohlkors-1888-1963/export-geni/export-BloodTree.ged` (kept privately). Geni in turn cites the *Genealogisches Handbuch der baltischen Ritterschaften* (Pistohlkors, VII.6.3) and Geneall.

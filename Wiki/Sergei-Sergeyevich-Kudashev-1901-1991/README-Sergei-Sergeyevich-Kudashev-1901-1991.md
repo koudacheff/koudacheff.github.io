@@ -41,6 +41,12 @@ Throughout his adult life in Western Europe, Kudashev remained closely connected
 
 Prince Sergei Sergeyevich Kudashev died on 14 April 1991 at the age of 89.\[1\] He was interred in the Nieroth–Kudashev family tomb in Division 93 (Avenue Circulaire, 1st line) of Père-Lachaise Cemetery in Paris, alongside his mother Princess Vera Maximilianovna Kudasheva (d. 1920), his maternal grandmother Countess Anastasia von Nieroth (d. 1940), and his maternal uncle Count Fyodor Maximilianovich von Nieroth (d. 1952).\[1\]
 
+## Life Events
+
+* 1926-02-04 ~ [Birth and baptism of Olga Koudacheff](https://koudacheff.github.io/#Life-Events/1926-02-04-birth-of-olga/README-1926-02-04-birth-of-olga.md)
+* 1931-12-09 ~ [First will of Prince Serge Koudacheff](https://koudacheff.github.io/#Life-Events/1931-12-09-first-will/README-1931-12-09-first-will.md)
+* 1932-10-15 ~ [Last will of Prince Serge Koudacheff](https://koudacheff.github.io/#Life-Events/1932-10-15-last-will/README-1932-10-15-last-will.md)
+
 ## References
 
 1. Association des Amis et Passionnés du Père-Lachaise (APPL). Monument inscription record: "KOUDACHEFF Vera, princesse, née NIEROTH (1874–1920)", Division 93, Avenue Circulaire, Père-Lachaise Cemetery, Paris (recording burial and dates of "Prince Serge KOUDACHEFF, 15-X-1901, 14-IV-1991").

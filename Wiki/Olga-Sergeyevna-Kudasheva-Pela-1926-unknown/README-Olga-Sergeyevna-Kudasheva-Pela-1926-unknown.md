@@ -51,6 +51,16 @@ Her son Sergio holds family papers and photographs that came down from her fathe
 * **The marriage in the United States.** Geni says so. Where, and why?
 * **Her title.** She was born the year her father's princely title was recognised in Italy. Did the recognition extend to her?
 
+## Life Events
+
+* 1926-02-04 ~ [Birth and baptism of Olga Koudacheff](https://koudacheff.github.io/#Life-Events/1926-02-04-birth-of-olga/README-1926-02-04-birth-of-olga.md)
+* 1927-08 ~ [Olga and her daughter at Biarritz](https://koudacheff.github.io/#Life-Events/1927-08-biarritz/README-1927-08-biarritz.md)
+* 1928 ~ [Spring in Florence](https://koudacheff.github.io/#Life-Events/1928-spring-in-florence/README-1928-spring-in-florence.md)
+* 1931 ~ [Prince Serge Koudacheff with his wife and daughter](https://koudacheff.github.io/#Life-Events/1931-family-portrait/README-1931-family-portrait.md)
+* 1931-12-09 ~ [First will of Prince Serge Koudacheff](https://koudacheff.github.io/#Life-Events/1931-12-09-first-will/README-1931-12-09-first-will.md)
+* 1932-08 ~ [Olga Koudacheff at Vallombrosa](https://koudacheff.github.io/#Life-Events/1932-08-vallombrosa/README-1932-08-vallombrosa.md)
+* 1932-10-15 ~ [Last will of Prince Serge Koudacheff](https://koudacheff.github.io/#Life-Events/1932-10-15-last-will/README-1932-10-15-last-will.md)
+
 ## References
 
 1. Geni GEDCOM export, records for Olga Koudachev, Mrs Pela (geni:3967013963140078758), Achille Pela, and their children. `GEDCOM-files/2025/2025-08-18-export-geni/export-BloodTree.ged`

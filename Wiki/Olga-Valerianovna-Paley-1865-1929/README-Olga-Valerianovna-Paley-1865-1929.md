@@ -166,6 +166,12 @@ All from Wikimedia Commons. The dates and names are those given there and have n
 * **Place of death.** The French Wikipedia gives Paris (16th arrondissement) and also says she ended her life at Neuilly-sur-Seine.[4]
 * **Sources.** References 2 to 5 are Wikipedia articles. The books they cite, listed below, have not been checked.
 
+## Life Events
+
+* 1922 ~ [Group photograph in Florence](https://koudacheff.github.io/#Life-Events/1922-group-photograph-in-florence/README-1922-group-photograph-in-florence.md)
+* 1923-03 ~ [Princess Paley gives Olga her memoir](https://koudacheff.github.io/#Life-Events/1923-03-souvenirs-de-russie/README-1923-03-souvenirs-de-russie.md)
+* 1926-02-04 ~ [Birth and baptism of Olga Koudacheff](https://koudacheff.github.io/#Life-Events/1926-02-04-birth-of-olga/README-1926-02-04-birth-of-olga.md)
+
 ## References
 
 1. Geni.com family tree, GEDCOM export of 26 October 2026, including the diary of A. A. Polovtsov as quoted there. Theo Armour Genealogy. `Wiki/Olga-Ericovna-von-Pistohlkors-1888-1963/export-geni/export-BloodTree.ged` (kept privately)
