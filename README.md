@@ -25,6 +25,7 @@ He married Countess [Vera von Nieroth](Wiki/Vera-Maximilianovna-Kudasheva-von-Ni
 - [Ivan Alexandrovich](Wiki/Ivan-Kudashev-1859-1933/README-Ivan-Kudashev-1859-1933.md) (1859–1933) ~ diplomat, envoy to Denmark, Belgium and Spain
 - [Nikolai Alexandrovich](Wiki/Nikolai-Alexandrovich-Kudashev-1868-1925/README-Nikolai-Alexandrovich-Kudashev-1868-1925.md) (1868–1925) ~ diplomat, envoy to China
 - [Alexander Sergeyevich](Wiki/Alexander-Sergeyevich-Kudashev-1872-1917/README-Alexander-Sergeyevich-Kudashev-1872-1917.md) (1872–1917) ~ professor at the Kiev Polytechnic, who built and flew an aeroplane in Kiev in 1910
+- [Fyodor von Nieroth](https://koudacheff.github.io/#Wiki/Fyodor-Maximilianovich-von-Nieroth-1871-1952/README-Fyodor-Maximilianovich-von-Nieroth-1871-1952.md) (1871–1952) ~ my great-granduncle, an officer of the guards, whose [memoirs](https://koudacheff.github.io/#Wiki/Fyodor-Maximilianovich-von-Nieroth-1871-1952/memoirs-1928-1931-in-English.md) are here in English
 
 The [lineage chart](documents/kudashev-lineage-chart.html) shows my grandmother's ancestors on one page, with portraits and dates.
 
