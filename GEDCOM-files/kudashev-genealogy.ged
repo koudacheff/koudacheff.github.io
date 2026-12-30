@@ -36,6 +36,8 @@
 1 SOUR @S1@
 2 PAGE Introduction, p. 4
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Koudache-mourza-unknown-unknown/README-Koudache-mourza-unknown-unknown.md
 0 @I2@ INDI
 1 NAME Tchepaï mourza /Kudashev/
 2 GIVN Tchepaï mourza
@@ -53,6 +55,8 @@
 1 SOUR @S1@
 2 PAGE Tableau généalogique, p. 5
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Tchepai-mourza-Kudashev-unknown-unknown/README-Tchepai-mourza-Kudashev-unknown-unknown.md
 0 @I3@ INDI
 1 NAME Kapkoun Tchepaïev syn /Kudashev/
 2 GIVN Kapkoun Tchepaïev syn
@@ -76,6 +80,8 @@
 1 SOUR @S1@
 2 PAGE Introduction, p. 4
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Kapkoun-Tchepaiev-syn-Kudashev-unknown-unknown/README-Kapkoun-Tchepaiev-syn-Kudashev-unknown-unknown.md
 0 @I4@ INDI
 1 NAME Seït Tchepaïev syn /Kudashev/
 2 GIVN Seït Tchepaïev syn
@@ -90,6 +96,8 @@
 1 SOUR @S1@
 2 PAGE Tableau généalogique, p. 5
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Seit-Tchepaiev-syn-Kudashev-unknown-unknown/README-Seit-Tchepaiev-syn-Kudashev-unknown-unknown.md
 0 @I5@ INDI
 1 NAME Aleï Tchepaïev syn /Kudashev/
 2 GIVN Aleï Tchepaïev syn
@@ -113,6 +121,8 @@
 1 SOUR @S1@
 2 PAGE Introduction, p. 4
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Alei-Tchepaiev-syn-Kudashev-unknown-unknown/README-Alei-Tchepaiev-syn-Kudashev-unknown-unknown.md
 0 @I6@ INDI
 1 NAME Boris /Kudashev/
 2 GIVN Boris
@@ -124,6 +134,8 @@
 1 SOUR @S1@
 2 PAGE Tableau généalogique, p. 5
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Boris-Kudashev-unknown-unknown/README-Boris-Kudashev-unknown-unknown.md
 0 @I7@ INDI
 1 NAME Féodor /Kudashev/
 2 GIVN Féodor
@@ -135,6 +147,8 @@
 1 SOUR @S1@
 2 PAGE Tableau généalogique, p. 5
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Feodor-Kudashev-son-of-Boris-unknown-unknown/README-Feodor-Kudashev-son-of-Boris-unknown-unknown.md
 0 @I8@ INDI
 1 NAME Egor /Kudashev/
 2 GIVN Egor
@@ -146,6 +160,8 @@
 1 SOUR @S1@
 2 PAGE Tableau généalogique, p. 5
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Egor-Kudashev-unknown-unknown/README-Egor-Kudashev-unknown-unknown.md
 0 @I9@ INDI
 1 NAME Féodor /Kudashev/
 2 GIVN Féodor
@@ -156,6 +172,8 @@
 1 SOUR @S1@
 2 PAGE Tableau généalogique, p. 5
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Feodor-Kudashev-son-of-Egor-unknown-unknown/README-Feodor-Kudashev-son-of-Egor-unknown-unknown.md
 0 @I10@ INDI
 1 NAME Ivan /Kudashev/
 2 GIVN Ivan
@@ -169,6 +187,8 @@
 1 SOUR @S1@
 2 PAGE Tableau généalogique, p. 5
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Ivan-Kudashev-son-of-Egor-unknown-unknown/README-Ivan-Kudashev-son-of-Egor-unknown-unknown.md
 0 @I11@ INDI
 1 NAME Nil /Kudashev/
 2 GIVN Nil
@@ -180,6 +200,8 @@
 1 SOUR @S1@
 2 PAGE Tableau généalogique, p. 5
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Nil-Kudashev-unknown-unknown/README-Nil-Kudashev-unknown-unknown.md
 0 @I12@ INDI
 1 NAME Alexandre /Kudashev/
 2 GIVN Alexandre
@@ -190,6 +212,8 @@
 1 SOUR @S1@
 2 PAGE Tableau généalogique, p. 5
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Alexandre-Kudashev-son-of-Egor-unknown-unknown/README-Alexandre-Kudashev-son-of-Egor-unknown-unknown.md
 0 @I13@ INDI
 1 NAME Alexandre /Kudashev/
 2 GIVN Alexandre
@@ -200,6 +224,8 @@
 1 SOUR @S1@
 2 PAGE Tableau généalogique, p. 5
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Alexandre-Kudashev-son-of-Nil-unknown-unknown/README-Alexandre-Kudashev-son-of-Nil-unknown-unknown.md
 0 @I14@ INDI
 1 NAME Alexis /Kudashev/
 2 GIVN Alexis
@@ -210,6 +236,8 @@
 1 SOUR @S1@
 2 PAGE Tableau généalogique, p. 5
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Alexis-Kudashev-son-of-Nil-unknown-unknown/README-Alexis-Kudashev-son-of-Nil-unknown-unknown.md
 0 @I15@ INDI
 1 NAME André /Kudashev/
 2 GIVN André
@@ -224,6 +252,8 @@
 1 SOUR @S1@
 2 PAGE Tableau généalogique, p. 5
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Andre-Kudashev-unknown-unknown/README-Andre-Kudashev-unknown-unknown.md
 0 @I16@ INDI
 1 NAME Féodor /Kudashev/
 2 GIVN Féodor
@@ -235,6 +265,8 @@
 1 SOUR @S1@
 2 PAGE Tableau généalogique, p. 5
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Feodor-Kudashev-son-of-Andre-unknown-unknown/README-Feodor-Kudashev-son-of-Andre-unknown-unknown.md
 0 @I17@ INDI
 1 NAME Alexis /Kudashev/
 2 GIVN Alexis
@@ -245,6 +277,8 @@
 1 SOUR @S1@
 2 PAGE Tableau généalogique, p. 5
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Alexis-Kudashev-son-of-Feodor-unknown-unknown/README-Alexis-Kudashev-son-of-Feodor-unknown-unknown.md
 0 @I18@ INDI
 1 NAME Ossip /Kudashev/
 2 GIVN Ossip
@@ -255,6 +289,8 @@
 1 SOUR @S1@
 2 PAGE Tableau généalogique, p. 5
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Ossip-Kudashev-unknown-unknown/README-Ossip-Kudashev-unknown-unknown.md
 0 @I19@ INDI
 1 NAME Ivan /Kudashev/
 2 GIVN Ivan
@@ -269,6 +305,8 @@
 1 SOUR @S1@
 2 PAGE Tableau généalogique, p. 5
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Ivan-Kudashev-son-of-Alei-unknown-unknown/README-Ivan-Kudashev-son-of-Alei-unknown-unknown.md
 0 @I20@ INDI
 1 NAME Maxime /Kudashev/
 2 GIVN Maxime
@@ -280,6 +318,8 @@
 1 SOUR @S1@
 2 PAGE Tableau généalogique, p. 5
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Maxime-Kudashev-unknown-unknown/README-Maxime-Kudashev-unknown-unknown.md
 0 @I21@ INDI
 1 NAME Ivan /Kudashev/
 2 GIVN Ivan
@@ -291,6 +331,8 @@
 1 SOUR @S1@
 2 PAGE Tableau généalogique, p. 5
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Ivan-Kudashev-son-of-Ivan-unknown-unknown/README-Ivan-Kudashev-son-of-Ivan-unknown-unknown.md
 0 @I22@ INDI
 1 NAME Féodor /Kudashev/
 2 GIVN Féodor
@@ -301,6 +343,8 @@
 1 SOUR @S1@
 2 PAGE Tableau généalogique, p. 5
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Feodor-Kudashev-son-of-Ivan-unknown-unknown/README-Feodor-Kudashev-son-of-Ivan-unknown-unknown.md
 0 @I23@ INDI
 1 NAME Alexandre /Kudashev/
 2 GIVN Alexandre
@@ -311,6 +355,8 @@
 1 SOUR @S1@
 2 PAGE Tableau généalogique, p. 5
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Alexandre-Kudashev-son-of-Ivan-unknown-unknown/README-Alexandre-Kudashev-son-of-Ivan-unknown-unknown.md
 0 @I24@ INDI
 1 NAME Semen /Kudashev/
 2 GIVN Semen
@@ -322,6 +368,8 @@
 1 SOUR @S1@
 2 PAGE Tableau généalogique, p. 5
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Semen-Kudashev-unknown-unknown/README-Semen-Kudashev-unknown-unknown.md
 0 @I25@ INDI
 1 NAME Michel /Kudashev/
 2 GIVN Michel
@@ -332,6 +380,8 @@
 1 SOUR @S1@
 2 PAGE Tableau généalogique, p. 5
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Michel-Kudashev-unknown-unknown/README-Michel-Kudashev-unknown-unknown.md
 0 @I26@ INDI
 1 NAME Daniil Ivanovich /Kudashev/
 2 GIVN Daniil Ivanovich
@@ -371,6 +421,8 @@
 1 SOUR @S2@
 2 PAGE Daniel Kudashev and Catherine Baratoff, children 2-6
 2 QUAY 1
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Daniil-Ivanovich-Kudashev-1737-1816/README-Daniil-Ivanovich-Kudashev-1737-1816.md
 0 @I27@ INDI
 1 NAME Yekaterina Sergeyevna /Baratova/
 2 GIVN Yekaterina Sergeyevna
@@ -391,6 +443,8 @@
 1 SOUR @S2@
 2 PAGE Daniel Kudashev and Catherine Baratoff, children 2-6
 2 QUAY 1
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Yekaterina-Sergeyevna-Baratova-Kudasheva-1764-1847/README-Yekaterina-Sergeyevna-Baratova-Kudasheva-1764-1847.md
 0 @I28@ INDI
 1 NAME Nikolay Danilovich /Kudashev/
 2 GIVN Nikolay Danilovich
@@ -422,6 +476,8 @@
 1 SOUR @S2@
 2 PAGE Daniel Kudashev and Catherine Baratoff, children 2-6
 2 QUAY 1
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Nikolay-Danilovich-Kudashev-1784-1813/README-Nikolay-Danilovich-Kudashev-1784-1813.md
 0 @I29@ INDI
 1 NAME Catherine /Golenitscheff-Koutouzof/
 2 GIVN Catherine
@@ -436,6 +492,8 @@
 1 SOUR @S2@
 2 PAGE Daniel Kudashev and Catherine Baratoff, children 2-6
 2 QUAY 1
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Catherine-Golenitscheff-Koutouzof-1787-1826/README-Catherine-Golenitscheff-Koutouzof-1787-1826.md
 0 @I30@ INDI
 1 NAME Elisabeth /Kudasheva/
 2 GIVN Elisabeth
@@ -450,6 +508,8 @@
 1 SOUR @S2@
 2 PAGE Daniel Kudashev and Catherine Baratoff, children 2-6
 2 QUAY 1
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Elisabeth-Kudasheva-1787-unknown/README-Elisabeth-Kudasheva-1787-unknown.md
 0 @I31@ INDI
 1 NAME /Belsky/
 2 SURN Belsky
@@ -460,6 +520,8 @@
 1 SOUR @S2@
 2 PAGE Daniel Kudashev and Catherine Baratoff, children 2-6
 2 QUAY 1
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Belsky-unknown-unknown/README-Belsky-unknown-unknown.md
 0 @I32@ INDI
 1 NAME Alexandra /Kudasheva/
 2 GIVN Alexandra
@@ -474,6 +536,8 @@
 1 SOUR @S2@
 2 PAGE Daniel Kudashev and Catherine Baratoff, children 2-6
 2 QUAY 1
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Alexandra-Kudasheva-1789-unknown/README-Alexandra-Kudasheva-1789-unknown.md
 0 @I33@ INDI
 1 NAME Nicolas /Manveloff/
 2 GIVN Nicolas
@@ -484,6 +548,8 @@
 1 SOUR @S2@
 2 PAGE Daniel Kudashev and Catherine Baratoff, children 2-6
 2 QUAY 1
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Nicolas-Manveloff-unknown-unknown/README-Nicolas-Manveloff-unknown-unknown.md
 0 @I34@ INDI
 1 NAME Marie /Kudasheva/
 2 GIVN Marie
@@ -498,6 +564,8 @@
 1 SOUR @S2@
 2 PAGE Daniel Kudashev and Catherine Baratoff, children 2-6
 2 QUAY 1
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Marie-Kudasheva-1790-unknown/README-Marie-Kudasheva-1790-unknown.md
 0 @I35@ INDI
 1 NAME Egor /Akhte/
 2 GIVN Egor
@@ -508,6 +576,8 @@
 1 SOUR @S2@
 2 PAGE Daniel Kudashev and Catherine Baratoff, children 2-6
 2 QUAY 1
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Egor-Akhte-unknown-unknown/README-Egor-Akhte-unknown-unknown.md
 0 @I36@ INDI
 1 NAME Marthe /Kudasheva/
 2 GIVN Marthe
@@ -522,6 +592,8 @@
 1 SOUR @S2@
 2 PAGE Daniel Kudashev and Catherine Baratoff, children 2-6
 2 QUAY 1
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Marthe-Kudasheva-1794-unknown/README-Marthe-Kudasheva-1794-unknown.md
 0 @I37@ INDI
 1 NAME Karl /Gerbel/
 2 GIVN Karl
@@ -532,6 +604,8 @@
 1 SOUR @S2@
 2 PAGE Daniel Kudashev and Catherine Baratoff, children 2-6
 2 QUAY 1
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Karl-Gerbel-unknown-unknown/README-Karl-Gerbel-unknown-unknown.md
 0 @I38@ INDI
 1 NAME Sergei Danilovich /Kudashev/
 2 GIVN Sergei Danilovich
@@ -552,6 +626,8 @@
 1 SOUR @S1@
 2 PAGE Tableau généalogique, p. 5
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Sergei-Danilovich-Kudashev-1795-1862/README-Sergei-Danilovich-Kudashev-1795-1862.md
 0 @I39@ INDI
 1 NAME Alexei Sergeyevich /Kudashev/
 2 GIVN Alexei Sergeyevich
@@ -568,6 +644,8 @@
 1 SOUR @S1@
 2 PAGE Tableau généalogique, p. 5
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Alexei-Sergeyevich-Kudashev-1825-1879/README-Alexei-Sergeyevich-Kudashev-1825-1879.md
 0 @I40@ INDI
 1 NAME Viktor Sergeyevich /Kudashev/
 2 GIVN Viktor Sergeyevich
@@ -584,6 +662,8 @@
 1 SOUR @S1@
 2 PAGE Tableau généalogique, p. 5
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Viktor-Sergeyevich-Kudashev-1826-1862/README-Viktor-Sergeyevich-Kudashev-1826-1862.md
 0 @I41@ INDI
 1 NAME Nikolai Sergeyevich /Kudashev/
 2 GIVN Nikolai Sergeyevich
@@ -603,6 +683,8 @@
 1 SOUR @S1@
 2 PAGE Tableau généalogique, p. 5
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Nikolai-Sergeyevich-Kudashev-1829-1899/README-Nikolai-Sergeyevich-Kudashev-1829-1899.md
 0 @I42@ INDI
 1 NAME Alexander Sergeyevich /Kudashev/
 2 GIVN Alexander Sergeyevich
@@ -620,6 +702,8 @@
 1 SOUR @S1@
 2 PAGE Tableau généalogique, p. 5
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Alexander-Sergeyevich-Kudashev-1830-1877/README-Alexander-Sergeyevich-Kudashev-1830-1877.md
 0 @I43@ INDI
 1 NAME Vladimir Sergeyevich /Kudashev/
 2 GIVN Vladimir Sergeyevich
@@ -643,6 +727,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 2, p. 7
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Vladimir-Sergeyevich-Kudashev-1833-1871/README-Vladimir-Sergeyevich-Kudashev-1833-1871.md
 0 @I44@ INDI
 1 NAME Serge /Kudashev/
 2 GIVN Serge
@@ -657,6 +743,8 @@
 1 SOUR @S1@
 2 PAGE Tableau généalogique, p. 5
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Serge-Kudashev-1857-1918/README-Serge-Kudashev-1857-1918.md
 0 @I45@ INDI
 1 NAME Ivan /Kudashev/
 2 GIVN Ivan
@@ -671,6 +759,8 @@
 1 SOUR @S1@
 2 PAGE Tableau généalogique, p. 5
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Ivan-Kudashev-1859-1933/README-Ivan-Kudashev-1859-1933.md
 0 @I46@ INDI
 1 NAME Alexandre /Kudashev/
 2 GIVN Alexandre
@@ -684,6 +774,8 @@
 1 SOUR @S1@
 2 PAGE Tableau généalogique, p. 5
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Alexandre-Kudashev-1860-unknown/README-Alexandre-Kudashev-1860-unknown.md
 0 @I47@ INDI
 1 NAME Victor /Kudashev/
 2 GIVN Victor
@@ -695,6 +787,8 @@
 1 SOUR @S1@
 2 PAGE Tableau généalogique, p. 5
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Victor-Kudashev-unknown-unknown/README-Victor-Kudashev-unknown-unknown.md
 0 @I48@ INDI
 1 NAME Alexis Alexandrovitch /Kudashev/
 2 GIVN Alexis Alexandrovitch
@@ -715,6 +809,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 1, p. 6
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Alexis-Alexandrovitch-Kudashev-1861-1901/README-Alexis-Alexandrovitch-Kudashev-1861-1901.md
 0 @I49@ INDI
 1 NAME Alexandre /Kudashev/
 2 GIVN Alexandre
@@ -726,6 +822,8 @@
 1 SOUR @S1@
 2 PAGE Tableau généalogique, p. 5
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Alexandre-Kudashev-son-of-Alexandre-unknown-unknown/README-Alexandre-Kudashev-son-of-Alexandre-unknown-unknown.md
 0 @I50@ INDI
 1 NAME Vassili /Kudashev/
 2 GIVN Vassili
@@ -740,6 +838,8 @@
 1 SOUR @S1@
 2 PAGE Tableau généalogique, p. 5
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Vassili-Kudashev-unknown-unknown/README-Vassili-Kudashev-unknown-unknown.md
 0 @I51@ INDI
 1 NAME Grégori /Kudashev/
 2 GIVN Grégori
@@ -751,6 +851,8 @@
 1 SOUR @S1@
 2 PAGE Tableau généalogique, p. 5
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Gregori-Kudashev-unknown-unknown/README-Gregori-Kudashev-unknown-unknown.md
 0 @I52@ INDI
 1 NAME Paul /Kudashev/
 2 GIVN Paul
@@ -762,6 +864,8 @@
 1 SOUR @S1@
 2 PAGE Tableau généalogique, p. 5
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Paul-Kudashev-unknown-unknown/README-Paul-Kudashev-unknown-unknown.md
 0 @I53@ INDI
 1 NAME Nicolas Pavlovitch /Kudashev/
 2 GIVN Nicolas Pavlovitch
@@ -785,6 +889,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 3, p. 9
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Nicolas-Pavlovitch-Kudashev-1831-1919/README-Nicolas-Pavlovitch-Kudashev-1831-1919.md
 0 @I54@ INDI
 1 NAME Maria Constantinovna /Gortchakov/
 2 GIVN Maria Constantinovna
@@ -804,6 +910,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 1, p. 6
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Maria-Constantinovna-Gortchakov-1871-1924/README-Maria-Constantinovna-Gortchakov-1871-1924.md
 0 @I55@ INDI
 1 NAME Constantin Alexandrovitch /Gortchakov/
 2 GIVN Constantin Alexandrovitch
@@ -815,6 +923,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 1, p. 6
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Constantin-Alexandrovitch-Gortchakov-unknown-unknown/README-Constantin-Alexandrovitch-Gortchakov-unknown-unknown.md
 0 @I56@ INDI
 1 NAME Maria Mikhailovna /Sturdza/
 2 GIVN Maria Mikhailovna
@@ -825,6 +935,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 1, p. 6
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Maria-Mikhailovna-Sturdza-unknown-unknown/README-Maria-Mikhailovna-Sturdza-unknown-unknown.md
 0 @I57@ INDI
 1 NAME Alexandre Nicolaiévitch /Briantchaninov/
 2 GIVN Alexandre Nicolaiévitch
@@ -838,6 +950,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 1, p. 6
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Alexandre-Nicolaievitch-Briantchaninov-1874-1910/README-Alexandre-Nicolaievitch-Briantchaninov-1874-1910.md
 0 @I58@ INDI
 1 NAME Sophia Alexéievna /Kudasheva/
 2 GIVN Sophia Alexéievna
@@ -858,6 +972,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 1, p. 6
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Sophia-Alexeievna-Kudasheva-1895-1968/README-Sophia-Alexeievna-Kudasheva-1895-1968.md
 0 @I59@ INDI
 1 NAME Maria Alexéievna /Kudasheva/
 2 GIVN Maria Alexéievna
@@ -878,6 +994,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 1, p. 6
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Maria-Alexeievna-Kudasheva-1901-1967/README-Maria-Alexeievna-Kudasheva-1901-1967.md
 0 @I60@ INDI
 1 NAME Gaspard Patrick /Hunter Blair/
 2 GIVN Gaspard Patrick
@@ -896,6 +1014,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 1, p. 6
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Gaspard-Patrick-Hunter-Blair-1895-1941/README-Gaspard-Patrick-Hunter-Blair-1895-1941.md
 0 @I61@ INDI
 1 NAME Edward /Hunter Blair/
 2 GIVN Edward
@@ -908,6 +1028,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 1, p. 6
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Edward-Hunter-Blair-unknown-unknown/README-Edward-Hunter-Blair-unknown-unknown.md
 0 @I62@ INDI
 1 NAME Cecilia Dora /Farrer/
 2 GIVN Cecilia Dora
@@ -919,6 +1041,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 1, p. 6
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Cecilia-Dora-Farrer-unknown-unknown/README-Cecilia-Dora-Farrer-unknown-unknown.md
 0 @I63@ INDI
 1 NAME Francis John /Hunter Blair/
 2 GIVN Francis John
@@ -932,6 +1056,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 1, p. 6
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Francis-John-Hunter-Blair-1930/README-Francis-John-Hunter-Blair-1930.md
 0 @I64@ INDI
 1 NAME Joyce Adeline Mary /Graham/
 2 GIVN Joyce Adeline Mary
@@ -944,6 +1070,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 1, p. 6
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Joyce-Adeline-Mary-Graham-1937/README-Joyce-Adeline-Mary-Graham-1937.md
 0 @I65@ INDI
 1 NAME Catherine Isabel /Hunter Blair/
 2 GIVN Catherine Isabel
@@ -957,6 +1085,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 1, p. 6
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Catherine-Isabel-Hunter-Blair-1933/README-Catherine-Isabel-Hunter-Blair-1933.md
 0 @I66@ INDI
 1 NAME Michaël /Stidworthy/
 2 GIVN Michaël
@@ -969,6 +1099,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 1, p. 6
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Michael-Stidworthy-1936/README-Michael-Stidworthy-1936.md
 0 @I67@ INDI
 1 NAME Robert Cathcart Kemble /Lambert/
 2 GIVN Robert Cathcart Kemble
@@ -986,6 +1118,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 1, p. 6
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Robert-Cathcart-Kemble-Lambert-1874-1950/README-Robert-Cathcart-Kemble-Lambert-1874-1950.md
 0 @I68@ INDI
 1 NAME Robert Carr /Lambert/
 2 GIVN Robert Carr
@@ -997,6 +1131,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 1, p. 6
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Robert-Carr-Lambert-unknown-unknown/README-Robert-Carr-Lambert-unknown-unknown.md
 0 @I69@ INDI
 1 NAME Mary Mabel /Hamilton/
 2 GIVN Mary Mabel
@@ -1007,6 +1143,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 1, p. 6
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Mary-Mabel-Hamilton-unknown-unknown/README-Mary-Mabel-Hamilton-unknown-unknown.md
 0 @I70@ INDI
 1 NAME Alexandre Mikhailovitch /Poutiatine/
 2 GIVN Alexandre Mikhailovitch
@@ -1025,6 +1163,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 1, p. 6
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Alexandre-Mikhailovitch-Poutiatine-1897-1954/README-Alexandre-Mikhailovitch-Poutiatine-1897-1954.md
 0 @I71@ INDI
 1 NAME Michel Serguéiévitch /Poutiatine/
 2 GIVN Michel Serguéiévitch
@@ -1037,6 +1177,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 1, p. 6
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Michel-Sergueievitch-Poutiatine-unknown-unknown/README-Michel-Sergueievitch-Poutiatine-unknown-unknown.md
 0 @I72@ INDI
 1 NAME Sophia Serguéievna /Paltov/
 2 GIVN Sophia Serguéievna
@@ -1047,6 +1189,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 1, p. 6
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Sophia-Sergueievna-Paltov-unknown-unknown/README-Sophia-Sergueievna-Paltov-unknown-unknown.md
 0 @I73@ INDI
 1 NAME Maria Alexandrovna /Poutiatine/
 2 GIVN Maria Alexandrovna
@@ -1065,6 +1209,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 1, p. 6
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Maria-Alexandrovna-Poutiatine-1922-1983/README-Maria-Alexandrovna-Poutiatine-1922-1983.md
 0 @I74@ INDI
 1 NAME Alexandre /Ediss/
 2 GIVN Alexandre
@@ -1077,6 +1223,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 1, p. 6
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Alexandre-Ediss-1920/README-Alexandre-Ediss-1920.md
 0 @I75@ INDI
 1 NAME Alexis Alexandrovitch /Poutiatine/
 2 GIVN Alexis Alexandrovitch
@@ -1095,6 +1243,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 1, p. 6
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Alexis-Alexandrovitch-Poutiatine-1924-1945/README-Alexis-Alexandrovitch-Poutiatine-1924-1945.md
 0 @I76@ INDI
 1 NAME Dimitri Alexandrovitch /Poutiatine/
 2 GIVN Dimitri Alexandrovitch
@@ -1114,6 +1264,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 1, p. 6
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Dimitri-Alexandrovitch-Poutiatine-1926-2000/README-Dimitri-Alexandrovitch-Poutiatine-1926-2000.md
 0 @I77@ INDI
 1 NAME Irina /Sirotinine/
 2 GIVN Irina
@@ -1126,6 +1278,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 1, p. 6
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Irina-Sirotinine-1925/README-Irina-Sirotinine-1925.md
 0 @I78@ INDI
 1 NAME Olga Nikolaevna /Horvat/
 2 GIVN Olga Nikolaevna
@@ -1145,6 +1299,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 2, p. 7
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Olga-Nikolaevna-Kudasheva-1840-1907/README-Olga-Nikolaevna-Kudasheva-1840-1907.md
 0 @I79@ INDI
 1 NAME Nikolai Antonovich /Horvat/
 2 GIVN Nikolai Antonovich
@@ -1160,6 +1316,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 2, p. 7
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Nikolai-Antonovich-Horvat-1797-unknown/README-Nikolai-Antonovich-Horvat-1797-unknown.md
 0 @I80@ INDI
 1 NAME Lubov Alexandrovna /Pishchevich/
 2 GIVN Lubov Alexandrovna
@@ -1178,6 +1336,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 2, p. 7
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Lubov-Alexandrovna-Pishchevich-Horvat-1800-1849/README-Lubov-Alexandrovna-Pishchevich-Horvat-1800-1849.md
 0 @I81@ INDI
 1 NAME Sergei Vladimirovich /Kudashev/
 2 GIVN Sergei Vladimirovich
@@ -1201,6 +1361,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 2, p. 7
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/README-Sergei-Vladimirovich-Kudashev-1863-1933.md
 0 @I82@ INDI
 1 NAME Vsevolod Vladimirovich /Kudashev/
 2 GIVN Vsevolod Vladimirovich
@@ -1217,6 +1379,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 2, p. 8
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Vsevolod-Vladimirovich-Kudashev-1870-unknown/README-Vsevolod-Vladimirovich-Kudashev-1870-unknown.md
 0 @I83@ INDI
 1 NAME Vladimir Vladimirovich /Kudashev/
 2 GIVN Vladimir Vladimirovich
@@ -1243,6 +1407,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 2, p. 8
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Vladimir-Vladimirovich-Kudashev-1866-1922/README-Vladimir-Vladimirovich-Kudashev-1866-1922.md
 0 @I84@ INDI
 1 NAME Mathilda Wladimirovna /Kudasheva/
 2 GIVN Mathilda Wladimirovna
@@ -1261,6 +1427,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 2, p. 8
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Matilda-Vladimirovna-Kudasheva-Volkovitskaya-1857-1943/README-Matilda-Vladimirovna-Kudasheva-Volkovitskaya-1857-1943.md
 0 @I85@ INDI
 1 NAME Maria Vladimirovna /Kudasheva/
 2 GIVN Maria Vladimirovna
@@ -1277,6 +1445,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 2, p. 8
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Maria-Vladimirovna-Kudasheva-unknown-unknown/README-Maria-Vladimirovna-Kudasheva-unknown-unknown.md
 0 @I86@ INDI
 1 NAME Alexis Alexéiévitch /Guirey/
 2 GIVN Alexis Alexéiévitch
@@ -1289,6 +1459,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 2, p. 8
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Alexis-Alexeievitch-Guirey-unknown-unknown/README-Alexis-Alexeievitch-Guirey-unknown-unknown.md
 0 @I87@ INDI
 1 NAME Vera Maximilianovna /von Nieroth/
 2 GIVN Vera Maximilianovna
@@ -1309,6 +1481,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 2, p. 7
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920/README-Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920.md
 0 @I88@ INDI
 1 NAME Maximilian Carl Benedict /von Nieroth/
 2 GIVN Maximilian Carl Benedict
@@ -1330,6 +1504,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 2, p. 7
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Maximilian-Carl-Benedict-von-Nieroth-1846-1914/README-Maximilian-Carl-Benedict-von-Nieroth-1846-1914.md
 0 @I89@ INDI
 1 NAME Anastasia Fyodorovna /Trepova/
 2 GIVN Anastasia Fyodorovna
@@ -1350,6 +1526,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 2, p. 7
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Anastasia-Fyodorovna-Trepova-1849-1940/README-Anastasia-Fyodorovna-Trepova-1849-1940.md
 0 @I90@ INDI
 1 NAME Olga Erikovna /von Pistohlkors/
 2 GIVN Olga Erikovna
@@ -1376,6 +1554,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 2, p. 7
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Olga-Ericovna-von-Pistohlkors-1888-1963/README-Olga-Ericovna-von-Pistohlkors-1888-1963.md
 0 @I91@ INDI
 1 NAME Erich Gerhard /von Pistohlkors/
 2 GIVN Erich Gerhard
@@ -1398,6 +1578,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 2, p. 7
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Erich-Gerhard-von-Pistohlkors-1853-1935/README-Erich-Gerhard-von-Pistohlkors-1853-1935.md
 0 @I92@ INDI
 1 NAME Olga Valerianovna /Karnovich/
 2 GIVN Olga Valerianovna
@@ -1418,6 +1600,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 2, p. 7
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Olga-Valerianovna-Paley-1865-1929/README-Olga-Valerianovna-Paley-1865-1929.md
 0 @I93@ INDI
 1 NAME Maria Sergeyevna /Kudasheva/
 2 GIVN Maria Sergeyevna
@@ -1438,6 +1622,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 2, p. 7
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Maria-Sergeyevna-Kudasheva-1896-1990/README-Maria-Sergeyevna-Kudasheva-1896-1990.md
 0 @I94@ INDI
 1 NAME Sergei Sergeyevich /Kudashev/
 2 GIVN Sergei Sergeyevich
@@ -1465,6 +1651,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 2, p. 7
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Sergei-Sergeyevich-Kudashev-1901-1991/README-Sergei-Sergeyevich-Kudashev-1901-1991.md
 0 @I95@ INDI
 1 NAME Olga Sergeyevna /Kudasheva/
 2 GIVN Olga Sergeyevna
@@ -1483,6 +1671,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 2, p. 7
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Olga-Sergeyevna-Kudasheva-Pela-1926-unknown/README-Olga-Sergeyevna-Kudasheva-Pela-1926-unknown.md
 0 @I96@ INDI
 1 NAME Norman /Armour/ Sr
 2 GIVN Norman
@@ -1609,6 +1799,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 2, p. 7
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Maria-del-Pilar-Robert-1919-unknown/README-Maria-del-Pilar-Robert-1919-unknown.md
 0 @I103@ INDI
 1 NAME Fernando /Robert/
 2 GIVN Fernando
@@ -1619,6 +1811,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 2, p. 7
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Fernando-Robert-unknown-unknown/README-Fernando-Robert-unknown-unknown.md
 0 @I104@ INDI
 1 NAME Amalia /Asensio/
 2 GIVN Amalia
@@ -1629,6 +1823,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 2, p. 7
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Amalia-Asensio-unknown-unknown/README-Amalia-Asensio-unknown-unknown.md
 0 @I105@ INDI
 1 NAME Achille /Pelà/
 2 GIVN Achille
@@ -1648,6 +1844,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 2, p. 7
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Achille-Pela-1921-1986/README-Achille-Pela-1921-1986.md
 0 @I106@ INDI
 1 NAME Alfredo /Pela/
 2 GIVN Alfredo
@@ -1658,6 +1856,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 2, p. 7
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Alfredo-Pela-unknown-unknown/README-Alfredo-Pela-unknown-unknown.md
 0 @I107@ INDI
 1 NAME Elda /Chiesa/
 2 GIVN Elda
@@ -1668,6 +1868,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 2, p. 7
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Elda-Chiesa-unknown-unknown/README-Elda-Chiesa-unknown-unknown.md
 0 @I108@ INDI
 1 NAME Sergio /Pelà/
 2 GIVN Sergio
@@ -1682,6 +1884,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 2, p. 7
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Sergio-Pela-1957/README-Sergio-Pela-1957.md
 0 @I109@ INDI
 1 NAME Alexandra /Pelà/
 2 GIVN Alexandra
@@ -1696,6 +1900,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 2, p. 7
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Alexandra-Pela-1956/README-Alexandra-Pela-1956.md
 0 @I110@ INDI
 1 NAME Olga /Pelà/
 2 GIVN Olga
@@ -1710,6 +1916,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 2, p. 7
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Olga-Pela-1964/README-Olga-Pela-1964.md
 0 @I111@ INDI
 1 NAME Nicolas Vsevolodovitch /Kudashev/
 2 GIVN Nicolas Vsevolodovitch
@@ -1730,6 +1938,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 2, p. 8
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Nicolas-Vsevolodovitch-Kudashev-1903-1978/README-Nicolas-Vsevolodovitch-Kudashev-1903-1978.md
 0 @I112@ INDI
 1 NAME Tamara Sergueievna /Politansky/
 2 GIVN Tamara Sergueievna
@@ -1745,6 +1955,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 2, p. 8
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Tamara-Sergueievna-Politansky-1903-1928/README-Tamara-Sergueievna-Politansky-1903-1928.md
 0 @I113@ INDI
 1 NAME Claudia Gavrilovna /Nikolaiev/
 2 GIVN Claudia Gavrilovna
@@ -1758,6 +1970,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 2, p. 8
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Claudia-Gavrilovna-Nikolaiev-1907-unknown/README-Claudia-Gavrilovna-Nikolaiev-1907-unknown.md
 0 @I114@ INDI
 1 NAME Alexis Nicolaiévitch /Kudashev/
 2 GIVN Alexis Nicolaiévitch
@@ -1778,6 +1992,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 2, p. 8
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Alexis-Nicolaievitch-Kudashev-1927-1985/README-Alexis-Nicolaievitch-Kudashev-1927-1985.md
 0 @I115@ INDI
 1 NAME Ludmila Seraphimovna /Bohensky/
 2 GIVN Ludmila Seraphimovna
@@ -1790,6 +2006,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 2, p. 8
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Ludmila-Seraphimovna-Bohensky-1928/README-Ludmila-Seraphimovna-Bohensky-1928.md
 0 @I116@ INDI
 1 NAME Tamara Alexéievna /Kudasheva/
 2 GIVN Tamara Alexéievna
@@ -1808,6 +2026,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 2, p. 8
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Tamara-Alexeievna-Kudasheva-1953-1973/README-Tamara-Alexeievna-Kudasheva-1953-1973.md
 0 @I117@ INDI
 1 NAME Nicolas Alexéiévitch /Kudashev/
 2 GIVN Nicolas Alexéiévitch
@@ -1823,6 +2043,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 2, p. 8
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Nicolas-Alexeievitch-Kudashev-1956/README-Nicolas-Alexeievitch-Kudashev-1956.md
 0 @I118@ INDI
 1 NAME Jane /Dautokov/
 2 GIVN Jane
@@ -1838,6 +2060,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 3, p. 9
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Jane-Dautokov-1848-1915/README-Jane-Dautokov-1848-1915.md
 0 @I119@ INDI
 1 NAME Wladimir Nicolaiévitch /Kudashev/
 2 GIVN Wladimir Nicolaiévitch
@@ -1857,6 +2081,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 3, p. 9
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Wladimir-Nicolaievitch-Kudashev-1865-1945/README-Wladimir-Nicolaievitch-Kudashev-1865-1945.md
 0 @I120@ INDI
 1 NAME Anna Elisséievna /Kotchanovsky/
 2 GIVN Anna Elisséievna
@@ -1872,6 +2098,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 3, p. 9
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Anna-Elisseievna-Kotchanovsky-1877-unknown/README-Anna-Elisseievna-Kotchanovsky-1877-unknown.md
 0 @I121@ INDI
 1 NAME Elisseï Vassiliévitch /Kotchanovsky/
 2 GIVN Elisseï Vassiliévitch
@@ -1882,6 +2110,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 3, p. 9
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Elissei-Vassilievitch-Kotchanovsky-unknown-unknown/README-Elissei-Vassilievitch-Kotchanovsky-unknown-unknown.md
 0 @I122@ INDI
 1 NAME Anna Pétrovna /Chetkov/
 2 GIVN Anna Pétrovna
@@ -1892,6 +2122,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 3, p. 9
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Anna-Petrovna-Chetkov-unknown-unknown/README-Anna-Petrovna-Chetkov-unknown-unknown.md
 0 @I123@ INDI
 1 NAME Wladimir Wladimirovitch /Kudashev/
 2 GIVN Wladimir Wladimirovitch
@@ -1912,6 +2144,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 3, p. 9
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Wladimir-Wladimirovitch-Kudashev-1905-1979/README-Wladimir-Wladimirovitch-Kudashev-1905-1979.md
 0 @I124@ INDI
 1 NAME Ruth Julia /von Elert/
 2 GIVN Ruth Julia
@@ -1928,6 +2162,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 3, p. 9
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Ruth-Julia-von-Elert-1896-1945/README-Ruth-Julia-von-Elert-1896-1945.md
 0 @I125@ INDI
 1 NAME Paul Ferdinand Alexis /von Elert/
 2 GIVN Paul Ferdinand Alexis
@@ -1938,6 +2174,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 3, p. 9
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Paul-Ferdinand-Alexis-von-Elert-unknown-unknown/README-Paul-Ferdinand-Alexis-von-Elert-unknown-unknown.md
 0 @I126@ INDI
 1 NAME Julie /Boddinghaus/
 2 GIVN Julie
@@ -1948,6 +2186,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 3, p. 9
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Julie-Boddinghaus-unknown-unknown/README-Julie-Boddinghaus-unknown-unknown.md
 0 @I127@ INDI
 1 NAME Maria Gisela /Rupp/
 2 GIVN Maria Gisela
@@ -1961,6 +2201,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 3, p. 9
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Maria-Gisela-Rupp-1925/README-Maria-Gisela-Rupp-1925.md
 0 @I128@ INDI
 1 NAME Ernst Johann /Rupp/
 2 GIVN Ernst Johann
@@ -1972,6 +2214,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 3, p. 9
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Ernst-Johann-Rupp-unknown-unknown/README-Ernst-Johann-Rupp-unknown-unknown.md
 0 @I129@ INDI
 1 NAME Elsa Dina Sophie /Heidemann/
 2 GIVN Elsa Dina Sophie
@@ -1982,6 +2226,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 3, p. 9
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Elsa-Dina-Sophie-Heidemann-unknown-unknown/README-Elsa-Dina-Sophie-Heidemann-unknown-unknown.md
 0 @I130@ INDI
 1 NAME Alexandre Wladimirovitch /Kudashev/
 2 GIVN Alexandre Wladimirovitch
@@ -1998,6 +2244,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 3, p. 9
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Alexandre-Wladimirovitch-Kudashev-1951/README-Alexandre-Wladimirovitch-Kudashev-1951.md
 0 @I131@ INDI
 1 NAME Cornelia Hedwig Martha /Sudbrack/
 2 GIVN Cornelia Hedwig Martha
@@ -2011,6 +2259,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 3, p. 9
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Cornelia-Hedwig-Martha-Sudbrack-1952/README-Cornelia-Hedwig-Martha-Sudbrack-1952.md
 0 @I132@ INDI
 1 NAME Gustav /Sudbrack/
 2 GIVN Gustav
@@ -2020,6 +2270,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 3, p. 9
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Gustav-Sudbrack-unknown-unknown/README-Gustav-Sudbrack-unknown-unknown.md
 0 @I133@ INDI
 1 NAME Waltraut /Laasch/
 2 GIVN Waltraut
@@ -2029,6 +2281,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 3, p. 9
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Waltraut-Laasch-unknown-unknown/README-Waltraut-Laasch-unknown-unknown.md
 0 @I134@ INDI
 1 NAME Nina (Valéria) Alexandrovna /Kudasheva/
 2 GIVN Nina (Valéria) Alexandrovna
@@ -2044,6 +2298,8 @@
 1 SOUR @S1@
 2 PAGE Filiation 3, p. 9
 2 QUAY 2
+1 SOUR @S3@
+2 PAGE https://koudacheff.github.io/#Wiki/Nina-Valeria-Alexandrovna-Kudasheva-1983/README-Nina-Valeria-Alexandrovna-Kudasheva-1983.md
 0 @I135@ INDI
 1 NAME Alexander Fyodorovich /Trepov/
 2 GIVN Alexander Fyodorovich
@@ -3330,5 +3586,5 @@
 1 TITL Koudacheff Wiki
 1 AUTH Theo Armour
 1 PUBL https://koudacheff.github.io/#Wiki/README.md
-1 NOTE One page per person, each with its own references and open questions. Used for the people who are not in the other two documents; their facts are copied from my master tree (armour-genealogy.ged).
+1 NOTE One page per person, each with its own references and open questions. Everyone with a page here cites it. For the people who are not in the other two documents, the facts are copied from my master tree (armour-genealogy.ged).
 0 TRLR

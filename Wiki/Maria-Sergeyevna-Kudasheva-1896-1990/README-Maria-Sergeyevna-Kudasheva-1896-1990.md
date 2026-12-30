@@ -32,7 +32,7 @@ She grew up in St. Petersburg alongside her younger brother, [Prince Sergei Serg
 
 ## 1917 Revolution and escape from Russia
 
-Following the February and October 1917 revolutions and the Bolshevik nationalization of private property, the Kudashev family's court titles and corporate positions placed them in acute danger.[6] With the assistance of Norman Armour—then Second Secretary at the American Embassy in Petrograd, who helped secure travel and identity papers for the family—Princess Maria fled Petrograd alongside her parents and brother across the Finnish border into neutral Sweden.[2][3][9]
+In the revolutionary year of 1917, the Kudashev family's court titles and corporate positions placed them in acute danger.[6] With the assistance of Norman Armour—then Second Secretary at the American Embassy in Petrograd, who helped secure travel and identity papers for the family—Princess Maria fled Petrograd alongside her parents and brother across the Finnish border into neutral Sweden.[2][3][9] Erik Van der Graaf's [timeline](https://koudacheff.github.io/Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/chronology/timeline-viewer.html), citing Swedish archives, has them in Stockholm by May 1917, before the October Revolution.
 
 In Sweden, the family settled at Villa Skärtofta in Saltsjöbaden, outside Stockholm, which became an informal gathering center for displaced Russian nobles and Allied diplomats.[2] Armour, who remained in Russia until August 1918 (staying behind at the relocated Embassy in Vologda before escaping through Moscow and Finland in September 1918), reunited with Princess Maria in Stockholm that autumn.[2] Their engagement was announced in *The New York Times* on 2 November 1918.[10]
 

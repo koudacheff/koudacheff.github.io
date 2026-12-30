@@ -94,7 +94,7 @@ These pages moved here from [Theo Armour's genealogy](https://theo-armour.github
 * [Maria Constantinovna Gortchakov](Maria-Constantinovna-Gortchakov-1871-1924/README-Maria-Constantinovna-Gortchakov-1871-1924.md) ~ 1871–1924
 * [Maria Gisela Rupp](Maria-Gisela-Rupp-1925/README-Maria-Gisela-Rupp-1925.md) ~ 1925
 * [Maria Mikhailovna Sturdza](Maria-Mikhailovna-Sturdza-unknown-unknown/README-Maria-Mikhailovna-Sturdza-unknown-unknown.md) ~ ?–?
-* [Princess Maria (Myra) Sergeyevna Kudasheva Armour](Maria-Sergeyevna-Kudasheva-1896-1990/README-Maria-Sergeyevna-Kudasheva-1896-1990.md) ~ 1896–1990
+* [Princess Maria (Myra) Sergeyevna Kudasheva Armour](Maria-Sergeyevna-Kudasheva-1896-1990/README-Maria-Sergeyevna-Kudasheva-1896-1990.md) ~ 1895–1990
 * [Maria Sergeyevna Kudasheva Podolinskaya](Maria-Sergeyevna-Kudasheva-Podolinskaya-1827-1901/README-Maria-Sergeyevna-Kudasheva-Podolinskaya-1827-1901.md) ~ 1827–1901
 * [Maria Vladimirovna Kudasheva](Maria-Vladimirovna-Kudasheva-unknown-unknown/README-Maria-Vladimirovna-Kudasheva-unknown-unknown.md) ~ ?–?
 * [Maria del Pilar Robert](Maria-del-Pilar-Robert-1919-unknown/README-Maria-del-Pilar-Robert-1919-unknown.md) ~ 1919–?

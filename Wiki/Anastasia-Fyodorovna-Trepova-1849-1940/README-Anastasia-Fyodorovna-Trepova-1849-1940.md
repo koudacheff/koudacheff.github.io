@@ -15,7 +15,7 @@
 | **Died** | 25 September 1940 (aged 91)<br>Amblainville, Oise, France |
 | **Spouse** | [Count Maximilian von Nieroth](https://koudacheff.github.io/#Wiki/Maximilian-Carl-Benedict-von-Nieroth-1846-1914/README-Maximilian-Carl-Benedict-von-Nieroth-1846-1914.md) (1846–1914) |
 | **Children** | [Fyodor](https://koudacheff.github.io/#Wiki/Fyodor-Maximilianovich-von-Nieroth-1871-1952/README-Fyodor-Maximilianovich-von-Nieroth-1871-1952.md) (1871–1952)<br>[Vera](https://koudacheff.github.io/#Wiki/Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920/README-Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920.md) (1874–1920) |
-| **Father** | [General Fyodor Fyodorovich Trepov](https://koudacheff.github.io/#Wiki/Fyodor-Fyodorovich-Trepov-1809-1889/README-Fyodor-Fyodorovich-Trepov-1809-1889.md) (1812–1889) |
+| **Father** | [General Fyodor Fyodorovich Trepov](https://koudacheff.github.io/#Wiki/Fyodor-Fyodorovich-Trepov-1809-1889/README-Fyodor-Fyodorovich-Trepov-1809-1889.md) (1809–1889) |
 | **Mother** | [Vera Vasilyevna Lukashevich](https://koudacheff.github.io/#Wiki/Vera-Vasilyevna-Lukashevich-Trepova-1821-1866/README-Vera-Vasilyevna-Lukashevich-Trepova-1821-1866.md) (1817 or 1821 – 1866) |
 
 ## Genealogy

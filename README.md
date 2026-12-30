@@ -14,7 +14,7 @@ The Kudashevs were a princely family of Tatar origin. The line here goes back to
 
 *Sergei Vladimirovich dressed for the [costume ball at the Winter Palace](https://koudacheff.github.io/#Life-Events/1903-02-24-winter-palace-costume-ball/README-1903-02-24-winter-palace-costume-ball.md), 1903. Photograph by Boissonnas & Eggler, St. Petersburg; family papers held by Sergio Pelà.*
 
-At the centre of this site is my great-grandfather, Prince [Sergei Vladimirovich Kudashev](Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/README-Sergei-Vladimirovich-Kudashev-1863-1933.md) (1863–1933). He was born in Kiev and served at court in St. Petersburg as a chamberlain and an official of the Appanages. He formed a [collection of paintings](documents/2023-03-27-calabuchov-emails/SWK-koudacheff-collection-1902.md), sold in Amsterdam in 1905, and lived at 57 Bolshaya Morskaya. After the Revolution he left Russia by way of Sweden, and from 1920 lived in Florence, where he died.
+At the centre of this site is my great-grandfather, Prince [Sergei Vladimirovich Kudashev](Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/README-Sergei-Vladimirovich-Kudashev-1863-1933.md) (1863–1933). He was born in Kiev and served at court in St. Petersburg as a chamberlain and an official of the Appanages. He formed a [collection of paintings](https://koudacheff.github.io/#Koudacheff-Collection/README-Koudacheff-Collection.md), sold at four auctions between 1905 and 1909 in Berlin, Amsterdam and London, and lived at 57 Bolshaya Morskaya. After the Revolution he left Russia by way of Sweden, and from 1920 lived in Florence, where he died.
 
 He married Countess [Vera von Nieroth](Wiki/Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920/README-Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920.md). Their daughter, Princess [Maria Sergeyevna](Wiki/Maria-Sergeyevna-Kudasheva-1896-1990/README-Maria-Sergeyevna-Kudasheva-1896-1990.md), known as Myra, was my grandmother. The site holds what I have found about his family, and about the families it married into: the von Nieroths, the Trepovs, the Horvats and others.
 
@@ -36,7 +36,7 @@ The [timeline](https://koudacheff.github.io/Wiki/Sergei-Vladimirovich-Kudashev-1
 - [Life Events](https://koudacheff.github.io/#Life-Events/README-Life-Events.md) — 26 moments from 1863 to 1932, each with its photograph or document: a costume ball at the Winter Palace, a wedding in Florence, Sergei Vladimirovich's last will. Foreign-language documents have English translations, made by AI and not yet checked by a native reader.
 - [Wiki](Wiki/README.md) — one page per person: 165 Kudashevs, the families they married into, and their descendants.
 - [Documents](documents/README.md) — the [family overview](documents/README-Kudashev.md), Ferrand's chapter on the family, Tomazov's genealogy of the Counts Nirod with an English guide, and correspondence.
-- [GEDCOM files](GEDCOM-files/README.md) — the Kudashev tree from Ferrand, 134 people, as a file to import into Geni, Ancestry or MyHeritage.
+- [GEDCOM files](GEDCOM-files/README.md) — the Kudashev tree, 173 people: everyone in the Wiki and a few who connect them, as a file to import into Geni, Ancestry or MyHeritage.
 - [WordPress Posts](WordPress-Posts/README.md) — the family web site of 2007–2010. Its [Documents Gallery](WordPress-Posts/Documents-Gallery/README.md) has the patent of arms, photographs of the graves at the Lavra and Ikonnikov's chapter on the family.
 - [Journal](0-koudacheff-journal.md) — dated notes on what has changed here.
 

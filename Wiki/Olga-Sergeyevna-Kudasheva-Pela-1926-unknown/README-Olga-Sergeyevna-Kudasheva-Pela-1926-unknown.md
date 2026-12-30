@@ -15,7 +15,7 @@
 | **Spouse** | [Achille Pelà](https://koudacheff.github.io/#Wiki/Achille-Pela-1921-1986/README-Achille-Pela-1921-1986.md) (1921–1986; married 1955)[1][2] |
 | **Children** | Alexandra (born 1956), [Sergio](https://koudacheff.github.io/#Wiki/Sergio-Pela-1957/README-Sergio-Pela-1957.md) (born 1957), Olga (born 1964)[1] |
 | **Parents** | Prince [Sergei Vladimirovich Kudashev](https://koudacheff.github.io/#Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/README-Sergei-Vladimirovich-Kudashev-1863-1933.md) (1863–1933)<br>[Olga Erikovna von Pistohlkors](https://koudacheff.github.io/#Wiki/Olga-Ericovna-von-Pistohlkors-1888-1963/README-Olga-Ericovna-von-Pistohlkors-1888-1963.md) (1888–1963) |
-| **Half-siblings** | [Maria (Myra) Sergeyevna](https://koudacheff.github.io/#Wiki/Maria-Sergeyevna-Kudasheva-1896-1990/README-Maria-Sergeyevna-Kudasheva-1896-1990.md) (1896–1990) and [Sergei Sergeyevich](https://koudacheff.github.io/#Wiki/Sergei-Sergeyevich-Kudashev-1901-1991/README-Sergei-Sergeyevich-Kudashev-1901-1991.md) (1901–1991), her father's children; Count Alexander von Kreutz (1907–1980), her mother's son[2] |
+| **Half-siblings** | [Maria (Myra) Sergeyevna](https://koudacheff.github.io/#Wiki/Maria-Sergeyevna-Kudasheva-1896-1990/README-Maria-Sergeyevna-Kudasheva-1896-1990.md) (1895–1990) and [Sergei Sergeyevich](https://koudacheff.github.io/#Wiki/Sergei-Sergeyevich-Kudashev-1901-1991/README-Sergei-Sergeyevich-Kudashev-1901-1991.md) (1901–1991), her father's children; Count Alexander von Kreutz (1907–1980), her mother's son[2] |
 
 ## Genealogy
 

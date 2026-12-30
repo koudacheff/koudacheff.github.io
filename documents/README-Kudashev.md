@@ -1,6 +1,6 @@
 # The Kudashevs ~ and the von Nieroths and Trepovs
 
-My "Granny" was Princess [Maria Sergeyevna Kudasheva](../Wiki/Maria-Sergeyevna-Kudasheva-1896-1990/README-Maria-Sergeyevna-Kudasheva-1896-1990.md) (1896–1990), known as Myra. She was born in Saint Petersburg, married my grandfather Norman Armour Sr, and died in New York. This folder is about her side of the family: the Kudashevs through her father, and the von Nieroths and Trepovs through her mother.
+My "Granny" was Princess [Maria Sergeyevna Kudasheva](../Wiki/Maria-Sergeyevna-Kudasheva-1896-1990/README-Maria-Sergeyevna-Kudasheva-1896-1990.md) (1895–1990), known as Myra. She was born in Saint Petersburg, married my grandfather Norman Armour Sr, and died in New York. This folder is about her side of the family: the Kudashevs through her father, and the von Nieroths and Trepovs through her mother.
 
 ## How the three families join
 
@@ -50,7 +50,7 @@ More on the family's origins is in [Neroths.md](Neroths.md).
 
 Anastasia's brothers:
 
-* [Dmitri Feodorovich Trepov](<../Wiki/Dmitri-Feodorovich-Trepov-1855-1906/README-Dmitri-Feodorovich-Trepov-1855-1906.md>) (1850–1906)
+* [Dmitri Feodorovich Trepov](<../Wiki/Dmitri-Feodorovich-Trepov-1855-1906/README-Dmitri-Feodorovich-Trepov-1855-1906.md>) (1855–1906)
 * [Fyodor Fyodorovich Trepov](../Wiki/Fyodor-Fyodorovich-Trepov-1854-1938/README-Fyodor-Fyodorovich-Trepov-1854-1938.md), junior (1854–1938)
 * [Alexander Fyodorovich Trepov](../Wiki/Alexander-Fyodorovich-Trepov-1862-1928/README-Alexander-Fyodorovich-Trepov-1862-1928.md) (1862–1928) ~ Prime Minister of the Russian Empire
 * [Vladimir Fyodorovich Trepov](../Wiki/Vladimir-Fyodorovich-Trepov-1863-1918/README-Vladimir-Fyodorovich-Trepov-1863-1918.md) (1863–1918)

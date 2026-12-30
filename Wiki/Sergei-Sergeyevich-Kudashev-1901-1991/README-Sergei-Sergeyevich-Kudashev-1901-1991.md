@@ -8,7 +8,7 @@
 | :--- | :--- |
 | **Native name** | Князь Сергей Сергеевич Кудашев |
 | **Born** | 15 or 20 October 1901<br>Saint Petersburg, Russian Empire |
-| **Died** | 14 April 1991 (aged 89)<br>France |
+| **Died** | 14 April 1991 (aged 89)<br>Girona, Spain |
 | **Resting place** | Père-Lachaise Cemetery, Paris (Division 93) |
 | **Nationality** | Russian (Imperial Russia; émigré) |
 | **Other names** | Prince Serge Koudacheff, "Gigi" |
@@ -29,7 +29,9 @@ As a young child in St. Petersburg, Kudashev experienced episodes of fragile hea
 
 ## 1917 Revolution and exile
 
-Following the 1917 Russian Revolution and the Bolshevik seizure of power in October 1917, the Kudashev family's Imperial court standing and financial holdings placed them in immediate danger.\[3\]\[4\] With the assistance of young American diplomat Norman Armour—then Second Secretary at the United States Embassy in Petrograd, who procured false identity documents for the family—sixteen-year-old Sergei escaped across the Finnish border during the winter of 1917–1918 alongside his parents and sister.\[3\]\[8\]
+In the revolutionary year of 1917, the Kudashev family's Imperial court standing and financial holdings placed them in immediate danger.\[3\]\[4\] With the assistance of young American diplomat Norman Armour—then Second Secretary at the United States Embassy in Petrograd, who procured false identity documents for the family—fifteen-year-old Sergei escaped across the Finnish border in 1917 alongside his parents and sister.\[3\]\[8\]
+
+Erik Van der Graaf's [timeline](https://koudacheff.github.io/Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/chronology/timeline-viewer.html), citing Swedish archives, has the family in Stockholm by May 1917.
 
 From Finland, the family traveled to neutral Sweden, residing at Villa Skärtofta in Saltsjöbaden near Stockholm.\[8\] In February 1919, his sister Maria married Norman Armour in Stockholm, integrating the family into international diplomatic circles.\[8\] Following the death of his mother, Princess Vera, in Paris in January 1920, Kudashev spent his young adulthood between France—where his maternal grandmother [Countess Anastasia Fyodorovna von Nieroth](https://koudacheff.github.io/#Wiki/Anastasia-Fyodorovna-Trepova-1849-1940/README-Anastasia-Fyodorovna-Trepova-1849-1940.md) (née Trepova) and maternal uncle Major General Count Fyodor Maximilianovich von Nieroth had settled in exile—and Italy, where his father resided in Florence.\[1\]\[4\]
 

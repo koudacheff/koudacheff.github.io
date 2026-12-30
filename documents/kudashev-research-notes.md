@@ -72,7 +72,7 @@ Found on Wikimedia Commons; relation to our line not yet confirmed. Stored in [i
 
 Still to download ~ Commons rate limit, retry later:
 
-* [1903 ball - Vera Mikh. Kudasheva.jpeg](https://commons.wikimedia.org/wiki/File:1903_ball_-_Vera_Mikh._Kudasheva.jpeg) ~ caution: Vera **Mikhailovna**, not our Vera Maximilianovna
+* [1903 ball - Vera Mikh. Kudasheva.jpeg](https://commons.wikimedia.org/wiki/File:1903_ball_-_Vera_Mikh._Kudasheva.jpeg) ~ Commons says Vera **Mikhailovna**, but the costume is the one in the family's framed print of Vera Maximilianovna, so it is probably her. Now on [her page](https://koudacheff.github.io/#Wiki/Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920/README-Vera-Maximilianovna-Kudasheva-von-Nieroth-1874-1920.md)
 * [Nirod Mikhail Evstafievich.jpg](https://commons.wikimedia.org/wiki/File:Nirod_Mikhail_Evstafievich.jpg) ~ Evstafievich patronymic matches Maximilian's father's generation
 
 ## Villa Skärtofta

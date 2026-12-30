@@ -5,7 +5,7 @@ Text and summary of the two PDFs Juri Calabuchov sent on 2023-03-28: [SWK_4.pdf]
 ## Summary
 
 * **Both PDFs are the same book.** Each is a 28-page scan of the same library copy (shelf mark "4° F 758"). `SWK_5.pdf` is the larger file (6.7 MB against 5.6 MB); the pages are identical.
-* **What it is:** an album of photographic reproductions of paintings owned by Prince Sergei Vladimirovich Kudashev, at Mokhovaya 6, St. Petersburg. The cover is dated 1901, the title page 1902, and the preface 13/26 January 1902.
+* **What it is:** an album of photographic reproductions of paintings owned by Prince Sergei Vladimirovich Kudashev, at Mokhovaya 6, St. Petersburg. The cover is dated 1901, the title page 1902, and the preface 15/28 January 1902.
 * **The collection:** begun in 1896. By 1902 it held nearly a hundred works by masters of the 16th, 17th and 18th centuries, mostly Flemish and Dutch, with a few German and French.
 * **Why it was printed:** the plates were being prepared for a full catalogue of the collection. The prince published a selection early, to show some of the pictures to fellow collectors.
 * **His rule for buying:** not big names alone, but perfect condition and the worth of the work itself.
@@ -47,7 +47,7 @@ Spelling and missing accents are as in the original.
 > Si les tableaux, que nous avons réunis, devaient un jour provoquer l'intérèt des amateurs de maitres anciens nous ne voudrions pas manquer l'occasion, qui se présente des oujourdhui, d'apporter l'expression de notre profonde reconnaissance a Monsieur le D-r Bode, M-r Bredius et P. P. Semenoff, connaisseurs émérites, dont l'autorité est universelle, pour l'aimable concours et les précieux conseils qu'il n'ont pas refusé au collectionneur debutant.
 >
 > S. Pétersbourg,
-> le 13/26 Janvier 1902
+> le 15/28 Janvier 1902
 
 ## Preface (English translation)
 
@@ -62,7 +62,7 @@ Spelling and missing accents are as in the original.
 > If the paintings we have brought together should one day arouse the interest of lovers of the old masters, we would not wish to miss the occasion, which presents itself today, to express our deep gratitude to Dr. Bode, Mr. Bredius and P. P. Semenoff, eminent connoisseurs whose authority is universal, for the kind help and valuable advice they did not refuse the beginner collector.
 >
 > St. Petersburg,
-> 13/26 January 1902
+> 15/28 January 1902
 
 ## Plates
 
