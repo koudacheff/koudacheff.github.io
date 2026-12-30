@@ -143,3 +143,10 @@ From the 76 scans in the [Documents Gallery](https://koudacheff.github.io/#WordP
 From the Russian Wikipedia articles on the Nirod and Kudashev families, read on this date, set against the notes in the [documents](https://koudacheff.github.io/#documents/README.md) folder. Wikipedia is not an original record. Nothing above has been changed.
 
 * **The family article.** [Нироды](https://ru.wikipedia.org/wiki/Нироды) is the Russian Wikipedia article on her father's family. It lists her father, her brother Fyodor, her uncle Mikhail and her grandfather [Evstafy Evstafyevich](https://ru.wikipedia.org/wiki/Нирод,_Евстафий_Евстафьевич), each with an article of his own. She is not named in it
+
+### 2026-12-29 ~ Her uncle in Stockholm, December 1918
+
+Found on the web with Claude, which read the page through a summary. Theo Armour then opened the page and found the report accurate. Not checked against other records. Nothing above has been changed.
+
+* **The report.** An American cable, evidently of December 1918, says that Trepov had been in Stockholm trying to form a Russian government. This was almost certainly her mother's brother [Alexander](https://koudacheff.github.io/#Wiki/Alexander-Fyodorovich-Trepov-1862-1928/README-Alexander-Fyodorovich-Trepov-1862-1928.md) ([US State Department, file 861.00/3448](<https://history.state.gov/historicaldocuments/frus1918Russiav02/d1026>))
+* **Did they meet?** Not known. Her family had settled at Saltsjöbaden, near Stockholm, and her daughter Maria married Norman Armour in Stockholm in February 1919. A meeting is possible, but no record of one has been found

@@ -84,3 +84,15 @@ He married **Sofia Dmitrievna Kazina**. They had two daughters, Sofia and Yelena
 * Pares, Bernard. *The Fall of the Russian Monarchy*. London: Jonathan Cape, 1939.
 * Куликов, С. В. *Бюрократическая элита Российской империи накануне падения старого порядка (1914–1917)*. Ryazan, 2004.
 * "Alexander Fedorovich Trepov". *Find a Grave*. <https://www.findagrave.com/memorial/128139665/alexander_fedorovich-trepov>
+
+## Research Notes
+
+### 2026-12-29 ~ A report of him in Stockholm, December 1918
+
+Found on the web with Claude, which read the pages through summaries. Theo Armour then opened the page with the cable and found the report accurate. The Smolin document has been read only through a summary. Not checked against other records. Nothing above has been changed.
+
+* **The cable.** The American minister in Sweden, Morris, passed on a report from the Stockholm newspaper *Dagens Nyheter*. It said that Trepov had been in Stockholm to form a new Russian government, with Grand Duke Alexander Mikhailovich as Tsar and help from Mannerheim in Finland. The plan failed for lack of Allied support, and he left the city ([US State Department, file 861.00/3448](<https://history.state.gov/historicaldocuments/frus1918Russiav02/d1026>))
+* **The date.** The cable is stamped as received on December 17, with no year. It is printed in the volume for 1918, which fits his months in Finland
+* **Which Trepov.** The report gives only the surname. Alexander is almost certainly meant, because he led the Special Committee in Finland at the time
+* **The money.** The report says Finland advanced him 500,000 marks. A document published by the historian A. V. Smolin says the Finnish government gave that sum to the Committee ([Smolin, p. 152](<https://novist.history.spbu.ru/trudy_kafedry/09_2012/2012_09_Smolin_A_V_-_Russkie_v_Finljandii_1918-1919_gg_Chast_3.pdf>))
+* **Still to check.** The *Dagens Nyheter* article itself
