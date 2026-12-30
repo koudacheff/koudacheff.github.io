@@ -51,6 +51,6 @@ Elsewhere:
 
 ## Corrections and additions
 
-I keep this site. Much of it comes from printed genealogies and the web, and has not been checked against original records. If you are family, or know the family, I'd welcome corrections, photographs and stories. The way to reach me is to [open an issue](https://github.com/koudacheff/koudacheff.github.io/issues) on GitHub; it needs a free GitHub account.
+I keep this site. Much of it comes from printed genealogies and the web, and has not been checked against original records. If you are family, or know the family, I'd welcome corrections, photographs and stories. The easiest way to reach me is to write to the family group at [kudashev@googlegroups.com](mailto:kudashev@googlegroups.com). You can also [open an issue](https://github.com/koudacheff/koudacheff.github.io/issues) on GitHub; that needs a free GitHub account.
 
 This is the home of the [koudacheff](https://github.com/koudacheff) GitHub organization.

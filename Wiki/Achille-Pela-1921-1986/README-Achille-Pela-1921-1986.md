@@ -22,7 +22,7 @@ No portrait of him is held in this folder.
 * Death: 1986 (my notes)
 * Marriage: to Olga Sergeyevna Kudasheva ~ 19 February 1955, in Rome ([Ferrand](https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7), [Ikonnikov](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0019.jpg)); Geni gives the place as the United States
 * Parents: [Alfredo Pela](https://koudacheff.github.io/#Wiki/Alfredo-Pela-unknown-unknown/README-Alfredo-Pela-unknown-unknown.md) and [Elda Chiesa](https://koudacheff.github.io/#Wiki/Elda-Chiesa-unknown-unknown/README-Elda-Chiesa-unknown-unknown.md) (Ferrand)
-* Children: Alexandra, born 27 February 1956; Sergio, born 14 January 1957; Olga, born 24 December 1964 (Geni)
+* Children: Alexandra, born 1956; Sergio, born 1957; Olga, born 1964 (Geni)
 
 ## Names and Spellings
 

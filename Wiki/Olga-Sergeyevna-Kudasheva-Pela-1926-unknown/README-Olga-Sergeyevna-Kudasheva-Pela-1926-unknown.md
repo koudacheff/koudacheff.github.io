@@ -24,7 +24,7 @@
 * Death: not recorded
 * Parents: [Prince Sergei Vladimirovich Kudashev](https://koudacheff.github.io/#Wiki/Sergei-Vladimirovich-Kudashev-1863-1933/README-Sergei-Vladimirovich-Kudashev-1863-1933.md) and [Olga Erikovna von Pistohlkors](https://koudacheff.github.io/#Wiki/Olga-Ericovna-von-Pistohlkors-1888-1963/README-Olga-Ericovna-von-Pistohlkors-1888-1963.md)
 * Marriage: to [Achille Pelà](https://koudacheff.github.io/#Wiki/Achille-Pela-1921-1986/README-Achille-Pela-1921-1986.md) ~ 19 February 1955, in Rome ([Ferrand](https://koudacheff.github.io/documents/koudachev-geneology.pdf#page=7), [Ikonnikov](https://koudacheff.github.io/WordPress-Posts/Documents-Gallery/images/image-0019.jpg)); Geni gives the place as the United States
-* Children: Alexandra, born 27 February 1956; Sergio, born 14 January 1957; Olga, born 24 December 1964 (Geni)
+* Children: Alexandra, born 1956; Sergio, born 1957; Olga, born 1964 (Geni)
 
 ## Names and Spellings
 
